@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# 本机口令/凭据（绝不上传）
+.token.txt
+*.token
+.env
+.env.*
+
+# 本机运行产物
+build/
+_work/
+*.log

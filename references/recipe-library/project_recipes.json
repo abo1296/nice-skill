@@ -1,0 +1,203 @@
+[
+ {
+  "id": "project_script_driven_short",
+  "name": "剧本驱动短片（本 skill 默认）",
+  "when": "有完整剧本，台词/因果是主要内容；ArcReel storyboard 模式",
+  "workflow": [
+   "project_profile（archetype=script_driven）",
+   "story_package → audit_story",
+   "director_plan → audit_director_plan",
+   "shot_ledger → plan_shots → audit_shot_plan",
+   "shot_intents → audit_shot_intent",
+   "production_script（可写 recipe）/ recipe_expand",
+   "compile_script_plan → compile_prompts",
+   "upload_source → open_draft → promote_draft → confirm_script_review → patch_episode_script",
+   "generate_assets → audit_pixel_acceptance --stage asset",
+   "generate_storyboards → audit_pixel_acceptance --stage storyboard",
+   "check_video_risks → plan_video_lanes → run_videos",
+   "audit_pixel_acceptance --stage video",
+   "create_edit_timeline → render_final_cut → loudnorm"
+  ],
+  "gates": ["audit_story", "audit_director_plan", "audit_shot_plan", "audit_shot_intent",
+            "audit_artifacts", "audit_asset_cards", "audit_pixel_acceptance", "check_video_risks"],
+  "note": "最完整、最可控；代价是前期准备重。适合有剧本、要台词的短剧。",
+  "tags": ["项目", "剧本驱动", "storyboard", "默认", "短剧"]
+ },
+ {
+  "id": "project_asset_driven_short",
+  "name": "资产驱动短片（案例主流）",
+  "when": "只有角色/场景/道具设定或参考图，没有完整剧本；LibTV 88% 案例属于这类",
+  "workflow": [
+   "project_profile（archetype=asset_driven, workflow_shape=image_to_video）",
+   "资产卡（角色六维/场景五维/道具四维）→ audit_asset_cards",
+   "generate_assets → audit_pixel_acceptance --stage asset",
+   "镜头清单（可直接写 shot_intents 或 recipe）",
+   "generate_storyboards（可分镜也可直接参考图）→ 像素验收",
+   "run_videos（reference_video 或 image_to_video）",
+   "audit_pixel_acceptance --stage video",
+   "create_edit_timeline → render_final_cut"
+  ],
+  "gates": ["audit_asset_cards", "audit_pixel_acceptance", "check_video_risks"],
+  "note": "路径短、复用高；但要接受「没有完整剧本」时叙事弱，靠资产和镜头配方撑。",
+  "tags": ["项目", "资产驱动", "参考图", "image_to_video", "案例主流"]
+ },
+ {
+  "id": "project_reference_swap",
+  "name": "换人片（角色图 + 原视频）",
+  "when": "保留原视频动作/镜头，只替换人物；STORM 系列复制的核心工作流",
+  "workflow": [
+   "选一条动作清晰、镜头稳定的原视频",
+   "准备一张干净角色图（正面/全身/无遮挡）",
+   "分析原视频动作与镜头，写成 video_units.text（文字复述）",
+   "ArcReel reference_video 生成（不是 v2v）",
+   "inspect_video_units / 抽帧核对动作与人物",
+   "剪辑替换"
+  ],
+  "gates": ["audit_asset_cards", "audit_pixel_acceptance --stage video"],
+  "note": "ArcReel 的 reference_video 不是 v2v，不能直接继承原视频动作；要真 v2v 需外部工具。",
+  "tags": ["项目", "换人", "reference_video", "STORM", "限制"]
+ },
+ {
+  "id": "project_tvc_15s",
+  "name": "广告 TVC（15/30 秒）",
+  "when": "产品广告、电商详情页视频、功能卖点短片",
+  "workflow": [
+   "project_profile（production_profile=commercial_tvc, archetype=script_driven 或 asset_driven）",
+   "卖点 → 3 秒钩子 → 产品英雄镜 → 功能演示 → 行动号召",
+   "产品资产（多角度/参考图优先）→ audit_asset_cards",
+   "镜头配方：product_hero / close_reversal / blackout_hook",
+   "generate_storyboards（产品特写优先）",
+   "run_videos（短镜、快切）",
+   "剪辑 + 响度"
+  ],
+  "gates": ["audit_asset_cards", "audit_pixel_acceptance", "audit_episode_cut"],
+  "note": "TVC 的关键不是剧情，是产品可读性和卖点密度；单镜宜 3–5 秒。",
+  "tags": ["项目", "广告", "TVC", "产品", "commercial_tvc"]
+ },
+ {
+  "id": "project_narration_explainer",
+  "name": "旁白解说短片",
+  "when": "画面负责展示，旁白负责讲清楚；知识、历史、案例、品牌故事",
+  "workflow": [
+   "先写旁白稿并算时长（4 字/秒；先定 N）",
+   "旁白分段 → 每段对应一个画面意图",
+   "镜头配方：establishing / prop_closeup / wide_isolation / time_lapse",
+   "make_voice 生成旁白 → audit_audio_timing",
+   "镜头账本按旁白段落排，不按剧情场次排",
+   "run_videos → 像素验收",
+   "时间线：旁白为骨，BGM 垫底，音效点缀"
+  ],
+  "gates": ["audit_audio_timing", "audit_episode_cut", "audit_pixel_acceptance"],
+  "note": "旁白片的第一性是「听得懂」；画面不要抢信息，也不要重复旁白原句。",
+  "tags": ["项目", "旁白", "解说", "知识", "声音驱动"]
+ },
+ {
+  "id": "project_period_emotion",
+  "name": "古风情绪片",
+  "when": "古装/民国/年代戏，靠氛围、礼仪和克制情绪推进",
+  "workflow": [
+   "project_profile（production_profile=period_style）",
+   "场景陈设与光线先定（烛光/窗棂/雨）",
+   "镜头配方：establishing / silhouette_backlight / tear_hold / ending_lookback",
+   "单镜 3–8 秒，动作少而准，留白多",
+   "不出宫格、不烧字幕；BGM 只在有源时加",
+   "run_videos → 视频像素验收 → 剪辑"
+  ],
+  "gates": ["audit_asset_cards", "audit_pixel_acceptance", "audit_episode_cut"],
+  "note": "古风片最怕现代物件和过度表演；台词少，靠视线、手部和光。",
+  "tags": ["项目", "古风", "年代", "情绪", "period_style"]
+ },
+ {
+  "id": "project_series_episodic",
+  "name": "系列短剧（多集钩子）",
+  "when": "同一组角色连拍多集，每集结尾都要留钩子",
+  "workflow": [
+   "先定系列圣经：主题/角色/世界规则/每集引擎",
+   "每集：开场钩子 → 一集一个问题 → 结尾钩子",
+   "角色/场景资产一次做全，跨集复用",
+   "每集独立 shot_ledger，不共用镜头数",
+   "每集跑完整闸门；跨集查服装/道具/光位连续性",
+   "交付：逐集成片 + 下一集钩子清单"
+  ],
+  "gates": ["audit_story", "audit_shot_plan", "audit_continuity", "audit_episode_cut"],
+  "note": "系列剧的坑是「每集都像过渡集」；每集必须有自己的价值转折和钩子。",
+  "tags": ["项目", "系列", "短剧", "多集", "钩子"]
+ },
+ {
+  "id": "project_music_beat",
+  "name": "音乐卡点片（MV/混剪）",
+  "when": "先有音乐或旁白节奏，画面按节拍切换",
+  "workflow": [
+   "先定音频与 BPM/节拍图",
+   "按段落（主歌/副歌/落点）分配画面功能",
+   "镜头配方：opening_hook / walk_toward_camera / crowd_recoil / blackout_hook",
+   "每个切点对节拍；强拍给大动作或大景别",
+   "run_videos（短镜优先）→ 像素验收",
+   "剪辑按音频波形对齐，不按镜头时长硬拼"
+  ],
+  "gates": ["audit_audio_timing", "audit_episode_cut", "check_video_risks"],
+  "note": "卡点片不是「镜头越碎越好」；每 4–8 拍要给一次信息升级。",
+  "tags": ["项目", "音乐", "卡点", "MV", "混剪"]
+ },
+ {
+  "id": "project_dialogue_drama",
+  "name": "对话剧（双人/多人室内）",
+  "when": "大部分内容靠对话推进，空间少、台词密",
+  "workflow": [
+   "先做台词节奏表：谁说、说几字、停多久",
+   "场景一次定死，机位按轴线排",
+   "镜头配方：reverse_shot / over_shoulder_confrontation / silent_beat / reaction_beat",
+   "每 2–3 句必须有一次信息或关系变化",
+   "run_videos → 剪辑按台词停顿对齐"
+  ],
+  "gates": ["audit_fidelity", "audit_audio_timing", "audit_continuity", "audit_episode_cut"],
+  "note": "对话剧最怕「两个人站着说完」；用站位、道具和沉默制造变化。",
+  "tags": ["项目", "对话", "双人", "室内", "台词"]
+ },
+ {
+  "id": "project_suspense",
+  "name": "悬疑短片",
+  "when": "靠信息隐藏与揭示推进，观众要知道得比角色少或更多",
+  "workflow": [
+   "先定「观众知道什么、角色知道什么」信息表",
+   "每个段落埋一个可回收的线索",
+   "镜头配方：door_crack_peek / overhead_table / object_transition / suspense_reveal",
+   "揭示前必须有一次误导或遮挡",
+   "run_videos → 像素验收 → 剪辑控制信息释放节奏"
+  ],
+  "gates": ["audit_story", "audit_shot_intent", "audit_episode_cut"],
+  "note": "悬疑不是故弄玄虚；每个隐藏信息都要在结尾有交代。",
+  "tags": ["项目", "悬疑", "信息", "揭示", "线索"]
+ },
+ {
+  "id": "project_comedy",
+  "name": "喜剧短片",
+  "when": "靠错位、重复、反应和节奏制造笑点",
+  "workflow": [
+   "先定「正常预期」和「打破预期」的落点",
+   "笑点前给足停顿，笑点后给反应镜",
+   "镜头配方：reaction_beat / silent_beat / crowd_pan / low_angle_feet",
+   "同一动作重复三次，第三次必须升级或反转",
+   "run_videos → 剪辑优先保节奏，宁短勿拖"
+  ],
+  "gates": ["audit_performance_beats", "audit_episode_cut", "audit_visual_variety"],
+  "note": "喜剧的节奏比画面精致更重要；反应镜不要抢在笑点前。",
+  "tags": ["项目", "喜剧", "笑点", "反应", "节奏"]
+ },
+ {
+  "id": "project_horror",
+  "name": "恐怖/惊悚短片",
+  "when": "靠未知、空间压迫和声音制造恐惧",
+  "workflow": [
+   "先定恐惧源：看得见/看不见/以为看不见",
+   "空间要封闭且有死角；光线只给局部",
+   "镜头配方：door_crack_peek / silhouette_backlight / low_angle_feet / still_life",
+   "先给安全，再破坏安全；不要一开始就露怪",
+   "声音先于画面：脚步、呼吸、门轴",
+   "run_videos → 视频像素验收 → 剪辑控制静默长度"
+  ],
+  "gates": ["audit_audio_timing", "audit_episode_cut", "audit_pixel_acceptance"],
+  "note": "恐怖片最贵的是「没看到」；露脸要晚，静默要长。",
+  "tags": ["项目", "恐怖", "惊悚", "空间", "声音"]
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/HBAI-Ltd/Toonflow-app",
+  "license": "MIT",
+  "commit": "d2e94aca7b59659ff6b4ca15f03cf134ec7f0e1d",
+  "fetchedAt": "2026-10-17",
+  "scope": "非整仓收录。只取 2 个文件：v118workflow 的 imagePromptCraft.md / videoPromptCraft.md。理由与查重结论见 PROVENANCE.md §一-D。"
+}

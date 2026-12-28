@@ -1,0 +1,6301 @@
+{
+  "SS-001": {
+    "name_zh": "夜晚暖色调高饱和高对比度无天空户外",
+    "combo_key": "夜-暖-高饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值1.00)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度145，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度32，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-002": {
+    "name_zh": "夜晚冷色调高饱和高对比度无天空户外",
+    "combo_key": "夜-冷-高饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.01)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度143，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度28，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-003": {
+    "name_zh": "黄昏暮光暖色调高饱和高对比度无天空户外",
+    "combo_key": "暮-暖-高饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值1.00)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度141，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度67，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-004": {
+    "name_zh": "夜晚暖色调中等饱和高对比度无天空户外",
+    "combo_key": "夜-暖-中饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.97)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度81，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度34，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-005": {
+    "name_zh": "黄昏暮光暖色调中等饱和高对比度无天空户外",
+    "combo_key": "暮-暖-中饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.96)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度83，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度69，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-006": {
+    "name_zh": "黄昏暮光冷色调高饱和高对比度天空可见户外",
+    "combo_key": "暮-冷-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.05)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度151，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度69，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-007": {
+    "name_zh": "夜晚冷色调高饱和高对比度天空可见户外",
+    "combo_key": "夜-冷-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.01)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度177，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度36，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-008": {
+    "name_zh": "夜晚暖色调高饱和高对比度无天空室内",
+    "combo_key": "夜-暖-高饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.96)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度171，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度32，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-009": {
+    "name_zh": "夜晚中性色调高饱和高对比度无天空户外",
+    "combo_key": "夜-中-高饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度137，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度31，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-010": {
+    "name_zh": "白天冷色调高饱和高对比度天空可见户外",
+    "combo_key": "日-冷-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.16)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度125，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-011": {
+    "name_zh": "白天暖色调高饱和高对比度无天空室内",
+    "combo_key": "日-暖-高饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.98)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度129，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-012": {
+    "name_zh": "夜晚冷色调高饱和低对比度无天空室内",
+    "combo_key": "夜-冷-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.07)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度167，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度51，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-013": {
+    "name_zh": "夜晚暖色调高饱和低对比度无天空室内",
+    "combo_key": "夜-暖-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.95)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度136，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度58，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-014": {
+    "name_zh": "夜晚冷色调中等饱和高对比度无天空户外",
+    "combo_key": "夜-冷-中饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.07)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度79，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度29，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-015": {
+    "name_zh": "白天暖色调高饱和高对比度无天空户外",
+    "combo_key": "日-暖-高饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.96)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度132，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度92，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-016": {
+    "name_zh": "黄昏暮光冷色调中等饱和高对比度天空可见户外",
+    "combo_key": "暮-冷-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.11)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度72，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度75，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-017": {
+    "name_zh": "白天中性色调中等饱和高对比度天空可见户外",
+    "combo_key": "日-中-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度84，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-018": {
+    "name_zh": "黄昏暮光暖色调高饱和低对比度天空可见室内",
+    "combo_key": "暮-暖-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.95)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度144，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-019": {
+    "name_zh": "白天暖色调中等饱和高对比度无天空室内",
+    "combo_key": "日-暖-中饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.90)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度79，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-020": {
+    "name_zh": "夜晚暖色调中等饱和低对比度无天空室内",
+    "combo_key": "夜-暖-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.86)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度74，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度48，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-021": {
+    "name_zh": "黄昏暮光暖色调中等饱和低对比度天空可见室内",
+    "combo_key": "暮-暖-中饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.83)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度71，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-022": {
+    "name_zh": "白天冷色调中等饱和高对比度天空可见户外",
+    "combo_key": "日-冷-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.20)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度75，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-023": {
+    "name_zh": "黄昏暮光中性色调高饱和高对比度天空可见户外",
+    "combo_key": "暮-中-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度125，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度81，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-024": {
+    "name_zh": "夜晚中性色调中等饱和高对比度无天空户外",
+    "combo_key": "夜-中-中饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度78，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度38，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-025": {
+    "name_zh": "夜晚暖色调低饱和高对比度无天空户外",
+    "combo_key": "夜-暖-低饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.98)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度35，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度32，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-026": {
+    "name_zh": "白天冷色调高饱和低对比度天空可见户外",
+    "combo_key": "日-冷-高饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.05)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度137，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-027": {
+    "name_zh": "白天暖色调高饱和低对比度天空可见室内",
+    "combo_key": "日-暖-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.94)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度126，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-028": {
+    "name_zh": "夜晚冷色调高饱和低对比度无天空户外",
+    "combo_key": "夜-冷-高饱-低对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.02)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度165，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度54，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-029": {
+    "name_zh": "黄昏暮光冷色调高饱和低对比度天空可见户外",
+    "combo_key": "暮-冷-高饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.15)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度136，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-030": {
+    "name_zh": "白天冷色调中等饱和低对比度天空可见户外",
+    "combo_key": "日-冷-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.17)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度73，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-031": {
+    "name_zh": "白天暖色调中等饱和低对比度天空可见室内",
+    "combo_key": "日-暖-中饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "云层",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.86)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度66，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-033": {
+    "name_zh": "黄昏暮光暖色调高饱和低对比度无天空室内",
+    "combo_key": "暮-暖-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.97)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度136，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度95，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-034": {
+    "name_zh": "白天中性色调高饱和高对比度天空可见户外",
+    "combo_key": "日-中-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度129，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-035": {
+    "name_zh": "黄昏暮光中性色调中等饱和高对比度无天空户外",
+    "combo_key": "暮-中-中饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度79，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度64，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-036": {
+    "name_zh": "白天暖色调高饱和低对比度无天空室内",
+    "combo_key": "日-暖-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.99)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度124，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-037": {
+    "name_zh": "夜晚冷色调高饱和低对比度天空可见户外",
+    "combo_key": "夜-冷-高饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.10)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度157，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度86，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-038": {
+    "name_zh": "夜晚冷色调高饱和高对比度无天空室内",
+    "combo_key": "夜-冷-高饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.14)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度173，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度23，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-039": {
+    "name_zh": "白天暖色调高饱和高对比度天空可见户外",
+    "combo_key": "日-暖-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.82)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度120，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-040": {
+    "name_zh": "白天暖色调中等饱和高对比度无天空户外",
+    "combo_key": "日-暖-中饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.94)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度72，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度92，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-041": {
+    "name_zh": "夜晚冷色调低饱和高对比度无天空户外",
+    "combo_key": "夜-冷-低饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.07)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度20，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度18，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-042": {
+    "name_zh": "白天暖色调中等饱和高对比度天空可见户外",
+    "combo_key": "日-暖-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.88)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度88，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-043": {
+    "name_zh": "白天中性色调中等饱和低对比度天空可见户外",
+    "combo_key": "日-中-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度78，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-044": {
+    "name_zh": "夜晚暖色调中等饱和高对比度无天空室内",
+    "combo_key": "夜-暖-中饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.85)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度83，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度43，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-045": {
+    "name_zh": "夜晚中性色调高饱和低对比度无天空室内",
+    "combo_key": "夜-中-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度125，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度67，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-046": {
+    "name_zh": "夜晚中性色调高饱和高对比度无天空室内",
+    "combo_key": "夜-中-高饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度145，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度39，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-048": {
+    "name_zh": "夜晚暖色调低饱和低对比度无天空室内",
+    "combo_key": "夜-暖-低饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.82)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度34，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度47，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-049": {
+    "name_zh": "白天暖色调中等饱和低对比度天空可见户外",
+    "combo_key": "日-暖-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.73)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度64，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-050": {
+    "name_zh": "夜晚中性色调中等饱和低对比度无天空室内",
+    "combo_key": "夜-中-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度72，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度34，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-052": {
+    "name_zh": "白天暖色调中等饱和低对比度无天空室内",
+    "combo_key": "日-暖-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.98)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度69，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-053": {
+    "name_zh": "黄昏暮光冷色调中等饱和低对比度天空可见户外",
+    "combo_key": "暮-冷-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.20)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度82，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-055": {
+    "name_zh": "夜晚中性色调高饱和高对比度天空可见户外",
+    "combo_key": "夜-中-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度138，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度58，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-056": {
+    "name_zh": "夜晚冷色调中等饱和低对比度无天空室内",
+    "combo_key": "夜-冷-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.22)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度92，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度57，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-057": {
+    "name_zh": "夜晚暖色调高饱和低对比度天空可见室内",
+    "combo_key": "夜-暖-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.94)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度123，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度90，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-060": {
+    "name_zh": "黄昏暮光暖色调低饱和低对比度天空可见户外",
+    "combo_key": "暮-暖-低饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.92)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度34，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-061": {
+    "name_zh": "黄昏暮光中性色调高饱和低对比度天空可见室内",
+    "combo_key": "暮-中-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度108，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-062": {
+    "name_zh": "夜晚冷色调中等饱和高对比度天空可见户外",
+    "combo_key": "夜-冷-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.11)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度75，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度44，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-063": {
+    "name_zh": "黄昏暮光中性色调中等饱和低对比度天空可见室内",
+    "combo_key": "暮-中-中饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度79，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-064": {
+    "name_zh": "夜晚暖色调低饱和低对比度天空可见户外",
+    "combo_key": "夜-暖-低饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.82)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度44，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度98，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-065": {
+    "name_zh": "黄昏暮光暖色调低饱和高对比度无天空户外",
+    "combo_key": "暮-暖-低饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.75)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度47，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度83，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-066": {
+    "name_zh": "夜晚暖色调高饱和高对比度天空可见室内",
+    "combo_key": "夜-暖-高饱-高对-有天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.92)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度157，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度71，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-067": {
+    "name_zh": "黄昏暮光暖色调中等饱和低对比度天空可见户外",
+    "combo_key": "暮-暖-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.82)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度78，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-068": {
+    "name_zh": "黄昏暮光暖色调中等饱和低对比度无天空室内",
+    "combo_key": "暮-暖-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.94)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度74，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度78，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-069": {
+    "name_zh": "黄昏暮光暖色调高饱和高对比度无天空室内",
+    "combo_key": "暮-暖-高饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.97)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度118，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-071": {
+    "name_zh": "黄昏暮光冷色调高饱和低对比度无天空室内",
+    "combo_key": "暮-冷-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.23)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度110，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-072": {
+    "name_zh": "黄昏暮光暖色调中等饱和高对比度无天空室内",
+    "combo_key": "暮-暖-中饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值1.00)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度81，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-073": {
+    "name_zh": "白天冷色调低饱和高对比度天空可见户外",
+    "combo_key": "日-冷-低饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.13)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度39，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-074": {
+    "name_zh": "白天暖色调低饱和低对比度无天空室内",
+    "combo_key": "日-暖-低饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.99)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度39，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-075": {
+    "name_zh": "夜晚暖色调中等饱和高对比度天空可见室内",
+    "combo_key": "夜-暖-中饱-高对-有天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.96)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度95，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度74，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-076": {
+    "name_zh": "黄昏暮光冷色调低饱和低对比度天空可见户外",
+    "combo_key": "暮-冷-低饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.34)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度42，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-077": {
+    "name_zh": "黄昏暮光冷色调中等饱和低对比度无天空室内",
+    "combo_key": "暮-冷-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.25)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度68，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度98，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-078": {
+    "name_zh": "黄昏暮光中性色调高饱和低对比度天空可见户外",
+    "combo_key": "暮-中-高饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度118，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-079": {
+    "name_zh": "白天中性色调高饱和高对比度无天空室内",
+    "combo_key": "日-中-高饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度121，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-080": {
+    "name_zh": "白天暖色调低饱和低对比度天空可见户外",
+    "combo_key": "日-暖-低饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.84)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度32，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-081": {
+    "name_zh": "夜晚暖色调低饱和高对比度天空可见户外",
+    "combo_key": "夜-暖-低饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.84)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度37，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度87，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-082": {
+    "name_zh": "黄昏暮光中性色调中等饱和低对比度无天空室内",
+    "combo_key": "暮-中-中饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度87，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度87，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-083": {
+    "name_zh": "黄昏暮光中性色调低饱和高对比度无天空户外",
+    "combo_key": "暮-中-低饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度39，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度79，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-084": {
+    "name_zh": "夜晚冷色调低饱和低对比度无天空户外",
+    "combo_key": "夜-冷-低饱-低对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.00)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度7，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度3，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-085": {
+    "name_zh": "黄昏暮光冷色调低饱和高对比度无天空户外",
+    "combo_key": "暮-冷-低饱-高对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.28)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度25，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度70，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-086": {
+    "name_zh": "白天暖色调低饱和高对比度无天空室内",
+    "combo_key": "日-暖-低饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.89)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度34，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-087": {
+    "name_zh": "白天中性色调中等饱和低对比度天空可见室内",
+    "combo_key": "日-中-中饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "云层",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度82，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-089": {
+    "name_zh": "夜晚冷色调中等饱和低对比度天空可见户外",
+    "combo_key": "夜-冷-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.28)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度90，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度80，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-090": {
+    "name_zh": "白天中性色调低饱和高对比度天空可见户外",
+    "combo_key": "日-中-低饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度41，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-091": {
+    "name_zh": "白天中性色调高饱和低对比度天空可见户外",
+    "combo_key": "日-中-高饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度117，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-092": {
+    "name_zh": "夜晚中性色调中等饱和高对比度天空可见户外",
+    "combo_key": "夜-中-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度85，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度53，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-093": {
+    "name_zh": "夜晚中性色调中等饱和高对比度无天空室内",
+    "combo_key": "夜-中-中饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度82，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "极暗环境",
+        "description": "亮度37，整体很暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 150,
+        "detection_hint": "平均亮度应≤70"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-094": {
+    "name_zh": "黄昏暮光中性色调高饱和低对比度无天空室内",
+    "combo_key": "暮-中-高饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度124，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度92，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-096": {
+    "name_zh": "夜晚中性色调中等饱和低对比度天空可见室内",
+    "combo_key": "夜-中-中饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度97，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度98，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-097": {
+    "name_zh": "黄昏暮光暖色调低饱和低对比度无天空室内",
+    "combo_key": "暮-暖-低饱-低对-无天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.99)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度31，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-098": {
+    "name_zh": "黄昏暮光暖色调高饱和低对比度无天空户外",
+    "combo_key": "暮-暖-高饱-低对-无天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.98)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度147，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度88，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-099": {
+    "name_zh": "白天中性色调低饱和低对比度天空可见户外",
+    "combo_key": "日-中-低饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度34，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-100": {
+    "name_zh": "黄昏暮光暖色调低饱和低对比度天空可见室内",
+    "combo_key": "暮-暖-低饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.89)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度43，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-101": {
+    "name_zh": "黄昏暮光冷色调高饱和低对比度天空可见室内",
+    "combo_key": "暮-冷-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.27)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度139，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-102": {
+    "name_zh": "白天中性色调高饱和低对比度天空可见室内",
+    "combo_key": "日-中-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度109，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-103": {
+    "name_zh": "白天中性色调中等饱和高对比度无天空室内",
+    "combo_key": "日-中-中饱-高对-无天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度77，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": [
+      {
+        "name": "开阔天空",
+        "description": "大面积开阔天空",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "detection_hint": "室内场景天空占比应很低",
+        "min": 0.15
+      }
+    ]
+  },
+  "SS-104": {
+    "name_zh": "夜晚暖色调中等饱和高对比度天空可见户外",
+    "combo_key": "夜-暖-中饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.85)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度88，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度64，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-106": {
+    "name_zh": "黄昏暮光中性色调中等饱和低对比度天空可见户外",
+    "combo_key": "暮-中-中饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "暮光/过渡光",
+        "description": "黄昏过渡光(night_score∈[0.25,0.6])",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.25,
+        "max": 0.6,
+        "detection_hint": "参数night_score应在[0.25,0.6]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度84，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "柔和平淡光线",
+        "description": "柔和平淡光线(contrast<0.75)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.0,
+        "max": 0.75,
+        "detection_hint": "对比度应≤0.6"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-107": {
+    "name_zh": "夜晚中性色调高饱和低对比度天空可见室内",
+    "combo_key": "夜-中-高饱-低对-有天-内",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度120，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度80，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-108": {
+    "name_zh": "白天暖色调中等饱和高对比度天空可见室内",
+    "combo_key": "日-暖-中饱-高对-有天-内",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "室内环境",
+        "description": "室内封闭空间(indoor_score≥0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0.5,
+        "max": 1.0,
+        "detection_hint": "参数indoor_score应在[0.5,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "室内场景少量天空可见(sky_ratio∈[0.03,0.7])",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.89)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度72，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-109": {
+    "name_zh": "白天冷色调低饱和低对比度天空可见户外",
+    "combo_key": "日-冷-低饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "自然日光",
+        "description": "白天场景(night_score<0.25)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0,
+        "max": 0.25,
+        "detection_hint": "参数night_score应在[0,0.25]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应≥15%"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "参数sky_ratio应在[0.1,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.05)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "低饱和色彩",
+        "description": "平均饱和度30，色彩素雅",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 0,
+        "max": 60,
+        "detection_hint": "色彩饱和度应≤60"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-111": {
+    "name_zh": "夜晚冷色调中等饱和低对比度无天空户外",
+    "combo_key": "夜-冷-中饱-低对-无天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "冷色调环境",
+        "description": "色温偏冷(值0.26)，蓝/青色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏蓝/青色",
+        "param": "color_temp_ratio",
+        "min": 0.0,
+        "max": 0.4
+      },
+      {
+        "name": "中等饱和色彩",
+        "description": "平均饱和度76，色彩自然",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 30,
+        "max": 130,
+        "detection_hint": "色彩饱和度应在30-130之间"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度56，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-112": {
+    "name_zh": "夜晚暖色调高饱和高对比度天空可见户外",
+    "combo_key": "夜-暖-高饱-高对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "暖色调环境",
+        "description": "色温偏暖(值0.94)，暖黄/橙色调",
+        "detection": "param_rule",
+        "detection_hint": "画面主色调应偏暖黄/橙色",
+        "param": "color_temp_ratio",
+        "min": 0.6,
+        "max": 1.0
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度166，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "强明暗对比",
+        "description": "高对比度强明暗(contrast≥0.65)",
+        "detection": "param_rule",
+        "param": "contrast",
+        "min": 0.65,
+        "detection_hint": "对比度应≥0.65"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度57，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  },
+  "SS-113": {
+    "name_zh": "夜晚中性色调高饱和低对比度天空可见户外",
+    "combo_key": "夜-中-高饱-低对-有天-外",
+    "required_elements": [
+      {
+        "name": "夜间光源",
+        "description": "夜间场景(night_score≥0.6)",
+        "detection": "param_rule",
+        "param": "night_score",
+        "min": 0.6,
+        "max": 1.0,
+        "detection_hint": "参数night_score应在[0.6,1.0]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "户外空间",
+        "description": "户外开放空间(indoor_score<0.5)",
+        "detection": "param_rule",
+        "param": "indoor_score",
+        "min": 0,
+        "max": 0.5,
+        "detection_hint": "参数indoor_score应在[0,0.5]范围内",
+        "converted_from": "semantic"
+      },
+      {
+        "name": "可见天空",
+        "description": "户外场景天空可见(sky_ratio≥0.03)",
+        "detection": "param_rule",
+        "param": "sky_ratio",
+        "min": 0.03,
+        "max": 1.0,
+        "detection_hint": "天空面积占比应在3%-50%之间"
+      },
+      {
+        "name": "高饱和色彩",
+        "description": "平均饱和度109，色彩浓烈",
+        "detection": "param_rule",
+        "param": "avg_saturation",
+        "min": 80,
+        "max": 255,
+        "detection_hint": "色彩饱和度应≥80"
+      },
+      {
+        "name": "暗调氛围",
+        "description": "亮度86，偏暗但非极暗",
+        "detection": "param_rule",
+        "param": "avg_brightness",
+        "min": 0,
+        "max": 160,
+        "detection_hint": "画面整体偏暗，亮度应≤160"
+      }
+    ],
+    "excluded_elements": []
+  }
+}

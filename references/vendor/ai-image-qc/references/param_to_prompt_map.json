@@ -1,0 +1,482 @@
+{
+  "_meta": {
+    "version": "1.1",
+    "description": "参数数值范围→即梦提示词语言映射表。与项目无关，与生图平台有关。更换平台时需重建。",
+    "updated": "2026-07-30",
+    "note": "v8.1: prompt_zh_native→prompt_locale(zh-CN/jimeng) for platform extensibility. Legacy prompt_zh_native kept as jimeng fallback.",
+    "scene_count": 102
+  },
+  "color_temp_ratio": {
+    "description": "色温比率（暖色像素占比，0=全冷，1=全暖）",
+    "ranges": [
+      {
+        "min": 0.0,
+        "max": 0.25,
+        "label": "强冷调",
+        "prompt_zh": "冷蓝色调，阴冷光线，偏蓝冷色",
+        "prompt_en": "cool blue tone, cold lighting, blueish cold color",
+        "prompt_zh_native": "冷蓝色月光照亮轮廓，冷色调夜景，偏蓝冷色环境光",
+        "note": "极少场景，夜间+冷光源",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "冷蓝色月光照亮轮廓，冷色调夜景，偏蓝冷色环境光"
+          }
+        }
+      },
+      {
+        "min": 0.25,
+        "max": 0.4,
+        "label": "冷灰调",
+        "prompt_zh": "冷灰色调，偏蓝冷调，阴天漫射光",
+        "prompt_en": "cool gray tone, bluish cold tint, overcast diffused light",
+        "prompt_zh_native": "阴天漫射冷光，冷灰色调环境，偏蓝冷调",
+        "note": "",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "阴天漫射冷光，冷灰色调环境，偏蓝冷调"
+          }
+        }
+      },
+      {
+        "min": 0.4,
+        "max": 0.6,
+        "label": "中性灰调",
+        "prompt_zh": "中性灰色调，阴天漫射光，柔和自然光",
+        "prompt_en": "neutral gray tone, overcast diffused light, soft natural light",
+        "prompt_zh_native": "柔和自然光，中性色调，漫射光照",
+        "note": "最常见阴天场景",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "柔和自然光，中性色调，漫射光照"
+          }
+        }
+      },
+      {
+        "min": 0.6,
+        "max": 0.75,
+        "label": "暖灰调",
+        "prompt_zh": "暖灰色调，傍晚余晖，柔和暖光",
+        "prompt_en": "warm gray tone, evening glow, soft warm light",
+        "prompt_zh_native": "傍晚柔和暖光，暖灰色调，黄昏余晖",
+        "note": "黄昏前场景",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "傍晚柔和暖光，暖灰色调，黄昏余晖"
+          }
+        }
+      },
+      {
+        "min": 0.75,
+        "max": 0.85,
+        "label": "暖调",
+        "prompt_zh": "暖黄色调，黄金时段光线，暖光笼罩",
+        "prompt_en": "warm yellow tone, golden hour lighting, warm glow",
+        "prompt_zh_native": "暖橙色夕阳侧逆光，黄金时段光线，暖光笼罩",
+        "note": "Pixar典型色温区间",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "暖橙色夕阳侧逆光，黄金时段光线，暖光笼罩"
+          }
+        }
+      },
+      {
+        "min": 0.85,
+        "max": 1.0,
+        "label": "强暖调",
+        "prompt_zh": "浓暖橙色调，强烈暖光，落日余晖",
+        "prompt_en": "strong warm orange tone, intense warm light, sunset glow",
+        "prompt_zh_native": "浓暖橙色落日余晖，强烈暖光照射，暖色调氛围",
+        "note": "夕阳/火焰场景",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "浓暖橙色落日余晖，强烈暖光照射，暖色调氛围"
+          }
+        }
+      }
+    ]
+  },
+  "avg_saturation": {
+    "description": "平均饱和度（0-255）",
+    "ranges": [
+      {
+        "min": 0,
+        "max": 20,
+        "label": "极低饱和",
+        "prompt_zh": "近乎黑白，极低饱和，去色彩处理",
+        "prompt_en": "nearly monochrome, extremely desaturated",
+        "prompt_zh_native": "近乎黑白，极低饱和色调，去色彩处理",
+        "note": "黑色电影/恐怖片风格",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "近乎黑白，极低饱和色调，去色彩处理"
+          }
+        }
+      },
+      {
+        "min": 20,
+        "max": 35,
+        "label": "低饱和",
+        "prompt_zh": "(desaturated:1.2), 灰淡色彩",
+        "prompt_en": "(desaturated:1.2), washed-out palette",
+        "prompt_zh_native": "低饱和色调，灰淡色彩，柔和淡雅",
+        "note": "v3.2.2验证：中文\"低饱和\"被PE忽略，英文+权重才有效",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "低饱和色调，灰淡色彩，柔和淡雅"
+          }
+        }
+      },
+      {
+        "min": 35,
+        "max": 55,
+        "label": "中等饱和",
+        "prompt_zh": "(muted colors:1.2), 柔和色彩",
+        "prompt_en": "(muted colors:1.2), soft palette",
+        "prompt_zh_native": "饱和度适中，柔和色彩，淡雅色调",
+        "note": "v3.2.2验证：中文\"低饱和\"被PE忽略，英文+权重才有效",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "饱和度适中，柔和色彩，淡雅色调"
+          }
+        }
+      },
+      {
+        "min": 55,
+        "max": 80,
+        "label": "较高饱和",
+        "prompt_zh": "鲜艳色彩，饱和度高，明快色调",
+        "prompt_en": "vivid colors, high saturation, bright tones",
+        "prompt_zh_native": "鲜艳色彩，饱和度较高，明快色调",
+        "note": "Pixar典型饱和度区间",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "鲜艳色彩，饱和度较高，明快色调"
+          }
+        }
+      },
+      {
+        "min": 80,
+        "max": 255,
+        "label": "高饱和",
+        "prompt_zh": "浓烈色彩，极高饱和，饱和度拉满",
+        "prompt_en": "intense colors, extreme saturation, supersaturated",
+        "prompt_zh_native": "色彩浓烈，高饱和色调，色彩鲜明",
+        "note": "幻想/糖果色场景",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "色彩浓烈，高饱和色调，色彩鲜明"
+          }
+        }
+      }
+    ]
+  },
+  "avg_brightness": {
+    "description": "平均亮度（0-255）",
+    "ranges": [
+      {
+        "min": 0,
+        "max": 60,
+        "label": "极暗",
+        "prompt_zh": "极暗场景，深阴影，暗调画面",
+        "prompt_en": "very dark scene, deep shadows, dark mood",
+        "note": "夜间/洞穴/恐怖场景",
+        "prompt_zh_native": "深色背景，极暗场景，低明度画面",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "深色背景，极暗场景，低明度画面"
+          }
+        }
+      },
+      {
+        "min": 60,
+        "max": 100,
+        "label": "暗调",
+        "prompt_zh": "暗调画面，阴影为主，低照度环境",
+        "prompt_en": "dark tone, shadow-dominated, low-light environment",
+        "note": "夜景/室内暗光",
+        "prompt_zh_native": "暗调画面，阴影为主，低照度环境",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "暗调画面，阴影为主，低照度环境"
+          }
+        }
+      },
+      {
+        "min": 100,
+        "max": 140,
+        "label": "中等偏暗",
+        "prompt_zh": "阴天漫射光，柔和暗调，漫射光照",
+        "prompt_en": "overcast diffused light, soft dim tone, diffused illumination",
+        "note": "阴天户外场景",
+        "prompt_zh_native": "阴天漫射光，柔和暗调，漫射光照",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "阴天漫射光，柔和暗调，漫射光照"
+          }
+        }
+      },
+      {
+        "min": 140,
+        "max": 180,
+        "label": "正常亮度",
+        "prompt_zh": "正常日间光照，明亮自然光，光线充足",
+        "prompt_en": "normal daylight, bright natural light, well-lit",
+        "note": "晴天户外",
+        "prompt_zh_native": "光线充足，明亮自然光，正常日间光照",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "光线充足，明亮自然光，正常日间光照"
+          }
+        }
+      },
+      {
+        "min": 180,
+        "max": 255,
+        "label": "高亮",
+        "prompt_zh": "明亮过曝感，强光照射，高调画面",
+        "prompt_en": "bright overexposed feel, strong light, high-key",
+        "note": "雪地/沙漠/白内景",
+        "prompt_zh_native": "高调画面，明亮通透，强光照射",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "高调画面，明亮通透，强光照射"
+          }
+        }
+      }
+    ]
+  },
+  "contrast": {
+    "description": "对比度（0-1，基于百分位差）",
+    "ranges": [
+      {
+        "min": 0.0,
+        "max": 0.5,
+        "label": "低对比",
+        "prompt_zh": "(flat lighting:1.3), 柔和平光",
+        "prompt_en": "(flat lighting:1.3), soft flat light",
+        "note": "v3.2.2验证：中文\"低对比度\"被PE忽略，英文+权重1.3才有效",
+        "prompt_zh_native": "柔和平光，光影柔和，低对比度",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "柔和平光，光影柔和，低对比度"
+          }
+        }
+      },
+      {
+        "min": 0.5,
+        "max": 0.75,
+        "label": "中等对比",
+        "prompt_zh": "中等对比度，自然光影对比",
+        "prompt_en": "moderate contrast, natural light-shadow contrast",
+        "note": "最常见范围",
+        "prompt_zh_native": "中等对比度，自然光影对比",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "中等对比度，自然光影对比"
+          }
+        }
+      },
+      {
+        "min": 0.75,
+        "max": 1.0,
+        "label": "高对比",
+        "prompt_zh": "高对比度，强明暗对比，硬光效果",
+        "prompt_en": "high contrast, strong chiaroscuro, hard light effect",
+        "note": "黑色电影/正午阳光",
+        "prompt_zh_native": "对比度强烈，高反差光影，硬光效果",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "对比度强烈，高反差光影，硬光效果"
+          }
+        }
+      }
+    ]
+  },
+  "sky_ratio": {
+    "description": "天空占比（0-1，画面顶部1/5区域蓝色像素比例）",
+    "ranges": [
+      {
+        "min": 0.0,
+        "max": 0.02,
+        "label": "无天空",
+        "prompt_zh": "近景特写（⚠️禁用\"no sky\"/\"无天空\"，触发语义泄漏）",
+        "prompt_en": "close-up shot (⚠️ \"no sky\" causes semantic leakage)",
+        "note": "v3.2.2验证：\"no sky\"/\"无天空\"触发语义泄漏→用\"近景特写\"正向替代",
+        "prompt_zh_native": "近景特写",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "近景特写"
+          }
+        }
+      },
+      {
+        "min": 0.02,
+        "max": 0.1,
+        "label": "少量天空",
+        "prompt_zh": "近景特写（⚠️禁用\"no sky\"/\"无天空\"）",
+        "prompt_en": "close-up shot (⚠️ \"no sky\" causes semantic leakage)",
+        "note": "v3.2.2验证：同上，用近景特写正向替代",
+        "prompt_zh_native": "近景特写",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "近景特写"
+          }
+        }
+      },
+      {
+        "min": 0.1,
+        "max": 0.3,
+        "label": "中等天空",
+        "prompt_zh": "天空可见，中景构图，天空占画面上方",
+        "prompt_en": "sky visible, medium shot, sky in upper frame",
+        "note": "中景/中远景",
+        "prompt_zh_native": "天空可见，中景构图，天空占画面上方",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "天空可见，中景构图，天空占画面上方"
+          }
+        }
+      },
+      {
+        "min": 0.3,
+        "max": 1.0,
+        "label": "大天空",
+        "prompt_zh": "开阔天空，远景构图，天空占画面大部分",
+        "prompt_en": "expansive sky, wide shot, sky dominates frame",
+        "note": "远景/大全景",
+        "prompt_zh_native": "开阔天空，远景构图，天空占画面大部分",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "开阔天空，远景构图，天空占画面大部分"
+          }
+        }
+      }
+    ]
+  },
+  "horizon_ratio": {
+    "description": "地平线位置（0=顶部，1=底部，0.5=中间）",
+    "ranges": [
+      {
+        "min": 0.0,
+        "max": 0.3,
+        "label": "高地平线",
+        "prompt_zh": "高地平线，俯视构图，地面占大部分画面",
+        "prompt_en": "high horizon, overhead composition, ground dominates",
+        "note": "俯拍"
+      },
+      {
+        "min": 0.3,
+        "max": 0.55,
+        "label": "中地平线",
+        "prompt_zh": "地平线居中偏上，平视构图",
+        "prompt_en": "centered horizon, eye-level composition",
+        "note": "平视，最常见"
+      },
+      {
+        "min": 0.55,
+        "max": 0.75,
+        "label": "低地平线",
+        "prompt_zh": "低地平线，天空占较大比例，略仰视",
+        "prompt_en": "low horizon, sky prominent, slight low angle",
+        "note": "略仰拍"
+      },
+      {
+        "min": 0.75,
+        "max": 1.0,
+        "label": "极低地平线",
+        "prompt_zh": "极低地平线，仰视构图，天空为主",
+        "prompt_en": "very low horizon, low-angle composition, sky dominant",
+        "note": "强仰拍"
+      }
+    ]
+  },
+  "ground_ratio": {
+    "description": "地面占比（0-1，画面底部30%区域地面特征像素比例）",
+    "ranges": [
+      {
+        "min": 0.0,
+        "max": 0.15,
+        "label": "无地面",
+        "prompt_zh": "无地面可见，空中/高空视角",
+        "prompt_en": "no ground visible, aerial/high angle view",
+        "note": "航拍或俯瞰"
+      },
+      {
+        "min": 0.15,
+        "max": 0.4,
+        "label": "少量地面",
+        "prompt_zh": "少量地面，中景构图，地面在画面底部",
+        "prompt_en": "minimal ground, medium shot, ground at bottom",
+        "note": "中景/近景"
+      },
+      {
+        "min": 0.4,
+        "max": 1.0,
+        "label": "大量地面",
+        "prompt_zh": "地面广阔，远景构图，地面占画面大部分",
+        "prompt_en": "expansive ground, wide shot, ground dominates frame",
+        "note": "远景/大全景"
+      }
+    ]
+  },
+  "night_score": {
+    "description": "夜景得分（0-1，暗像素占比）",
+    "ranges": [
+      {
+        "min": 0.0,
+        "max": 0.05,
+        "label": "日景",
+        "prompt_zh": "日间场景，充足光线",
+        "prompt_en": "daytime scene, ample lighting",
+        "note": "正常日间",
+        "prompt_zh_native": "日间场景，充足光线",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "日间场景，充足光线"
+          }
+        }
+      },
+      {
+        "min": 0.05,
+        "max": 0.2,
+        "label": "黄昏/阴天",
+        "prompt_zh": "dusk lighting, golden hour余晖, 暗淡日间",
+        "prompt_en": "dusk lighting, golden hour glow, dim daylight",
+        "note": "黄昏/阴天",
+        "prompt_zh_native": "黄昏暖光，暗淡日间",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "黄昏暖光，暗淡日间"
+          }
+        }
+      },
+      {
+        "min": 0.2,
+        "max": 0.4,
+        "label": "暮光",
+        "prompt_zh": "太阳低悬地平线, 黄昏场景",
+        "prompt_en": "sun low on horizon, dusk scene",
+        "prompt_zh_native": "太阳低悬地平线，黄昏场景",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "太阳低悬地平线，黄昏场景"
+          }
+        }
+      },
+      {
+        "min": 0.4,
+        "max": 1.0,
+        "label": "夜景",
+        "prompt_zh": "dark-toned, 夜幕下，暗夜场景，人工光源",
+        "prompt_en": "dark-toned, under night sky, dark scene, artificial light",
+        "note": "v3.2.2: dark-toned是4.5手册验证词，夜景效果>中文",
+        "prompt_zh_native": "夜幕下，暗夜场景，人工光源",
+        "prompt_locale": {
+          "zh-CN": {
+            "jimeng": "夜幕下，暗夜场景，人工光源"
+          }
+        }
+      }
+    ]
+  }
+}

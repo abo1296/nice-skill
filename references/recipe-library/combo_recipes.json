@@ -1,0 +1,250 @@
+[
+ {
+  "id": "combo_opening_hook",
+  "name": "开场 5 秒钩子",
+  "when": "第一段就要抓住观众：冲突、反应、切走",
+  "total_duration": [4, 6],
+  "beats": [
+   {"recipe": "shot_opening_hook", "duration": [2, 3]},
+   {"recipe": "shot_reaction_beat", "duration": [1, 2]},
+   {"recipe": "shot_blackout_hook", "duration": [1, 2]}
+  ],
+  "note": "第一个动作必须是可见的身体冲突，不要用旁白开场。",
+  "tags": ["组合", "开场", "钩子", "5秒"]
+ },
+ {
+  "id": "combo_three_beat_reveal",
+  "name": "三段式反转",
+  "when": "小段落：铺垫 → 反转信息 → 对方反应",
+  "total_duration": [5, 9],
+  "beats": [
+   {"recipe": "shot_over_shoulder_confrontation", "duration": [2, 3]},
+   {"recipe": "shot_close_reversal", "duration": [2, 3]},
+   {"recipe": "shot_reaction_beat", "duration": [1, 2]}
+  ],
+  "note": "反转镜必须给到说关键信息的人；反应镜只给听者，不要抢台词。",
+  "tags": ["组合", "反转", "三段", "对话"]
+ },
+ {
+  "id": "combo_ending_hook",
+  "name": "结尾 8 秒钩子",
+  "when": "结尾：威胁/交易 → 回眸/停顿 → 黑屏",
+  "total_duration": [6, 10],
+  "beats": [
+   {"recipe": "shot_whisper_threat", "duration": [2, 4]},
+   {"recipe": "shot_ending_lookback", "duration": [2, 3]},
+   {"recipe": "shot_blackout_hook", "duration": [1, 2]}
+  ],
+  "note": "最后一句必须是问题或交易，不要解释完再黑屏。",
+  "tags": ["组合", "结尾", "钩子", "黑屏"]
+ },
+ {
+  "id": "combo_dialogue_exchange",
+  "name": "对话来回",
+  "when": "两人一来一回说 2–3 句，需要保持轴线",
+  "total_duration": [5, 9],
+  "beats": [
+   {"recipe": "shot_reverse_shot", "duration": [2, 3]},
+   {"recipe": "shot_silent_beat", "duration": [1, 2]},
+   {"recipe": "shot_reverse_shot", "duration": [2, 3]}
+  ],
+  "note": "正反打不要越轴；沉默拍给观众消化，不要加台词。",
+  "tags": ["组合", "对话", "正反打", "停顿"]
+ },
+ {
+  "id": "combo_evidence_reveal",
+  "name": "证据揭示",
+  "when": "一件证据被亮出，众人态度翻转",
+  "total_duration": [6, 11],
+  "beats": [
+   {"recipe": "shot_prop_closeup", "duration": [2, 3]},
+   {"recipe": "shot_crowd_recoil", "duration": [2, 4]},
+   {"recipe": "shot_power_low_high", "duration": [2, 3]}
+  ],
+  "note": "先给物证，再给人群反应，最后给权力关系；顺序不要倒。",
+  "tags": ["组合", "证据", "翻转", "群像"]
+ },
+ {
+  "id": "combo_establishing_three",
+  "name": "建立三镜（环境→人物→细节）",
+  "when": "新场景开场，用三镜交代空间、主体和关键道具",
+  "total_duration": [7, 13],
+  "beats": [
+   {"recipe": "shot_establishing", "duration": [3, 5]},
+   {"recipe": "shot_walk_toward_camera", "duration": [2, 4]},
+   {"recipe": "shot_prop_closeup", "duration": [2, 4]}
+  ],
+  "note": "环境镜不露人；人物镜给方向和服装；道具镜给本场要用的东西。三镜不要重复同一信息。",
+  "tags": ["组合", "建立", "环境", "开场", "三镜"]
+ },
+ {
+  "id": "combo_face_slap",
+  "name": "打脸三镜（挑衅→出手→众人反应）",
+  "when": "短剧爽点：对方挑衅，主角出手或反证，众人态度翻转",
+  "total_duration": [6, 12],
+  "beats": [
+   {"recipe": "shot_opening_hook", "duration": [2, 3]},
+   {"recipe": "shot_emotional_burst", "duration": [2, 4]},
+   {"recipe": "shot_crowd_recoil", "duration": [2, 4]}
+  ],
+  "note": "出手镜要有明确受力方向；反应镜给旁观者，不要给主角特写收尾。",
+  "tags": ["组合", "打脸", "爽点", "冲突", "群像"]
+ },
+ {
+  "id": "combo_chase",
+  "name": "追逐三镜（发现→追击→逼停）",
+  "when": "人物发现目标后追出去，最后被逼停或追上",
+  "total_duration": [7, 13],
+  "beats": [
+   {"recipe": "shot_low_angle_feet", "duration": [2, 3]},
+   {"recipe": "shot_handheld_follow", "duration": [3, 5]},
+   {"recipe": "shot_object_grab", "duration": [2, 4]}
+  ],
+  "note": "脚步镜先给方向；手持镜给速度；最后一镜必须让追逐有结果，不要停在跑。",
+  "tags": ["组合", "追逐", "动作", "手持", "逼停"]
+ },
+ {
+  "id": "combo_emotional_escalation",
+  "name": "情绪递进（压抑→爆发→余震）",
+  "when": "一段情绪戏从忍住到爆发，再落到沉默",
+  "total_duration": [7, 14],
+  "beats": [
+   {"recipe": "shot_silent_beat", "duration": [2, 3]},
+   {"recipe": "shot_emotional_burst", "duration": [3, 5]},
+   {"recipe": "shot_tear_hold", "duration": [2, 4]}
+  ],
+  "note": "先压住再爆；爆发后不要马上切走，给一个强忍的余震镜。",
+  "tags": ["组合", "情绪", "递进", "爆发", "余震"]
+ },
+ {
+  "id": "combo_product_three",
+  "name": "产品三段（细节→功能→结果）",
+  "when": "15–20 秒产品演示：先材质，再使用，再结果",
+  "total_duration": [9, 16],
+  "beats": [
+   {"recipe": "shot_product_demo", "duration": [4, 6]},
+   {"recipe": "shot_prop_closeup", "duration": [2, 4]},
+   {"recipe": "shot_product_hero", "duration": [3, 6]}
+  ],
+  "note": "功能镜必须看到操作和结果；英雄镜收气质，不要再塞卖点文字。",
+  "tags": ["组合", "产品", "广告", "功能", "演示"]
+ },
+ {
+  "id": "combo_memory_insert",
+  "name": "回忆插叙（现在→过去→现在）",
+  "when": "用一段回忆解释当前情绪，再回到现在",
+  "total_duration": [8, 14],
+  "beats": [
+   {"recipe": "shot_close_reversal", "duration": [2, 3]},
+   {"recipe": "shot_flashback_memory", "duration": [4, 7]},
+   {"recipe": "shot_reaction_beat", "duration": [2, 4]}
+  ],
+  "note": "回忆要有可辨认的光/色/画质差异；回现在的第一镜必须接住情绪，不要换场。",
+  "tags": ["组合", "回忆", "插叙", "闪回", "情绪"]
+ },
+ {
+  "id": "combo_suspense_reveal",
+  "name": "悬念揭示（遮挡→移开→反应）",
+  "when": "先挡住关键信息，再移开揭晓，最后给反应",
+  "total_duration": [6, 11],
+  "beats": [
+   {"recipe": "shot_object_transition", "duration": [2, 3]},
+   {"recipe": "shot_prop_closeup", "duration": [2, 4]},
+   {"recipe": "shot_reaction_beat", "duration": [2, 4]}
+  ],
+  "note": "遮挡物必须自然存在；揭示镜只给信息，不给解释；反应镜承担情绪。",
+  "tags": ["组合", "悬念", "揭示", "遮挡", "反应"]
+ },
+ {
+  "id": "combo_misunderstanding",
+  "name": "误会→解释（三镜）",
+  "when": "短剧里一句没听清/看错，关系急转，再解释回来",
+  "total_duration": [6, 11],
+  "beats": [
+   {"recipe": "shot_over_shoulder_confrontation", "duration": [2, 3]},
+   {"recipe": "shot_close_reversal", "duration": [2, 4]},
+   {"recipe": "shot_reaction_beat", "duration": [2, 4]}
+  ],
+  "note": "误会的信物/半句话要提前给到；解释镜不要变成旁白说明。",
+  "tags": ["组合", "误会", "解释", "关系", "反转"]
+ },
+ {
+  "id": "combo_negotiation",
+  "name": "谈判拉扯（三镜）",
+  "when": "双方围绕一个条件来回压价/交换",
+  "total_duration": [7, 12],
+  "beats": [
+   {"recipe": "shot_over_shoulder_confrontation", "duration": [2, 3]},
+   {"recipe": "shot_overhead_table", "duration": [2, 4]},
+   {"recipe": "shot_hand_offer", "duration": [2, 4]}
+  ],
+  "note": "条件要具体到可看见的物件/数字；最后递出或收回，让谈判有落点。",
+  "tags": ["组合", "谈判", "拉扯", "条件", "交易"]
+ },
+ {
+  "id": "combo_interrogation",
+  "name": "审问（三镜）",
+  "when": "一问一答逼出信息，空间封闭、权力不对等",
+  "total_duration": [7, 12],
+  "beats": [
+   {"recipe": "shot_overhead_table", "duration": [2, 4]},
+   {"recipe": "shot_power_low_high", "duration": [3, 5]},
+   {"recipe": "shot_silent_beat", "duration": [2, 3]}
+  ],
+  "note": "审问的张力在沉默，不在台词量；最后一拍要留下没说出口的东西。",
+  "tags": ["组合", "审问", "权力", "沉默", "封闭空间"]
+ },
+ {
+  "id": "combo_confession",
+  "name": "告白/摊牌（三镜）",
+  "when": "角色把藏了很久的话说出口，关系不可逆",
+  "total_duration": [7, 13],
+  "beats": [
+   {"recipe": "shot_tear_hold", "duration": [2, 3]},
+   {"recipe": "shot_close_reversal", "duration": [3, 5]},
+   {"recipe": "shot_reaction_beat", "duration": [2, 4]}
+  ],
+  "note": "先给忍住的情绪，再给说出口，最后给听者；不要把台词拆成旁白。",
+  "tags": ["组合", "告白", "摊牌", "情绪", "关系"]
+ },
+ {
+  "id": "combo_farewell",
+  "name": "离别（三镜）",
+  "when": "一个人离开，留下的人停在原地",
+  "total_duration": [8, 14],
+  "beats": [
+   {"recipe": "shot_ending_lookback", "duration": [2, 4]},
+   {"recipe": "shot_walk_toward_camera", "duration": [3, 5]},
+   {"recipe": "shot_still_life", "duration": [2, 4]}
+  ],
+  "note": "回眸之后不要再解释；最后一个静物承担余味。",
+  "tags": ["组合", "离别", "回眸", "余味", "静物"]
+ },
+ {
+  "id": "combo_montage",
+  "name": "时间流逝蒙太奇",
+  "when": "用 3–4 个镜头压缩时间（准备、等待、季节变化）",
+  "total_duration": [8, 15],
+  "beats": [
+   {"recipe": "shot_still_life", "duration": [2, 3]},
+   {"recipe": "shot_light_shift", "duration": [2, 4]},
+   {"recipe": "shot_time_lapse", "duration": [2, 4]},
+   {"recipe": "shot_match_cut", "duration": [2, 4]}
+  ],
+  "note": "每个镜头给一个时间标记（光/物件/季节），不要重复同一信息。",
+  "tags": ["组合", "蒙太奇", "时间", "流逝", "压缩"]
+ },
+ {
+  "id": "combo_parallel_cut",
+  "name": "平行剪辑（两条线）",
+  "when": "两个空间同时发生，最后汇合或互相解释",
+  "total_duration": [10, 18],
+  "beats": [
+   {"recipe": "shot_handheld_follow", "duration": [3, 5]},
+   {"recipe": "shot_door_crack_peek", "duration": [2, 4]},
+   {"recipe": "shot_handheld_follow", "duration": [3, 5]}
+  ],
+  "note": "两条线要有可对照的动作或声音；最后一镜必须让两条线发生关系。",
+  "tags": ["组合", "平行", "剪辑", "双线", "汇合"]
+ }
+]

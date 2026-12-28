@@ -1,0 +1,89 @@
+{
+  "kind": "declarative",
+  "schema_version": "1.2.0",
+  "media_type": "video",
+  "meta": {
+    "name": "WanGP MiniMax H3 Ref2VA (Local)",
+    "author": "user",
+    "version": "1.0.0",
+    "description": "本地 WanGP 的 MiniMax H3 Ref2VA Pruned（20B int8）参考生视频，经 arcreel-h3-shim 暴露为「提交+轮询」HTTP 接口。以角色/场景/道具资产图作参考，自带立体声音频。",
+    "hints": {
+      "suggested_models": [
+        { "id": "minimax_h3_ref2va_pruned" }
+      ]
+    }
+  },
+  "auth": {
+    "headers": {
+      "Authorization": "Bearer {{ api_key }}"
+    }
+  },
+  "inputs": {
+    "first_frame": {
+      "source": "start_image",
+      "encoding": "data_uri"
+    },
+    "last_frame": {
+      "source": "end_image",
+      "encoding": "data_uri"
+    },
+    "refs": {
+      "source": "reference_images",
+      "encoding": "data_uri"
+    }
+  },
+  "defaults": {
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "seed": -1
+  },
+  "submit": {
+    "method": "POST",
+    "url": "{{ base_url }}/videos",
+    "body": {
+      "model_type": "{{ model }}",
+      "prompt": "{{ prompt }}",
+      "aspect_ratio": "{{ aspect_ratio }}",
+      "duration_seconds": "{{ duration }}",
+      "seed": "{{ seed }}",
+      "image_start": "{{ inputs.first_frame }}",
+      "image_end": "{{ inputs.last_frame }}",
+      "reference_images": [
+        {
+          "$each": {
+            "in": "inputs.refs",
+            "as": "ref",
+            "item": "{{ ref }}"
+          }
+        }
+      ]
+    },
+    "extract": {
+      "task_id": ["$.id"],
+      "error": ["$.error"]
+    }
+  },
+  "poll": {
+    "method": "GET",
+    "url": "{{ base_url }}/videos/{{ task_id }}",
+    "extract": {
+      "status": ["$.status"],
+      "video_url": ["$.video_url"],
+      "error": ["$.error"]
+    }
+  },
+  "status_map": {
+    "queued": "queued",
+    "loading": "queued",
+    "running": "running",
+    "succeeded": "succeeded",
+    "failed": "failed"
+  },
+  "capabilities": {
+    "text_to_video": true,
+    "first_frame": true,
+    "last_frame": true,
+    "max_reference_images": 5,
+    "audio_track": "always_on"
+  }
+}

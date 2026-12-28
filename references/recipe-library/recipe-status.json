@@ -1,0 +1,17 @@
+{
+  "definition": "verified = 至少用真实生产稿跑过变量填充或编译；unverified = 只做过结构校验，未出过片。",
+  "verified": [
+    "shot_close_reversal",
+    "shot_over_shoulder_confrontation",
+    "shot_continuous_take",
+    "shot_object_transition",
+    "shot_product_demo"
+  ],
+  "notes": {
+    "shot_close_reversal": "recipe_apply 实填 + retire-marriage E1S06 变量",
+    "shot_over_shoulder_confrontation": "retire-marriage E1S03 一键编译通过",
+    "shot_continuous_take": "recipe_apply 实填验证动作链",
+    "shot_object_transition": "recipe_apply 实填验证遮挡转场",
+    "shot_product_demo": "recipe_apply 实填验证产品演示三段"
+  }
+}

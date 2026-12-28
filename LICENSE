@@ -1,0 +1,35 @@
+nice-skill 非商用许可协议（保留所有权利）
+nice-skill License — Non-Commercial, All Rights Reserved
+
+Copyright (c) 2026 abo1296. All rights reserved.
+
+一、允许（免费）
+1. 个人学习、研究、非商业教学使用；
+2. 在非商业项目中复制、修改、合并本仓库的自有部分
+   （SKILL.md、scripts/、runtime/、tests/、自有 references/）；
+3. 转载 / 再分发须保留本协议与署名，并注明来源仓库链接。
+
+二、禁止（未经作者书面许可）
+1. 任何商业用途，包括但不限于：出售、付费课程 / 训练营、付费社群、
+   商业咨询或代做交付、SaaS / 托管服务、以本仓库内容为主的商业生产使用；
+2. 将本仓库内容整体或部分打包出售、嵌入付费产品；
+3. 移除或篡改版权声明与署名。
+
+三、第三方内容
+references/vendor/ 下的第三方内容不在本协议范围内，版权归各自原作者所有，
+来源与许可证状态见 references/vendor/PROVENANCE.md。
+
+四、免责声明
+本仓库内容按“现状”提供，不附带任何明示或默示的担保；
+因使用本仓库内容产生的任何损失，作者不承担责任。
+
+商业授权请联系 GitHub @abo1296。
+
+-------------------------------------------------------------------------------
+English summary (the Chinese text above prevails):
+Free for personal study, research and non-commercial use, provided this
+license and attribution are kept. Commercial use of any kind is prohibited
+without written permission from the author. Third-party material under
+references/vendor/ is excluded and remains the property of its respective
+authors (see references/vendor/PROVENANCE.md). Provided "as is", without
+warranty of any kind.

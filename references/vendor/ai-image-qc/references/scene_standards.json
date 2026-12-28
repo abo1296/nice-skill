@@ -1,0 +1,5126 @@
+{
+  "scene_standards": {
+    "SS-001": {
+      "name_zh": "夜晚暖色调高饱和高对比度无天空户外",
+      "combo_key": "夜-暖-高饱-高对-无天-外",
+      "frame_count": 409,
+      "categories": [
+        "夜",
+        "暖",
+        "高饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.997,
+          "min": 0.698,
+          "max": 1.296
+        },
+        "avg_saturation": {
+          "median": 145.0,
+          "min": 101.5,
+          "max": 188.5
+        },
+        "contrast": {
+          "median": 0.95,
+          "min": 0.665,
+          "max": 1.235
+        },
+        "avg_brightness": {
+          "median": 32.3,
+          "min": 22.61,
+          "max": 41.99
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.817,
+          "min": 0.617,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.161,
+          "min": 0,
+          "max": 0.361
+        }
+      }
+    },
+    "SS-002": {
+      "name_zh": "夜晚冷色调高饱和高对比度无天空户外",
+      "combo_key": "夜-冷-高饱-高对-无天-外",
+      "frame_count": 242,
+      "categories": [
+        "夜",
+        "冷",
+        "高饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.015,
+          "min": 0.01,
+          "max": 0.019
+        },
+        "avg_saturation": {
+          "median": 143.25,
+          "min": 100.275,
+          "max": 186.225
+        },
+        "contrast": {
+          "median": 0.916,
+          "min": 0.641,
+          "max": 1.191
+        },
+        "avg_brightness": {
+          "median": 27.55,
+          "min": 19.285,
+          "max": 35.815
+        },
+        "sky_ratio": {
+          "median": 0.004,
+          "min": 0,
+          "max": 0.154
+        },
+        "night_score": {
+          "median": 0.9015,
+          "min": 0.702,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.142,
+          "min": 0,
+          "max": 0.342
+        }
+      }
+    },
+    "SS-003": {
+      "name_zh": "黄昏暮光暖色调高饱和高对比度无天空户外",
+      "combo_key": "暮-暖-高饱-高对-有天-外",
+      "frame_count": 187,
+      "categories": [
+        "暮",
+        "暖",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.998,
+          "min": 0.699,
+          "max": 1.297
+        },
+        "avg_saturation": {
+          "median": 141.1,
+          "min": 98.77,
+          "max": 183.43
+        },
+        "contrast": {
+          "median": 0.923,
+          "min": 0.646,
+          "max": 1.2
+        },
+        "avg_brightness": {
+          "median": 66.8,
+          "min": 46.76,
+          "max": 86.84
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.449,
+          "min": 0.249,
+          "max": 0.649
+        },
+        "indoor_score": {
+          "median": 0.331,
+          "min": 0.131,
+          "max": 0.531
+        }
+      }
+    },
+    "SS-004": {
+      "name_zh": "夜晚暖色调中等饱和高对比度无天空户外",
+      "combo_key": "夜-暖-中饱-高对-无天-外",
+      "frame_count": 123,
+      "categories": [
+        "夜",
+        "暖",
+        "中饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.973,
+          "min": 0.681,
+          "max": 1.265
+        },
+        "avg_saturation": {
+          "median": 81.3,
+          "min": 56.91,
+          "max": 105.69
+        },
+        "contrast": {
+          "median": 0.948,
+          "min": 0.664,
+          "max": 1.232
+        },
+        "avg_brightness": {
+          "median": 33.5,
+          "min": 23.45,
+          "max": 43.55
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.818,
+          "min": 0.618,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.167,
+          "min": 0,
+          "max": 0.367
+        }
+      }
+    },
+    "SS-005": {
+      "name_zh": "黄昏暮光暖色调中等饱和高对比度无天空户外",
+      "combo_key": "暮-暖-中饱-高对-有天-外",
+      "frame_count": 116,
+      "categories": [
+        "暮",
+        "暖",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.956,
+          "min": 0.669,
+          "max": 1.243
+        },
+        "avg_saturation": {
+          "median": 82.55,
+          "min": 57.785,
+          "max": 107.315
+        },
+        "contrast": {
+          "median": 0.92,
+          "min": 0.644,
+          "max": 1.196
+        },
+        "avg_brightness": {
+          "median": 68.9,
+          "min": 48.23,
+          "max": 89.57
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.437,
+          "min": 0.237,
+          "max": 0.637
+        },
+        "indoor_score": {
+          "median": 0.3405,
+          "min": 0.141,
+          "max": 0.54
+        }
+      }
+    },
+    "SS-006": {
+      "name_zh": "黄昏暮光冷色调高饱和高对比度天空可见户外",
+      "combo_key": "暮-冷-高饱-高对-有天-外",
+      "frame_count": 100,
+      "categories": [
+        "暮",
+        "冷",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.047,
+          "min": 0.033,
+          "max": 0.061
+        },
+        "avg_saturation": {
+          "median": 150.6,
+          "min": 105.42,
+          "max": 195.78
+        },
+        "contrast": {
+          "median": 0.8885,
+          "min": 0.622,
+          "max": 1.155
+        },
+        "avg_brightness": {
+          "median": 69.15,
+          "min": 48.405,
+          "max": 89.895
+        },
+        "sky_ratio": {
+          "median": 0.4905,
+          "min": 0.341,
+          "max": 0.64
+        },
+        "night_score": {
+          "median": 0.412,
+          "min": 0.212,
+          "max": 0.612
+        },
+        "indoor_score": {
+          "median": 0.1615,
+          "min": 0,
+          "max": 0.362
+        }
+      }
+    },
+    "SS-007": {
+      "name_zh": "夜晚冷色调高饱和高对比度天空可见户外",
+      "combo_key": "夜-冷-高饱-高对-有天-外",
+      "frame_count": 88,
+      "categories": [
+        "夜",
+        "冷",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.0065,
+          "min": 0.005,
+          "max": 0.008
+        },
+        "avg_saturation": {
+          "median": 176.8,
+          "min": 123.76,
+          "max": 229.84
+        },
+        "contrast": {
+          "median": 0.943,
+          "min": 0.66,
+          "max": 1.226
+        },
+        "avg_brightness": {
+          "median": 36.15,
+          "min": 25.305,
+          "max": 46.995
+        },
+        "sky_ratio": {
+          "median": 0.205,
+          "min": 0.055,
+          "max": 0.355
+        },
+        "night_score": {
+          "median": 0.7905,
+          "min": 0.591,
+          "max": 0.99
+        },
+        "indoor_score": {
+          "median": 0.126,
+          "min": 0,
+          "max": 0.326
+        }
+      }
+    },
+    "SS-008": {
+      "name_zh": "夜晚暖色调高饱和高对比度无天空室内",
+      "combo_key": "夜-暖-高饱-高对-无天-内",
+      "frame_count": 88,
+      "categories": [
+        "夜",
+        "暖",
+        "高饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.9615,
+          "min": 0.673,
+          "max": 1.25
+        },
+        "avg_saturation": {
+          "median": 171.05,
+          "min": 119.735,
+          "max": 222.365
+        },
+        "contrast": {
+          "median": 0.813,
+          "min": 0.569,
+          "max": 1.057
+        },
+        "avg_brightness": {
+          "median": 32.2,
+          "min": 22.54,
+          "max": 41.86
+        },
+        "sky_ratio": {
+          "median": 0.0015,
+          "min": 0,
+          "max": 0.151
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.5185,
+          "min": 0.318,
+          "max": 0.718
+        }
+      }
+    },
+    "SS-009": {
+      "name_zh": "夜晚中性色调高饱和高对比度无天空户外",
+      "combo_key": "夜-中-高饱-高对-无天-外",
+      "frame_count": 76,
+      "categories": [
+        "夜",
+        "中",
+        "高饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.517,
+          "min": 0.362,
+          "max": 0.672
+        },
+        "avg_saturation": {
+          "median": 136.8,
+          "min": 95.76,
+          "max": 177.84
+        },
+        "contrast": {
+          "median": 0.951,
+          "min": 0.666,
+          "max": 1.236
+        },
+        "avg_brightness": {
+          "median": 31.45,
+          "min": 22.015,
+          "max": 40.885
+        },
+        "sky_ratio": {
+          "median": 0.0025,
+          "min": 0,
+          "max": 0.152
+        },
+        "night_score": {
+          "median": 0.8415,
+          "min": 0.641,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.157,
+          "min": 0,
+          "max": 0.357
+        }
+      }
+    },
+    "SS-010": {
+      "name_zh": "白天冷色调高饱和高对比度天空可见户外",
+      "combo_key": "日-冷-高饱-高对-有天-外",
+      "frame_count": 76,
+      "categories": [
+        "日",
+        "冷",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.1565,
+          "min": 0.11,
+          "max": 0.203
+        },
+        "avg_saturation": {
+          "median": 125.2,
+          "min": 87.64,
+          "max": 162.76
+        },
+        "contrast": {
+          "median": 0.828,
+          "min": 0.58,
+          "max": 1.076
+        },
+        "avg_brightness": {
+          "median": 113.6,
+          "min": 79.52,
+          "max": 147.68
+        },
+        "sky_ratio": {
+          "median": 0.7515,
+          "min": 0.601,
+          "max": 0.901
+        },
+        "night_score": {
+          "median": 0.148,
+          "min": 0,
+          "max": 0.348
+        },
+        "indoor_score": {
+          "median": 0.14,
+          "min": 0,
+          "max": 0.34
+        }
+      }
+    },
+    "SS-011": {
+      "name_zh": "白天暖色调高饱和高对比度无天空室内",
+      "combo_key": "日-暖-高饱-高对-无天-内",
+      "frame_count": 71,
+      "categories": [
+        "日",
+        "暖",
+        "高饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.976,
+          "min": 0.683,
+          "max": 1.269
+        },
+        "avg_saturation": {
+          "median": 128.8,
+          "min": 90.16,
+          "max": 167.44
+        },
+        "contrast": {
+          "median": 0.836,
+          "min": 0.585,
+          "max": 1.087
+        },
+        "avg_brightness": {
+          "median": 116.2,
+          "min": 81.34,
+          "max": 151.06
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.115,
+          "min": 0,
+          "max": 0.315
+        },
+        "indoor_score": {
+          "median": 0.565,
+          "min": 0.365,
+          "max": 0.765
+        }
+      }
+    },
+    "SS-012": {
+      "name_zh": "夜晚冷色调高饱和低对比度无天空室内",
+      "combo_key": "夜-冷-高饱-低对-无天-内",
+      "frame_count": 71,
+      "categories": [
+        "夜",
+        "冷",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.073,
+          "min": 0.051,
+          "max": 0.095
+        },
+        "avg_saturation": {
+          "median": 166.6,
+          "min": 116.62,
+          "max": 216.58
+        },
+        "contrast": {
+          "median": 0.528,
+          "min": 0.37,
+          "max": 0.686
+        },
+        "avg_brightness": {
+          "median": 50.8,
+          "min": 35.56,
+          "max": 66.04
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.5,
+          "min": 0.3,
+          "max": 0.7
+        }
+      }
+    },
+    "SS-013": {
+      "name_zh": "夜晚暖色调高饱和低对比度无天空室内",
+      "combo_key": "夜-暖-高饱-低对-无天-内",
+      "frame_count": 70,
+      "categories": [
+        "夜",
+        "暖",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.955,
+          "min": 0.668,
+          "max": 1.242
+        },
+        "avg_saturation": {
+          "median": 135.7,
+          "min": 94.99,
+          "max": 176.41
+        },
+        "contrast": {
+          "median": 0.548,
+          "min": 0.384,
+          "max": 0.712
+        },
+        "avg_brightness": {
+          "median": 57.9,
+          "min": 40.53,
+          "max": 75.27
+        },
+        "sky_ratio": {
+          "median": 0.003,
+          "min": 0,
+          "max": 0.153
+        },
+        "night_score": {
+          "median": 0.9955,
+          "min": 0.796,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.5555,
+          "min": 0.355,
+          "max": 0.756
+        }
+      }
+    },
+    "SS-014": {
+      "name_zh": "夜晚冷色调中等饱和高对比度无天空户外",
+      "combo_key": "夜-冷-中饱-高对-无天-外",
+      "frame_count": 58,
+      "categories": [
+        "夜",
+        "冷",
+        "中饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.071,
+          "min": 0.05,
+          "max": 0.092
+        },
+        "avg_saturation": {
+          "median": 78.95,
+          "min": 55.265,
+          "max": 102.635
+        },
+        "contrast": {
+          "median": 0.9495,
+          "min": 0.665,
+          "max": 1.234
+        },
+        "avg_brightness": {
+          "median": 29.0,
+          "min": 20.3,
+          "max": 37.7
+        },
+        "sky_ratio": {
+          "median": 0.005,
+          "min": 0,
+          "max": 0.155
+        },
+        "night_score": {
+          "median": 0.885,
+          "min": 0.685,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.1455,
+          "min": 0,
+          "max": 0.346
+        }
+      }
+    },
+    "SS-015": {
+      "name_zh": "白天暖色调高饱和高对比度无天空户外",
+      "combo_key": "日-暖-高饱-高对-无天-外",
+      "frame_count": 56,
+      "categories": [
+        "日",
+        "暖",
+        "高饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.961,
+          "min": 0.673,
+          "max": 1.249
+        },
+        "avg_saturation": {
+          "median": 132.05,
+          "min": 92.435,
+          "max": 171.665
+        },
+        "contrast": {
+          "median": 0.848,
+          "min": 0.594,
+          "max": 1.102
+        },
+        "avg_brightness": {
+          "median": 91.65,
+          "min": 64.155,
+          "max": 119.145
+        },
+        "sky_ratio": {
+          "median": 0.006,
+          "min": 0,
+          "max": 0.156
+        },
+        "night_score": {
+          "median": 0.1815,
+          "min": 0,
+          "max": 0.382
+        },
+        "indoor_score": {
+          "median": 0.45,
+          "min": 0.25,
+          "max": 0.65
+        }
+      }
+    },
+    "SS-016": {
+      "name_zh": "黄昏暮光冷色调中等饱和高对比度天空可见户外",
+      "combo_key": "暮-冷-中饱-高对-有天-外",
+      "frame_count": 54,
+      "categories": [
+        "暮",
+        "冷",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.1125,
+          "min": 0.079,
+          "max": 0.146
+        },
+        "avg_saturation": {
+          "median": 71.75,
+          "min": 50.225,
+          "max": 93.275
+        },
+        "contrast": {
+          "median": 0.937,
+          "min": 0.656,
+          "max": 1.218
+        },
+        "avg_brightness": {
+          "median": 75.05,
+          "min": 52.535,
+          "max": 97.565
+        },
+        "sky_ratio": {
+          "median": 0.3575,
+          "min": 0.207,
+          "max": 0.507
+        },
+        "night_score": {
+          "median": 0.424,
+          "min": 0.224,
+          "max": 0.624
+        },
+        "indoor_score": {
+          "median": 0.2305,
+          "min": 0.03,
+          "max": 0.43
+        }
+      }
+    },
+    "SS-017": {
+      "name_zh": "白天中性色调中等饱和高对比度天空可见户外",
+      "combo_key": "日-中-中饱-高对-有天-外",
+      "frame_count": 54,
+      "categories": [
+        "日",
+        "中",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.504,
+          "min": 0.353,
+          "max": 0.655
+        },
+        "avg_saturation": {
+          "median": 83.8,
+          "min": 58.66,
+          "max": 108.94
+        },
+        "contrast": {
+          "median": 0.8345,
+          "min": 0.584,
+          "max": 1.085
+        },
+        "avg_brightness": {
+          "median": 116.95,
+          "min": 81.865,
+          "max": 152.035
+        },
+        "sky_ratio": {
+          "median": 0.5515,
+          "min": 0.401,
+          "max": 0.702
+        },
+        "night_score": {
+          "median": 0.1165,
+          "min": 0,
+          "max": 0.317
+        },
+        "indoor_score": {
+          "median": 0.25,
+          "min": 0.05,
+          "max": 0.45
+        }
+      }
+    },
+    "SS-018": {
+      "name_zh": "黄昏暮光暖色调高饱和低对比度天空可见室内",
+      "combo_key": "暮-暖-高饱-低对-有天-内",
+      "frame_count": 51,
+      "categories": [
+        "暮",
+        "暖",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.954,
+          "min": 0.668,
+          "max": 1.24
+        },
+        "avg_saturation": {
+          "median": 144.3,
+          "min": 101.01,
+          "max": 187.59
+        },
+        "contrast": {
+          "median": 0.512,
+          "min": 0.358,
+          "max": 0.666
+        },
+        "avg_brightness": {
+          "median": 106.4,
+          "min": 74.48,
+          "max": 138.32
+        },
+        "sky_ratio": {
+          "median": 0.213,
+          "min": 0.063,
+          "max": 0.363
+        },
+        "night_score": {
+          "median": 0.422,
+          "min": 0.222,
+          "max": 0.622
+        },
+        "indoor_score": {
+          "median": 0.946,
+          "min": 0.746,
+          "max": 1
+        }
+      }
+    },
+    "SS-019": {
+      "name_zh": "白天暖色调中等饱和高对比度无天空室内",
+      "combo_key": "日-暖-中饱-高对-无天-内",
+      "frame_count": 49,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.896,
+          "min": 0.627,
+          "max": 1.165
+        },
+        "avg_saturation": {
+          "median": 78.6,
+          "min": 55.02,
+          "max": 102.18
+        },
+        "contrast": {
+          "median": 0.881,
+          "min": 0.617,
+          "max": 1.145
+        },
+        "avg_brightness": {
+          "median": 126.7,
+          "min": 88.69,
+          "max": 164.71
+        },
+        "sky_ratio": {
+          "median": 0.004,
+          "min": 0,
+          "max": 0.154
+        },
+        "night_score": {
+          "median": 0.1,
+          "min": 0,
+          "max": 0.3
+        },
+        "indoor_score": {
+          "median": 0.607,
+          "min": 0.407,
+          "max": 0.807
+        }
+      }
+    },
+    "SS-020": {
+      "name_zh": "夜晚暖色调中等饱和低对比度无天空室内",
+      "combo_key": "夜-暖-中饱-低对-无天-内",
+      "frame_count": 48,
+      "categories": [
+        "夜",
+        "暖",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.865,
+          "min": 0.605,
+          "max": 1.125
+        },
+        "avg_saturation": {
+          "median": 73.9,
+          "min": 51.73,
+          "max": 96.07
+        },
+        "contrast": {
+          "median": 0.5765,
+          "min": 0.404,
+          "max": 0.749
+        },
+        "avg_brightness": {
+          "median": 48.15,
+          "min": 33.705,
+          "max": 62.595
+        },
+        "sky_ratio": {
+          "median": 0.002,
+          "min": 0,
+          "max": 0.152
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.519,
+          "min": 0.319,
+          "max": 0.719
+        }
+      }
+    },
+    "SS-021": {
+      "name_zh": "黄昏暮光暖色调中等饱和低对比度天空可见室内",
+      "combo_key": "暮-暖-中饱-低对-有天-内",
+      "frame_count": 46,
+      "categories": [
+        "暮",
+        "暖",
+        "中饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.827,
+          "min": 0.579,
+          "max": 1.075
+        },
+        "avg_saturation": {
+          "median": 71.3,
+          "min": 49.91,
+          "max": 92.69
+        },
+        "contrast": {
+          "median": 0.4965,
+          "min": 0.348,
+          "max": 0.645
+        },
+        "avg_brightness": {
+          "median": 116.85,
+          "min": 81.795,
+          "max": 151.905
+        },
+        "sky_ratio": {
+          "median": 0.299,
+          "min": 0.149,
+          "max": 0.449
+        },
+        "night_score": {
+          "median": 0.367,
+          "min": 0.167,
+          "max": 0.567
+        },
+        "indoor_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        }
+      }
+    },
+    "SS-022": {
+      "name_zh": "白天冷色调中等饱和高对比度天空可见户外",
+      "combo_key": "日-冷-中饱-高对-有天-外",
+      "frame_count": 45,
+      "categories": [
+        "日",
+        "冷",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.195,
+          "min": 0.136,
+          "max": 0.254
+        },
+        "avg_saturation": {
+          "median": 74.7,
+          "min": 52.29,
+          "max": 97.11
+        },
+        "contrast": {
+          "median": 0.84,
+          "min": 0.588,
+          "max": 1.092
+        },
+        "avg_brightness": {
+          "median": 115.2,
+          "min": 80.64,
+          "max": 149.76
+        },
+        "sky_ratio": {
+          "median": 0.655,
+          "min": 0.505,
+          "max": 0.805
+        },
+        "night_score": {
+          "median": 0.124,
+          "min": 0,
+          "max": 0.324
+        },
+        "indoor_score": {
+          "median": 0.201,
+          "min": 0.001,
+          "max": 0.401
+        }
+      }
+    },
+    "SS-023": {
+      "name_zh": "黄昏暮光中性色调高饱和高对比度天空可见户外",
+      "combo_key": "暮-中-高饱-高对-有天-外",
+      "frame_count": 45,
+      "categories": [
+        "暮",
+        "中",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.54,
+          "min": 0.378,
+          "max": 0.702
+        },
+        "avg_saturation": {
+          "median": 125.1,
+          "min": 87.57,
+          "max": 162.63
+        },
+        "contrast": {
+          "median": 0.856,
+          "min": 0.599,
+          "max": 1.113
+        },
+        "avg_brightness": {
+          "median": 81.0,
+          "min": 56.7,
+          "max": 105.3
+        },
+        "sky_ratio": {
+          "median": 0.228,
+          "min": 0.078,
+          "max": 0.378
+        },
+        "night_score": {
+          "median": 0.332,
+          "min": 0.132,
+          "max": 0.532
+        },
+        "indoor_score": {
+          "median": 0.265,
+          "min": 0.065,
+          "max": 0.465
+        }
+      }
+    },
+    "SS-024": {
+      "name_zh": "夜晚中性色调中等饱和高对比度无天空户外",
+      "combo_key": "夜-中-中饱-高对-无天-外",
+      "frame_count": 44,
+      "categories": [
+        "夜",
+        "中",
+        "中饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.5505,
+          "min": 0.385,
+          "max": 0.716
+        },
+        "avg_saturation": {
+          "median": 77.95,
+          "min": 54.565,
+          "max": 101.335
+        },
+        "contrast": {
+          "median": 0.9455,
+          "min": 0.662,
+          "max": 1.229
+        },
+        "avg_brightness": {
+          "median": 38.25,
+          "min": 26.775,
+          "max": 49.725
+        },
+        "sky_ratio": {
+          "median": 0.005,
+          "min": 0,
+          "max": 0.155
+        },
+        "night_score": {
+          "median": 0.754,
+          "min": 0.554,
+          "max": 0.954
+        },
+        "indoor_score": {
+          "median": 0.19,
+          "min": 0,
+          "max": 0.39
+        }
+      }
+    },
+    "SS-025": {
+      "name_zh": "夜晚暖色调低饱和高对比度无天空户外",
+      "combo_key": "夜-暖-低饱-高对-无天-外",
+      "frame_count": 40,
+      "categories": [
+        "夜",
+        "暖",
+        "低饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.977,
+          "min": 0.684,
+          "max": 1.27
+        },
+        "avg_saturation": {
+          "median": 35.45,
+          "min": 24.815,
+          "max": 46.085
+        },
+        "contrast": {
+          "median": 0.988,
+          "min": 0.692,
+          "max": 1.284
+        },
+        "avg_brightness": {
+          "median": 32.05,
+          "min": 22.435,
+          "max": 41.665
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.813,
+          "min": 0.613,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.1595,
+          "min": 0,
+          "max": 0.36
+        }
+      }
+    },
+    "SS-026": {
+      "name_zh": "白天冷色调高饱和低对比度天空可见户外",
+      "combo_key": "日-冷-高饱-低对-有天-外",
+      "frame_count": 40,
+      "categories": [
+        "日",
+        "冷",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.054,
+          "min": 0.038,
+          "max": 0.07
+        },
+        "avg_saturation": {
+          "median": 136.8,
+          "min": 95.76,
+          "max": 177.84
+        },
+        "contrast": {
+          "median": 0.562,
+          "min": 0.393,
+          "max": 0.731
+        },
+        "avg_brightness": {
+          "median": 119.65,
+          "min": 83.755,
+          "max": 155.545
+        },
+        "sky_ratio": {
+          "median": 0.8285,
+          "min": 0.678,
+          "max": 0.979
+        },
+        "night_score": {
+          "median": 0.072,
+          "min": 0,
+          "max": 0.272
+        },
+        "indoor_score": {
+          "median": 0.0915,
+          "min": 0,
+          "max": 0.291
+        }
+      }
+    },
+    "SS-027": {
+      "name_zh": "白天暖色调高饱和低对比度天空可见室内",
+      "combo_key": "日-暖-高饱-低对-有天-内",
+      "frame_count": 40,
+      "categories": [
+        "日",
+        "暖",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.9395,
+          "min": 0.658,
+          "max": 1.221
+        },
+        "avg_saturation": {
+          "median": 126.45,
+          "min": 88.515,
+          "max": 164.385
+        },
+        "contrast": {
+          "median": 0.408,
+          "min": 0.286,
+          "max": 0.53
+        },
+        "avg_brightness": {
+          "median": 124.6,
+          "min": 87.22,
+          "max": 161.98
+        },
+        "sky_ratio": {
+          "median": 0.2405,
+          "min": 0.09,
+          "max": 0.39
+        },
+        "night_score": {
+          "median": 0.1655,
+          "min": 0,
+          "max": 0.366
+        },
+        "indoor_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        }
+      }
+    },
+    "SS-028": {
+      "name_zh": "夜晚冷色调高饱和低对比度无天空户外",
+      "combo_key": "夜-冷-高饱-低对-无天-外",
+      "frame_count": 36,
+      "categories": [
+        "夜",
+        "冷",
+        "高饱",
+        "低对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.0165,
+          "min": 0.012,
+          "max": 0.021
+        },
+        "avg_saturation": {
+          "median": 164.85,
+          "min": 115.395,
+          "max": 214.305
+        },
+        "contrast": {
+          "median": 0.5535,
+          "min": 0.387,
+          "max": 0.72
+        },
+        "avg_brightness": {
+          "median": 54.0,
+          "min": 37.8,
+          "max": 70.2
+        },
+        "sky_ratio": {
+          "median": 0.0075,
+          "min": 0,
+          "max": 0.158
+        },
+        "night_score": {
+          "median": 0.9815,
+          "min": 0.782,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.486,
+          "min": 0.286,
+          "max": 0.686
+        }
+      }
+    },
+    "SS-029": {
+      "name_zh": "黄昏暮光冷色调高饱和低对比度天空可见户外",
+      "combo_key": "暮-冷-高饱-低对-有天-外",
+      "frame_count": 36,
+      "categories": [
+        "暮",
+        "冷",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.148,
+          "min": 0.104,
+          "max": 0.192
+        },
+        "avg_saturation": {
+          "median": 135.75,
+          "min": 95.025,
+          "max": 176.475
+        },
+        "contrast": {
+          "median": 0.4495,
+          "min": 0.315,
+          "max": 0.584
+        },
+        "avg_brightness": {
+          "median": 116.45,
+          "min": 81.515,
+          "max": 151.385
+        },
+        "sky_ratio": {
+          "median": 0.425,
+          "min": 0.275,
+          "max": 0.575
+        },
+        "night_score": {
+          "median": 0.4565,
+          "min": 0.257,
+          "max": 0.657
+        },
+        "indoor_score": {
+          "median": 0.3545,
+          "min": 0.154,
+          "max": 0.554
+        }
+      }
+    },
+    "SS-030": {
+      "name_zh": "白天冷色调中等饱和低对比度天空可见户外",
+      "combo_key": "日-冷-中饱-低对-有天-外",
+      "frame_count": 35,
+      "categories": [
+        "日",
+        "冷",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.173,
+          "min": 0.121,
+          "max": 0.225
+        },
+        "avg_saturation": {
+          "median": 73.3,
+          "min": 51.31,
+          "max": 95.29
+        },
+        "contrast": {
+          "median": 0.401,
+          "min": 0.281,
+          "max": 0.521
+        },
+        "avg_brightness": {
+          "median": 154.6,
+          "min": 108.22,
+          "max": 200.98
+        },
+        "sky_ratio": {
+          "median": 0.743,
+          "min": 0.593,
+          "max": 0.893
+        },
+        "night_score": {
+          "median": 0.048,
+          "min": 0,
+          "max": 0.248
+        },
+        "indoor_score": {
+          "median": 0.205,
+          "min": 0.005,
+          "max": 0.405
+        }
+      }
+    },
+    "SS-031": {
+      "name_zh": "白天暖色调中等饱和低对比度天空可见室内",
+      "combo_key": "日-暖-中饱-低对-有天-内",
+      "frame_count": 32,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.8585,
+          "min": 0.601,
+          "max": 1.116
+        },
+        "avg_saturation": {
+          "median": 66.25,
+          "min": 46.375,
+          "max": 86.125
+        },
+        "contrast": {
+          "median": 0.3795,
+          "min": 0.266,
+          "max": 0.493
+        },
+        "avg_brightness": {
+          "median": 153.05,
+          "min": 107.135,
+          "max": 198.965
+        },
+        "sky_ratio": {
+          "median": 0.576,
+          "min": 0.426,
+          "max": 0.726
+        },
+        "night_score": {
+          "median": 0.164,
+          "min": 0,
+          "max": 0.364
+        },
+        "indoor_score": {
+          "median": 0.8895,
+          "min": 0.69,
+          "max": 1
+        }
+      }
+    },
+    "SS-033": {
+      "name_zh": "黄昏暮光暖色调高饱和低对比度无天空室内",
+      "combo_key": "暮-暖-高饱-低对-无天-内",
+      "frame_count": 31,
+      "categories": [
+        "暮",
+        "暖",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.969,
+          "min": 0.678,
+          "max": 1.26
+        },
+        "avg_saturation": {
+          "median": 135.7,
+          "min": 94.99,
+          "max": 176.41
+        },
+        "contrast": {
+          "median": 0.5,
+          "min": 0.35,
+          "max": 0.65
+        },
+        "avg_brightness": {
+          "median": 95.0,
+          "min": 66.5,
+          "max": 123.5
+        },
+        "sky_ratio": {
+          "median": 0.055,
+          "min": 0,
+          "max": 0.205
+        },
+        "night_score": {
+          "median": 0.437,
+          "min": 0.237,
+          "max": 0.637
+        },
+        "indoor_score": {
+          "median": 0.855,
+          "min": 0.655,
+          "max": 1
+        }
+      }
+    },
+    "SS-034": {
+      "name_zh": "白天中性色调高饱和高对比度天空可见户外",
+      "combo_key": "日-中-高饱-高对-有天-外",
+      "frame_count": 30,
+      "categories": [
+        "日",
+        "中",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.432,
+          "min": 0.302,
+          "max": 0.562
+        },
+        "avg_saturation": {
+          "median": 128.6,
+          "min": 90.02,
+          "max": 167.18
+        },
+        "contrast": {
+          "median": 0.824,
+          "min": 0.577,
+          "max": 1.071
+        },
+        "avg_brightness": {
+          "median": 109.45,
+          "min": 76.615,
+          "max": 142.285
+        },
+        "sky_ratio": {
+          "median": 0.559,
+          "min": 0.409,
+          "max": 0.709
+        },
+        "night_score": {
+          "median": 0.13,
+          "min": 0,
+          "max": 0.33
+        },
+        "indoor_score": {
+          "median": 0.2525,
+          "min": 0.052,
+          "max": 0.453
+        }
+      }
+    },
+    "SS-035": {
+      "name_zh": "黄昏暮光中性色调中等饱和高对比度无天空户外",
+      "combo_key": "暮-中-中饱-高对-有天-外",
+      "frame_count": 30,
+      "categories": [
+        "暮",
+        "中",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.522,
+          "min": 0.365,
+          "max": 0.679
+        },
+        "avg_saturation": {
+          "median": 78.9,
+          "min": 55.23,
+          "max": 102.57
+        },
+        "contrast": {
+          "median": 0.9045,
+          "min": 0.633,
+          "max": 1.176
+        },
+        "avg_brightness": {
+          "median": 63.5,
+          "min": 44.45,
+          "max": 82.55
+        },
+        "sky_ratio": {
+          "median": 0.011,
+          "min": 0,
+          "max": 0.161
+        },
+        "night_score": {
+          "median": 0.4615,
+          "min": 0.262,
+          "max": 0.661
+        },
+        "indoor_score": {
+          "median": 0.314,
+          "min": 0.114,
+          "max": 0.514
+        }
+      }
+    },
+    "SS-036": {
+      "name_zh": "白天暖色调高饱和低对比度无天空室内",
+      "combo_key": "日-暖-高饱-低对-无天-内",
+      "frame_count": 30,
+      "categories": [
+        "日",
+        "暖",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.994,
+          "min": 0.696,
+          "max": 1.292
+        },
+        "avg_saturation": {
+          "median": 124.3,
+          "min": 87.01,
+          "max": 161.59
+        },
+        "contrast": {
+          "median": 0.5885,
+          "min": 0.412,
+          "max": 0.765
+        },
+        "avg_brightness": {
+          "median": 126.95,
+          "min": 88.865,
+          "max": 165.035
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.0175,
+          "min": 0,
+          "max": 0.218
+        },
+        "indoor_score": {
+          "median": 0.681,
+          "min": 0.481,
+          "max": 0.881
+        }
+      }
+    },
+    "SS-037": {
+      "name_zh": "夜晚冷色调高饱和低对比度天空可见户外",
+      "combo_key": "夜-冷-高饱-低对-有天-外",
+      "frame_count": 30,
+      "categories": [
+        "夜",
+        "冷",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.096,
+          "min": 0.067,
+          "max": 0.125
+        },
+        "avg_saturation": {
+          "median": 157.45,
+          "min": 110.215,
+          "max": 204.685
+        },
+        "contrast": {
+          "median": 0.5355,
+          "min": 0.375,
+          "max": 0.696
+        },
+        "avg_brightness": {
+          "median": 86.25,
+          "min": 60.375,
+          "max": 112.125
+        },
+        "sky_ratio": {
+          "median": 0.1695,
+          "min": 0.02,
+          "max": 0.32
+        },
+        "night_score": {
+          "median": 0.7975,
+          "min": 0.597,
+          "max": 0.998
+        },
+        "indoor_score": {
+          "median": 0.433,
+          "min": 0.233,
+          "max": 0.633
+        }
+      }
+    },
+    "SS-038": {
+      "name_zh": "夜晚冷色调高饱和高对比度无天空室内",
+      "combo_key": "夜-冷-高饱-高对-无天-内",
+      "frame_count": 30,
+      "categories": [
+        "夜",
+        "冷",
+        "高饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.135,
+          "min": 0.095,
+          "max": 0.176
+        },
+        "avg_saturation": {
+          "median": 173.4,
+          "min": 121.38,
+          "max": 225.42
+        },
+        "contrast": {
+          "median": 0.792,
+          "min": 0.554,
+          "max": 1.03
+        },
+        "avg_brightness": {
+          "median": 22.85,
+          "min": 15.995,
+          "max": 29.705
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.5,
+          "min": 0.3,
+          "max": 0.7
+        }
+      }
+    },
+    "SS-039": {
+      "name_zh": "白天暖色调高饱和高对比度天空可见户外",
+      "combo_key": "日-暖-高饱-高对-有天-外",
+      "frame_count": 27,
+      "categories": [
+        "日",
+        "暖",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.824,
+          "min": 0.577,
+          "max": 1.071
+        },
+        "avg_saturation": {
+          "median": 119.7,
+          "min": 83.79,
+          "max": 155.61
+        },
+        "contrast": {
+          "median": 0.857,
+          "min": 0.6,
+          "max": 1.114
+        },
+        "avg_brightness": {
+          "median": 107.1,
+          "min": 74.97,
+          "max": 139.23
+        },
+        "sky_ratio": {
+          "median": 0.239,
+          "min": 0.089,
+          "max": 0.389
+        },
+        "night_score": {
+          "median": 0.126,
+          "min": 0,
+          "max": 0.326
+        },
+        "indoor_score": {
+          "median": 0.417,
+          "min": 0.217,
+          "max": 0.617
+        }
+      }
+    },
+    "SS-040": {
+      "name_zh": "白天暖色调中等饱和高对比度无天空户外",
+      "combo_key": "日-暖-中饱-高对-无天-外",
+      "frame_count": 25,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.938,
+          "min": 0.657,
+          "max": 1.219
+        },
+        "avg_saturation": {
+          "median": 71.8,
+          "min": 50.26,
+          "max": 93.34
+        },
+        "contrast": {
+          "median": 0.816,
+          "min": 0.571,
+          "max": 1.061
+        },
+        "avg_brightness": {
+          "median": 92.0,
+          "min": 64.4,
+          "max": 119.6
+        },
+        "sky_ratio": {
+          "median": 0.002,
+          "min": 0,
+          "max": 0.152
+        },
+        "night_score": {
+          "median": 0.183,
+          "min": 0,
+          "max": 0.383
+        },
+        "indoor_score": {
+          "median": 0.452,
+          "min": 0.252,
+          "max": 0.652
+        }
+      }
+    },
+    "SS-041": {
+      "name_zh": "夜晚冷色调低饱和高对比度无天空户外",
+      "combo_key": "夜-冷-低饱-高对-无天-外",
+      "frame_count": 24,
+      "categories": [
+        "夜",
+        "冷",
+        "低饱",
+        "高对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.0685,
+          "min": 0.048,
+          "max": 0.089
+        },
+        "avg_saturation": {
+          "median": 19.75,
+          "min": 13.825,
+          "max": 25.675
+        },
+        "contrast": {
+          "median": 0.958,
+          "min": 0.671,
+          "max": 1.245
+        },
+        "avg_brightness": {
+          "median": 17.6,
+          "min": 12.32,
+          "max": 22.88
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.938,
+          "min": 0.738,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.0855,
+          "min": 0,
+          "max": 0.286
+        }
+      }
+    },
+    "SS-042": {
+      "name_zh": "白天暖色调中等饱和高对比度天空可见户外",
+      "combo_key": "日-暖-中饱-高对-有天-外",
+      "frame_count": 23,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.879,
+          "min": 0.615,
+          "max": 1.143
+        },
+        "avg_saturation": {
+          "median": 88.2,
+          "min": 61.74,
+          "max": 114.66
+        },
+        "contrast": {
+          "median": 0.846,
+          "min": 0.592,
+          "max": 1.1
+        },
+        "avg_brightness": {
+          "median": 114.1,
+          "min": 79.87,
+          "max": 148.33
+        },
+        "sky_ratio": {
+          "median": 0.239,
+          "min": 0.089,
+          "max": 0.389
+        },
+        "night_score": {
+          "median": 0.129,
+          "min": 0,
+          "max": 0.329
+        },
+        "indoor_score": {
+          "median": 0.428,
+          "min": 0.228,
+          "max": 0.628
+        }
+      }
+    },
+    "SS-043": {
+      "name_zh": "白天中性色调中等饱和低对比度天空可见户外",
+      "combo_key": "日-中-中饱-低对-有天-外",
+      "frame_count": 23,
+      "categories": [
+        "日",
+        "中",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.473,
+          "min": 0.331,
+          "max": 0.615
+        },
+        "avg_saturation": {
+          "median": 78.0,
+          "min": 54.6,
+          "max": 101.4
+        },
+        "contrast": {
+          "median": 0.399,
+          "min": 0.279,
+          "max": 0.519
+        },
+        "avg_brightness": {
+          "median": 136.7,
+          "min": 95.69,
+          "max": 177.71
+        },
+        "sky_ratio": {
+          "median": 0.579,
+          "min": 0.429,
+          "max": 0.729
+        },
+        "night_score": {
+          "median": 0.109,
+          "min": 0,
+          "max": 0.309
+        },
+        "indoor_score": {
+          "median": 0.33,
+          "min": 0.13,
+          "max": 0.53
+        }
+      }
+    },
+    "SS-044": {
+      "name_zh": "夜晚暖色调中等饱和高对比度无天空室内",
+      "combo_key": "夜-暖-中饱-高对-无天-内",
+      "frame_count": 23,
+      "categories": [
+        "夜",
+        "暖",
+        "中饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.851,
+          "min": 0.596,
+          "max": 1.106
+        },
+        "avg_saturation": {
+          "median": 83.3,
+          "min": 58.31,
+          "max": 108.29
+        },
+        "contrast": {
+          "median": 0.767,
+          "min": 0.537,
+          "max": 0.997
+        },
+        "avg_brightness": {
+          "median": 42.7,
+          "min": 29.89,
+          "max": 55.51
+        },
+        "sky_ratio": {
+          "median": 0.008,
+          "min": 0,
+          "max": 0.158
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.503,
+          "min": 0.303,
+          "max": 0.703
+        }
+      }
+    },
+    "SS-045": {
+      "name_zh": "夜晚中性色调高饱和低对比度无天空室内",
+      "combo_key": "夜-中-高饱-低对-无天-内",
+      "frame_count": 23,
+      "categories": [
+        "夜",
+        "中",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.516,
+          "min": 0.361,
+          "max": 0.671
+        },
+        "avg_saturation": {
+          "median": 125.0,
+          "min": 87.5,
+          "max": 162.5
+        },
+        "contrast": {
+          "median": 0.592,
+          "min": 0.414,
+          "max": 0.77
+        },
+        "avg_brightness": {
+          "median": 66.7,
+          "min": 46.69,
+          "max": 86.71
+        },
+        "sky_ratio": {
+          "median": 0.012,
+          "min": 0,
+          "max": 0.162
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.534,
+          "min": 0.334,
+          "max": 0.734
+        }
+      },
+      "exception": {
+        "type": "reference_frame_contamination",
+        "reason": "74%参考帧来自水下电影(Finding Nemo/Dory 11帧 + Elemental 6帧), 水下场景bri偏高+sat偏低导致标准偏差",
+        "action": "sat/ct维度标为exception, 验收时排除受水下帧影响的维度",
+        "date": "2026-06-25"
+      }
+    },
+    "SS-046": {
+      "name_zh": "夜晚中性色调高饱和高对比度无天空室内",
+      "combo_key": "夜-中-高饱-高对-无天-内",
+      "frame_count": 22,
+      "categories": [
+        "夜",
+        "中",
+        "高饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.5765,
+          "min": 0.404,
+          "max": 0.749
+        },
+        "avg_saturation": {
+          "median": 145.05,
+          "min": 101.535,
+          "max": 188.565
+        },
+        "contrast": {
+          "median": 0.8595,
+          "min": 0.602,
+          "max": 1.117
+        },
+        "avg_brightness": {
+          "median": 39.25,
+          "min": 27.475,
+          "max": 51.025
+        },
+        "sky_ratio": {
+          "median": 0.0065,
+          "min": 0,
+          "max": 0.157
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.5545,
+          "min": 0.354,
+          "max": 0.754
+        }
+      }
+    },
+    "SS-048": {
+      "name_zh": "夜晚暖色调低饱和低对比度无天空室内",
+      "combo_key": "夜-暖-低饱-低对-无天-内",
+      "frame_count": 20,
+      "categories": [
+        "夜",
+        "暖",
+        "低饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.8215,
+          "min": 0.575,
+          "max": 1.068
+        },
+        "avg_saturation": {
+          "median": 33.6,
+          "min": 23.52,
+          "max": 43.68
+        },
+        "contrast": {
+          "median": 0.55,
+          "min": 0.385,
+          "max": 0.715
+        },
+        "avg_brightness": {
+          "median": 46.85,
+          "min": 32.795,
+          "max": 60.905
+        },
+        "sky_ratio": {
+          "median": 0.001,
+          "min": 0,
+          "max": 0.151
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.511,
+          "min": 0.311,
+          "max": 0.711
+        }
+      }
+    },
+    "SS-049": {
+      "name_zh": "白天暖色调中等饱和低对比度天空可见户外",
+      "combo_key": "日-暖-中饱-低对-有天-外",
+      "frame_count": 19,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.735,
+          "min": 0.514,
+          "max": 0.956
+        },
+        "avg_saturation": {
+          "median": 64.5,
+          "min": 45.15,
+          "max": 83.85
+        },
+        "contrast": {
+          "median": 0.406,
+          "min": 0.284,
+          "max": 0.528
+        },
+        "avg_brightness": {
+          "median": 134.9,
+          "min": 94.43,
+          "max": 175.37
+        },
+        "sky_ratio": {
+          "median": 0.573,
+          "min": 0.423,
+          "max": 0.723
+        },
+        "night_score": {
+          "median": 0.186,
+          "min": 0,
+          "max": 0.386
+        },
+        "indoor_score": {
+          "median": 0.372,
+          "min": 0.172,
+          "max": 0.572
+        }
+      }
+    },
+    "SS-050": {
+      "name_zh": "夜晚中性色调中等饱和低对比度无天空室内",
+      "combo_key": "夜-中-中饱-低对-无天-内",
+      "frame_count": 19,
+      "categories": [
+        "夜",
+        "中",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.546,
+          "min": 0.382,
+          "max": 0.71
+        },
+        "avg_saturation": {
+          "median": 72.4,
+          "min": 50.68,
+          "max": 94.12
+        },
+        "contrast": {
+          "median": 0.608,
+          "min": 0.426,
+          "max": 0.79
+        },
+        "avg_brightness": {
+          "median": 34.0,
+          "min": 23.8,
+          "max": 44.2
+        },
+        "sky_ratio": {
+          "median": 0.001,
+          "min": 0,
+          "max": 0.151
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.502,
+          "min": 0.302,
+          "max": 0.702
+        }
+      }
+    },
+    "SS-052": {
+      "name_zh": "白天暖色调中等饱和低对比度无天空室内",
+      "combo_key": "日-暖-中饱-低对-无天-内",
+      "frame_count": 18,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.985,
+          "min": 0.69,
+          "max": 1.28
+        },
+        "avg_saturation": {
+          "median": 68.65,
+          "min": 48.055,
+          "max": 89.245
+        },
+        "contrast": {
+          "median": 0.5545,
+          "min": 0.388,
+          "max": 0.721
+        },
+        "avg_brightness": {
+          "median": 134.95,
+          "min": 94.465,
+          "max": 175.435
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.01,
+          "min": 0,
+          "max": 0.21
+        },
+        "indoor_score": {
+          "median": 0.7245,
+          "min": 0.524,
+          "max": 0.925
+        }
+      }
+    },
+    "SS-053": {
+      "name_zh": "黄昏暮光冷色调中等饱和低对比度天空可见户外",
+      "combo_key": "暮-冷-中饱-低对-有天-外",
+      "frame_count": 18,
+      "categories": [
+        "暮",
+        "冷",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.203,
+          "min": 0.142,
+          "max": 0.264
+        },
+        "avg_saturation": {
+          "median": 82.45,
+          "min": 57.715,
+          "max": 107.185
+        },
+        "contrast": {
+          "median": 0.504,
+          "min": 0.353,
+          "max": 0.655
+        },
+        "avg_brightness": {
+          "median": 112.55,
+          "min": 78.785,
+          "max": 146.315
+        },
+        "sky_ratio": {
+          "median": 0.2905,
+          "min": 0.14,
+          "max": 0.441
+        },
+        "night_score": {
+          "median": 0.405,
+          "min": 0.205,
+          "max": 0.605
+        },
+        "indoor_score": {
+          "median": 0.373,
+          "min": 0.173,
+          "max": 0.573
+        }
+      }
+    },
+    "SS-055": {
+      "name_zh": "夜晚中性色调高饱和高对比度天空可见户外",
+      "combo_key": "夜-中-高饱-高对-有天-外",
+      "frame_count": 17,
+      "categories": [
+        "夜",
+        "中",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.526,
+          "min": 0.368,
+          "max": 0.684
+        },
+        "avg_saturation": {
+          "median": 138.1,
+          "min": 96.67,
+          "max": 179.53
+        },
+        "contrast": {
+          "median": 0.963,
+          "min": 0.674,
+          "max": 1.252
+        },
+        "avg_brightness": {
+          "median": 58.3,
+          "min": 40.81,
+          "max": 75.79
+        },
+        "sky_ratio": {
+          "median": 0.172,
+          "min": 0.022,
+          "max": 0.322
+        },
+        "night_score": {
+          "median": 0.675,
+          "min": 0.475,
+          "max": 0.875
+        },
+        "indoor_score": {
+          "median": 0.225,
+          "min": 0.025,
+          "max": 0.425
+        }
+      }
+    },
+    "SS-056": {
+      "name_zh": "夜晚冷色调中等饱和低对比度无天空室内",
+      "combo_key": "夜-冷-中饱-低对-无天-内",
+      "frame_count": 17,
+      "categories": [
+        "夜",
+        "冷",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.22,
+          "min": 0.154,
+          "max": 0.286
+        },
+        "avg_saturation": {
+          "median": 91.5,
+          "min": 64.05,
+          "max": 118.95
+        },
+        "contrast": {
+          "median": 0.53,
+          "min": 0.371,
+          "max": 0.689
+        },
+        "avg_brightness": {
+          "median": 56.7,
+          "min": 39.69,
+          "max": 73.71
+        },
+        "sky_ratio": {
+          "median": 0.002,
+          "min": 0,
+          "max": 0.152
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.512,
+          "min": 0.312,
+          "max": 0.712
+        }
+      }
+    },
+    "SS-057": {
+      "name_zh": "夜晚暖色调高饱和低对比度天空可见室内",
+      "combo_key": "夜-暖-高饱-低对-有天-内",
+      "frame_count": 17,
+      "categories": [
+        "夜",
+        "暖",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.937,
+          "min": 0.656,
+          "max": 1.218
+        },
+        "avg_saturation": {
+          "median": 123.1,
+          "min": 86.17,
+          "max": 160.03
+        },
+        "contrast": {
+          "median": 0.614,
+          "min": 0.43,
+          "max": 0.798
+        },
+        "avg_brightness": {
+          "median": 90.2,
+          "min": 63.14,
+          "max": 117.26
+        },
+        "sky_ratio": {
+          "median": 0.184,
+          "min": 0.034,
+          "max": 0.334
+        },
+        "night_score": {
+          "median": 0.697,
+          "min": 0.497,
+          "max": 0.897
+        },
+        "indoor_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        }
+      }
+    },
+    "SS-060": {
+      "name_zh": "黄昏暮光暖色调低饱和低对比度天空可见户外",
+      "combo_key": "暮-暖-低饱-低对-有天-外",
+      "frame_count": 16,
+      "categories": [
+        "暮",
+        "暖",
+        "低饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.921,
+          "min": 0.645,
+          "max": 1.197
+        },
+        "avg_saturation": {
+          "median": 33.55,
+          "min": 23.485,
+          "max": 43.615
+        },
+        "contrast": {
+          "median": 0.468,
+          "min": 0.328,
+          "max": 0.608
+        },
+        "avg_brightness": {
+          "median": 107.7,
+          "min": 75.39,
+          "max": 140.01
+        },
+        "sky_ratio": {
+          "median": 0.27,
+          "min": 0.12,
+          "max": 0.42
+        },
+        "night_score": {
+          "median": 0.4895,
+          "min": 0.289,
+          "max": 0.69
+        },
+        "indoor_score": {
+          "median": 0.4005,
+          "min": 0.201,
+          "max": 0.601
+        }
+      }
+    },
+    "SS-061": {
+      "name_zh": "黄昏暮光中性色调高饱和低对比度天空可见室内",
+      "combo_key": "暮-中-高饱-低对-有天-内",
+      "frame_count": 16,
+      "categories": [
+        "暮",
+        "中",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.5465,
+          "min": 0.383,
+          "max": 0.71
+        },
+        "avg_saturation": {
+          "median": 108.35,
+          "min": 75.845,
+          "max": 140.855
+        },
+        "contrast": {
+          "median": 0.5055,
+          "min": 0.354,
+          "max": 0.657
+        },
+        "avg_brightness": {
+          "median": 104.3,
+          "min": 73.01,
+          "max": 135.59
+        },
+        "sky_ratio": {
+          "median": 0.195,
+          "min": 0.045,
+          "max": 0.345
+        },
+        "night_score": {
+          "median": 0.431,
+          "min": 0.231,
+          "max": 0.631
+        },
+        "indoor_score": {
+          "median": 0.5485,
+          "min": 0.348,
+          "max": 0.748
+        }
+      }
+    },
+    "SS-062": {
+      "name_zh": "夜晚冷色调中等饱和高对比度天空可见户外",
+      "combo_key": "夜-冷-中饱-高对-有天-外",
+      "frame_count": 15,
+      "categories": [
+        "夜",
+        "冷",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.111,
+          "min": 0.078,
+          "max": 0.144
+        },
+        "avg_saturation": {
+          "median": 75.1,
+          "min": 52.57,
+          "max": 97.63
+        },
+        "contrast": {
+          "median": 0.937,
+          "min": 0.656,
+          "max": 1.218
+        },
+        "avg_brightness": {
+          "median": 44.5,
+          "min": 31.15,
+          "max": 57.85
+        },
+        "sky_ratio": {
+          "median": 0.216,
+          "min": 0.066,
+          "max": 0.366
+        },
+        "night_score": {
+          "median": 0.717,
+          "min": 0.517,
+          "max": 0.917
+        },
+        "indoor_score": {
+          "median": 0.173,
+          "min": 0,
+          "max": 0.373
+        }
+      }
+    },
+    "SS-063": {
+      "name_zh": "黄昏暮光中性色调中等饱和低对比度天空可见室内",
+      "combo_key": "暮-中-中饱-低对-有天-内",
+      "frame_count": 15,
+      "categories": [
+        "暮",
+        "中",
+        "中饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.583,
+          "min": 0.408,
+          "max": 0.758
+        },
+        "avg_saturation": {
+          "median": 79.2,
+          "min": 55.44,
+          "max": 102.96
+        },
+        "contrast": {
+          "median": 0.499,
+          "min": 0.349,
+          "max": 0.649
+        },
+        "avg_brightness": {
+          "median": 118.3,
+          "min": 82.81,
+          "max": 153.79
+        },
+        "sky_ratio": {
+          "median": 0.278,
+          "min": 0.128,
+          "max": 0.428
+        },
+        "night_score": {
+          "median": 0.383,
+          "min": 0.183,
+          "max": 0.583
+        },
+        "indoor_score": {
+          "median": 0.686,
+          "min": 0.486,
+          "max": 0.886
+        }
+      }
+    },
+    "SS-064": {
+      "name_zh": "夜晚暖色调低饱和低对比度天空可见户外",
+      "combo_key": "夜-暖-低饱-低对-有天-外",
+      "frame_count": 15,
+      "categories": [
+        "夜",
+        "暖",
+        "低饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.816,
+          "min": 0.571,
+          "max": 1.061
+        },
+        "avg_saturation": {
+          "median": 44.0,
+          "min": 30.8,
+          "max": 57.2
+        },
+        "contrast": {
+          "median": 0.589,
+          "min": 0.412,
+          "max": 0.766
+        },
+        "avg_brightness": {
+          "median": 97.9,
+          "min": 68.53,
+          "max": 127.27
+        },
+        "sky_ratio": {
+          "median": 0.131,
+          "min": 0,
+          "max": 0.281
+        },
+        "night_score": {
+          "median": 0.703,
+          "min": 0.503,
+          "max": 0.903
+        },
+        "indoor_score": {
+          "median": 0.451,
+          "min": 0.251,
+          "max": 0.651
+        }
+      }
+    },
+    "SS-065": {
+      "name_zh": "黄昏暮光暖色调低饱和高对比度无天空户外",
+      "combo_key": "暮-暖-低饱-高对-有天-外",
+      "frame_count": 14,
+      "categories": [
+        "暮",
+        "暖",
+        "低饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.7455,
+          "min": 0.522,
+          "max": 0.969
+        },
+        "avg_saturation": {
+          "median": 46.75,
+          "min": 32.725,
+          "max": 60.775
+        },
+        "contrast": {
+          "median": 0.8605,
+          "min": 0.602,
+          "max": 1.119
+        },
+        "avg_brightness": {
+          "median": 82.55,
+          "min": 57.785,
+          "max": 107.315
+        },
+        "sky_ratio": {
+          "median": 0.0535,
+          "min": 0,
+          "max": 0.203
+        },
+        "night_score": {
+          "median": 0.3295,
+          "min": 0.13,
+          "max": 0.53
+        },
+        "indoor_score": {
+          "median": 0.3995,
+          "min": 0.2,
+          "max": 0.6
+        }
+      }
+    },
+    "SS-066": {
+      "name_zh": "夜晚暖色调高饱和高对比度天空可见室内",
+      "combo_key": "夜-暖-高饱-高对-有天-内",
+      "frame_count": 14,
+      "categories": [
+        "夜",
+        "暖",
+        "高饱",
+        "高对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.9245,
+          "min": 0.647,
+          "max": 1.202
+        },
+        "avg_saturation": {
+          "median": 157.0,
+          "min": 109.9,
+          "max": 204.1
+        },
+        "contrast": {
+          "median": 0.7795,
+          "min": 0.546,
+          "max": 1.013
+        },
+        "avg_brightness": {
+          "median": 70.75,
+          "min": 49.525,
+          "max": 91.975
+        },
+        "sky_ratio": {
+          "median": 0.159,
+          "min": 0.009,
+          "max": 0.309
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.7525,
+          "min": 0.552,
+          "max": 0.952
+        }
+      }
+    },
+    "SS-067": {
+      "name_zh": "黄昏暮光暖色调中等饱和低对比度天空可见户外",
+      "combo_key": "暮-暖-中饱-低对-有天-外",
+      "frame_count": 13,
+      "categories": [
+        "暮",
+        "暖",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.822,
+          "min": 0.575,
+          "max": 1.069
+        },
+        "avg_saturation": {
+          "median": 78.4,
+          "min": 54.88,
+          "max": 101.92
+        },
+        "contrast": {
+          "median": 0.469,
+          "min": 0.328,
+          "max": 0.61
+        },
+        "avg_brightness": {
+          "median": 101.0,
+          "min": 70.7,
+          "max": 131.3
+        },
+        "sky_ratio": {
+          "median": 0.432,
+          "min": 0.282,
+          "max": 0.582
+        },
+        "night_score": {
+          "median": 0.411,
+          "min": 0.211,
+          "max": 0.611
+        },
+        "indoor_score": {
+          "median": 0.433,
+          "min": 0.233,
+          "max": 0.633
+        }
+      }
+    },
+    "SS-068": {
+      "name_zh": "黄昏暮光暖色调中等饱和低对比度无天空室内",
+      "combo_key": "暮-暖-中饱-低对-无天-内",
+      "frame_count": 13,
+      "categories": [
+        "暮",
+        "暖",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.944,
+          "min": 0.661,
+          "max": 1.227
+        },
+        "avg_saturation": {
+          "median": 73.5,
+          "min": 51.45,
+          "max": 95.55
+        },
+        "contrast": {
+          "median": 0.437,
+          "min": 0.306,
+          "max": 0.568
+        },
+        "avg_brightness": {
+          "median": 77.9,
+          "min": 54.53,
+          "max": 101.27
+        },
+        "sky_ratio": {
+          "median": 0.013,
+          "min": 0,
+          "max": 0.163
+        },
+        "night_score": {
+          "median": 0.437,
+          "min": 0.237,
+          "max": 0.637
+        },
+        "indoor_score": {
+          "median": 0.653,
+          "min": 0.453,
+          "max": 0.853
+        }
+      }
+    },
+    "SS-069": {
+      "name_zh": "黄昏暮光暖色调高饱和高对比度无天空室内",
+      "combo_key": "暮-暖-高饱-高对-无天-内",
+      "frame_count": 12,
+      "categories": [
+        "暮",
+        "暖",
+        "高饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.972,
+          "min": 0.68,
+          "max": 1.264
+        },
+        "avg_saturation": {
+          "median": 118.1,
+          "min": 82.67,
+          "max": 153.53
+        },
+        "contrast": {
+          "median": 0.932,
+          "min": 0.652,
+          "max": 1.212
+        },
+        "avg_brightness": {
+          "median": 109.65,
+          "min": 76.755,
+          "max": 142.545
+        },
+        "sky_ratio": {
+          "median": 0.001,
+          "min": 0,
+          "max": 0.151
+        },
+        "night_score": {
+          "median": 0.2935,
+          "min": 0.093,
+          "max": 0.493
+        },
+        "indoor_score": {
+          "median": 0.5485,
+          "min": 0.348,
+          "max": 0.748
+        }
+      }
+    },
+    "SS-071": {
+      "name_zh": "黄昏暮光冷色调高饱和低对比度无天空室内",
+      "combo_key": "暮-冷-高饱-低对-无天-内",
+      "frame_count": 12,
+      "categories": [
+        "暮",
+        "冷",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.228,
+          "min": 0.16,
+          "max": 0.296
+        },
+        "avg_saturation": {
+          "median": 109.55,
+          "min": 76.685,
+          "max": 142.415
+        },
+        "contrast": {
+          "median": 0.4495,
+          "min": 0.315,
+          "max": 0.584
+        },
+        "avg_brightness": {
+          "median": 105.85,
+          "min": 74.095,
+          "max": 137.605
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.4925,
+          "min": 0.292,
+          "max": 0.693
+        },
+        "indoor_score": {
+          "median": 0.6145,
+          "min": 0.415,
+          "max": 0.815
+        }
+      }
+    },
+    "SS-072": {
+      "name_zh": "黄昏暮光暖色调中等饱和高对比度无天空室内",
+      "combo_key": "暮-暖-中饱-高对-无天-内",
+      "frame_count": 11,
+      "categories": [
+        "暮",
+        "暖",
+        "中饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.999,
+          "min": 0.699,
+          "max": 1.299
+        },
+        "avg_saturation": {
+          "median": 81.2,
+          "min": 56.84,
+          "max": 105.56
+        },
+        "contrast": {
+          "median": 0.987,
+          "min": 0.691,
+          "max": 1.283
+        },
+        "avg_brightness": {
+          "median": 118.9,
+          "min": 83.23,
+          "max": 154.57
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.331,
+          "min": 0.131,
+          "max": 0.531
+        },
+        "indoor_score": {
+          "median": 0.594,
+          "min": 0.394,
+          "max": 0.794
+        }
+      }
+    },
+    "SS-073": {
+      "name_zh": "白天冷色调低饱和高对比度天空可见户外",
+      "combo_key": "日-冷-低饱-高对-有天-外",
+      "frame_count": 11,
+      "categories": [
+        "日",
+        "冷",
+        "低饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.133,
+          "min": 0.093,
+          "max": 0.173
+        },
+        "avg_saturation": {
+          "median": 39.1,
+          "min": 27.37,
+          "max": 50.83
+        },
+        "contrast": {
+          "median": 0.868,
+          "min": 0.608,
+          "max": 1.128
+        },
+        "avg_brightness": {
+          "median": 122.9,
+          "min": 86.03,
+          "max": 159.77
+        },
+        "sky_ratio": {
+          "median": 0.656,
+          "min": 0.506,
+          "max": 0.806
+        },
+        "night_score": {
+          "median": 0.181,
+          "min": 0,
+          "max": 0.381
+        },
+        "indoor_score": {
+          "median": 0.247,
+          "min": 0.047,
+          "max": 0.447
+        }
+      }
+    },
+    "SS-074": {
+      "name_zh": "白天暖色调低饱和低对比度无天空室内",
+      "combo_key": "日-暖-低饱-低对-无天-内",
+      "frame_count": 11,
+      "categories": [
+        "日",
+        "暖",
+        "低饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.988,
+          "min": 0.692,
+          "max": 1.284
+        },
+        "avg_saturation": {
+          "median": 39.0,
+          "min": 27.3,
+          "max": 50.7
+        },
+        "contrast": {
+          "median": 0.328,
+          "min": 0.23,
+          "max": 0.426
+        },
+        "avg_brightness": {
+          "median": 206.4,
+          "min": 144.48,
+          "max": 268.32
+        },
+        "sky_ratio": {
+          "median": 0.046,
+          "min": 0,
+          "max": 0.196
+        },
+        "night_score": {
+          "median": 0.001,
+          "min": 0,
+          "max": 0.201
+        },
+        "indoor_score": {
+          "median": 0.949,
+          "min": 0.749,
+          "max": 1
+        }
+      }
+    },
+    "SS-075": {
+      "name_zh": "夜晚暖色调中等饱和高对比度天空可见室内",
+      "combo_key": "夜-暖-中饱-高对-有天-内",
+      "frame_count": 11,
+      "categories": [
+        "夜",
+        "暖",
+        "中饱",
+        "高对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.964,
+          "min": 0.675,
+          "max": 1.253
+        },
+        "avg_saturation": {
+          "median": 95.1,
+          "min": 66.57,
+          "max": 123.63
+        },
+        "contrast": {
+          "median": 0.768,
+          "min": 0.538,
+          "max": 0.998
+        },
+        "avg_brightness": {
+          "median": 74.2,
+          "min": 51.94,
+          "max": 96.46
+        },
+        "sky_ratio": {
+          "median": 0.139,
+          "min": 0,
+          "max": 0.289
+        },
+        "night_score": {
+          "median": 0.925,
+          "min": 0.725,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.697,
+          "min": 0.497,
+          "max": 0.897
+        }
+      }
+    },
+    "SS-076": {
+      "name_zh": "黄昏暮光冷色调低饱和低对比度天空可见户外",
+      "combo_key": "暮-冷-低饱-低对-有天-外",
+      "frame_count": 11,
+      "categories": [
+        "暮",
+        "冷",
+        "低饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.341,
+          "min": 0.239,
+          "max": 0.443
+        },
+        "avg_saturation": {
+          "median": 42.4,
+          "min": 29.68,
+          "max": 55.12
+        },
+        "contrast": {
+          "median": 0.488,
+          "min": 0.342,
+          "max": 0.634
+        },
+        "avg_brightness": {
+          "median": 119.2,
+          "min": 83.44,
+          "max": 154.96
+        },
+        "sky_ratio": {
+          "median": 0.409,
+          "min": 0.259,
+          "max": 0.559
+        },
+        "night_score": {
+          "median": 0.329,
+          "min": 0.129,
+          "max": 0.529
+        },
+        "indoor_score": {
+          "median": 0.311,
+          "min": 0.111,
+          "max": 0.511
+        }
+      }
+    },
+    "SS-077": {
+      "name_zh": "黄昏暮光冷色调中等饱和低对比度无天空室内",
+      "combo_key": "暮-冷-中饱-低对-无天-内",
+      "frame_count": 11,
+      "categories": [
+        "暮",
+        "冷",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.253,
+          "min": 0.177,
+          "max": 0.329
+        },
+        "avg_saturation": {
+          "median": 67.9,
+          "min": 47.53,
+          "max": 88.27
+        },
+        "contrast": {
+          "median": 0.519,
+          "min": 0.363,
+          "max": 0.675
+        },
+        "avg_brightness": {
+          "median": 97.9,
+          "min": 68.53,
+          "max": 127.27
+        },
+        "sky_ratio": {
+          "median": 0.019,
+          "min": 0,
+          "max": 0.169
+        },
+        "night_score": {
+          "median": 0.269,
+          "min": 0.069,
+          "max": 0.469
+        },
+        "indoor_score": {
+          "median": 0.52,
+          "min": 0.32,
+          "max": 0.72
+        }
+      }
+    },
+    "SS-078": {
+      "name_zh": "黄昏暮光中性色调高饱和低对比度天空可见户外",
+      "combo_key": "暮-中-高饱-低对-有天-外",
+      "frame_count": 11,
+      "categories": [
+        "暮",
+        "中",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.473,
+          "min": 0.331,
+          "max": 0.615
+        },
+        "avg_saturation": {
+          "median": 117.5,
+          "min": 82.25,
+          "max": 152.75
+        },
+        "contrast": {
+          "median": 0.462,
+          "min": 0.323,
+          "max": 0.601
+        },
+        "avg_brightness": {
+          "median": 115.1,
+          "min": 80.57,
+          "max": 149.63
+        },
+        "sky_ratio": {
+          "median": 0.304,
+          "min": 0.154,
+          "max": 0.454
+        },
+        "night_score": {
+          "median": 0.377,
+          "min": 0.177,
+          "max": 0.577
+        },
+        "indoor_score": {
+          "median": 0.448,
+          "min": 0.248,
+          "max": 0.648
+        }
+      }
+    },
+    "SS-079": {
+      "name_zh": "白天中性色调高饱和高对比度无天空室内",
+      "combo_key": "日-中-高饱-高对-无天-内",
+      "frame_count": 10,
+      "categories": [
+        "日",
+        "中",
+        "高饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.436,
+          "min": 0.305,
+          "max": 0.567
+        },
+        "avg_saturation": {
+          "median": 121.45,
+          "min": 85.015,
+          "max": 157.885
+        },
+        "contrast": {
+          "median": 0.845,
+          "min": 0.591,
+          "max": 1.099
+        },
+        "avg_brightness": {
+          "median": 105.6,
+          "min": 73.92,
+          "max": 137.28
+        },
+        "sky_ratio": {
+          "median": 0.008,
+          "min": 0,
+          "max": 0.158
+        },
+        "night_score": {
+          "median": 0.1965,
+          "min": 0,
+          "max": 0.397
+        },
+        "indoor_score": {
+          "median": 0.5085,
+          "min": 0.308,
+          "max": 0.708
+        }
+      },
+      "exception": {
+        "type": "bri_unreachable",
+        "reason": "bri_ref=105.6低于即梦室内白天亮度底限(~140), 1/4 bri验收确认不可达",
+        "action": "bri维度标为exception, 验收时排除bri维度",
+        "date": "2026-06-25"
+      }
+    },
+    "SS-080": {
+      "name_zh": "白天暖色调低饱和低对比度天空可见户外",
+      "combo_key": "日-暖-低饱-低对-有天-外",
+      "frame_count": 10,
+      "categories": [
+        "日",
+        "暖",
+        "低饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.836,
+          "min": 0.585,
+          "max": 1.087
+        },
+        "avg_saturation": {
+          "median": 31.9,
+          "min": 22.33,
+          "max": 41.47
+        },
+        "contrast": {
+          "median": 0.353,
+          "min": 0.247,
+          "max": 0.459
+        },
+        "avg_brightness": {
+          "median": 136.95,
+          "min": 95.865,
+          "max": 178.035
+        },
+        "sky_ratio": {
+          "median": 0.5015,
+          "min": 0.351,
+          "max": 0.651
+        },
+        "night_score": {
+          "median": 0.059,
+          "min": 0,
+          "max": 0.259
+        },
+        "indoor_score": {
+          "median": 0.3445,
+          "min": 0.144,
+          "max": 0.544
+        }
+      }
+    },
+    "SS-081": {
+      "name_zh": "夜晚暖色调低饱和高对比度天空可见户外",
+      "combo_key": "夜-暖-低饱-高对-有天-外",
+      "frame_count": 10,
+      "categories": [
+        "夜",
+        "暖",
+        "低饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.8385,
+          "min": 0.587,
+          "max": 1.09
+        },
+        "avg_saturation": {
+          "median": 36.8,
+          "min": 25.76,
+          "max": 47.84
+        },
+        "contrast": {
+          "median": 0.816,
+          "min": 0.571,
+          "max": 1.061
+        },
+        "avg_brightness": {
+          "median": 87.0,
+          "min": 60.9,
+          "max": 113.1
+        },
+        "sky_ratio": {
+          "median": 0.1735,
+          "min": 0.023,
+          "max": 0.324
+        },
+        "night_score": {
+          "median": 0.8675,
+          "min": 0.667,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.402,
+          "min": 0.202,
+          "max": 0.602
+        }
+      }
+    },
+    "SS-082": {
+      "name_zh": "黄昏暮光中性色调中等饱和低对比度无天空室内",
+      "combo_key": "暮-中-中饱-低对-无天-内",
+      "frame_count": 10,
+      "categories": [
+        "暮",
+        "中",
+        "中饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.4425,
+          "min": 0.31,
+          "max": 0.575
+        },
+        "avg_saturation": {
+          "median": 86.65,
+          "min": 60.655,
+          "max": 112.645
+        },
+        "contrast": {
+          "median": 0.442,
+          "min": 0.309,
+          "max": 0.575
+        },
+        "avg_brightness": {
+          "median": 86.85,
+          "min": 60.795,
+          "max": 112.905
+        },
+        "sky_ratio": {
+          "median": 0.028,
+          "min": 0,
+          "max": 0.178
+        },
+        "night_score": {
+          "median": 0.4505,
+          "min": 0.251,
+          "max": 0.651
+        },
+        "indoor_score": {
+          "median": 0.5815,
+          "min": 0.382,
+          "max": 0.782
+        }
+      }
+    },
+    "SS-083": {
+      "name_zh": "黄昏暮光中性色调低饱和高对比度无天空户外",
+      "combo_key": "暮-中-低饱-高对-有天-外",
+      "frame_count": 9,
+      "categories": [
+        "暮",
+        "中",
+        "低饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.67,
+          "min": 0.469,
+          "max": 0.871
+        },
+        "avg_saturation": {
+          "median": 38.7,
+          "min": 27.09,
+          "max": 50.31
+        },
+        "contrast": {
+          "median": 0.871,
+          "min": 0.61,
+          "max": 1.132
+        },
+        "avg_brightness": {
+          "median": 78.8,
+          "min": 55.16,
+          "max": 102.44
+        },
+        "sky_ratio": {
+          "median": 0.056,
+          "min": 0,
+          "max": 0.206
+        },
+        "night_score": {
+          "median": 0.449,
+          "min": 0.249,
+          "max": 0.649
+        },
+        "indoor_score": {
+          "median": 0.37,
+          "min": 0.17,
+          "max": 0.57
+        }
+      }
+    },
+    "SS-084": {
+      "name_zh": "夜晚冷色调低饱和低对比度无天空户外",
+      "combo_key": "夜-冷-低饱-低对-无天-外",
+      "frame_count": 9,
+      "categories": [
+        "夜",
+        "冷",
+        "低饱",
+        "低对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "avg_saturation": {
+          "median": 6.9,
+          "min": 4.83,
+          "max": 8.97
+        },
+        "contrast": {
+          "median": 0.073,
+          "min": 0.051,
+          "max": 0.095
+        },
+        "avg_brightness": {
+          "median": 3.3,
+          "min": 2.31,
+          "max": 4.29
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.995,
+          "min": 0.795,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.47,
+          "min": 0.27,
+          "max": 0.67
+        }
+      }
+    },
+    "SS-085": {
+      "name_zh": "黄昏暮光冷色调低饱和高对比度无天空户外",
+      "combo_key": "暮-冷-低饱-高对-有天-外",
+      "frame_count": 9,
+      "categories": [
+        "暮",
+        "冷",
+        "低饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.278,
+          "min": 0.195,
+          "max": 0.361
+        },
+        "avg_saturation": {
+          "median": 24.6,
+          "min": 17.22,
+          "max": 31.98
+        },
+        "contrast": {
+          "median": 0.817,
+          "min": 0.572,
+          "max": 1.062
+        },
+        "avg_brightness": {
+          "median": 69.9,
+          "min": 48.93,
+          "max": 90.87
+        },
+        "sky_ratio": {
+          "median": 0.017,
+          "min": 0,
+          "max": 0.167
+        },
+        "night_score": {
+          "median": 0.569,
+          "min": 0.369,
+          "max": 0.769
+        },
+        "indoor_score": {
+          "median": 0.349,
+          "min": 0.149,
+          "max": 0.549
+        }
+      }
+    },
+    "SS-086": {
+      "name_zh": "白天暖色调低饱和高对比度无天空室内",
+      "combo_key": "日-暖-低饱-高对-无天-内",
+      "frame_count": 9,
+      "categories": [
+        "日",
+        "暖",
+        "低饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.888,
+          "min": 0.622,
+          "max": 1.154
+        },
+        "avg_saturation": {
+          "median": 34.2,
+          "min": 23.94,
+          "max": 44.46
+        },
+        "contrast": {
+          "median": 0.776,
+          "min": 0.543,
+          "max": 1.009
+        },
+        "avg_brightness": {
+          "median": 155.8,
+          "min": 109.06,
+          "max": 202.54
+        },
+        "sky_ratio": {
+          "median": 0.028,
+          "min": 0,
+          "max": 0.178
+        },
+        "night_score": {
+          "median": 0.09,
+          "min": 0,
+          "max": 0.29
+        },
+        "indoor_score": {
+          "median": 0.735,
+          "min": 0.535,
+          "max": 0.935
+        }
+      }
+    },
+    "SS-087": {
+      "name_zh": "白天中性色调中等饱和低对比度天空可见室内",
+      "combo_key": "日-中-中饱-低对-有天-内",
+      "frame_count": 9,
+      "categories": [
+        "日",
+        "中",
+        "中饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.609,
+          "min": 0.426,
+          "max": 0.792
+        },
+        "avg_saturation": {
+          "median": 82.5,
+          "min": 57.75,
+          "max": 107.25
+        },
+        "contrast": {
+          "median": 0.337,
+          "min": 0.236,
+          "max": 0.438
+        },
+        "avg_brightness": {
+          "median": 153.6,
+          "min": 107.52,
+          "max": 199.68
+        },
+        "sky_ratio": {
+          "median": 0.445,
+          "min": 0.295,
+          "max": 0.595
+        },
+        "night_score": {
+          "median": 0.052,
+          "min": 0,
+          "max": 0.252
+        },
+        "indoor_score": {
+          "median": 0.643,
+          "min": 0.443,
+          "max": 0.843
+        }
+      }
+    },
+    "SS-089": {
+      "name_zh": "夜晚冷色调中等饱和低对比度天空可见户外",
+      "combo_key": "夜-冷-中饱-低对-有天-外",
+      "frame_count": 9,
+      "categories": [
+        "夜",
+        "冷",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.279,
+          "min": 0.195,
+          "max": 0.363
+        },
+        "avg_saturation": {
+          "median": 90.0,
+          "min": 63.0,
+          "max": 117.0
+        },
+        "contrast": {
+          "median": 0.561,
+          "min": 0.393,
+          "max": 0.729
+        },
+        "avg_brightness": {
+          "median": 79.5,
+          "min": 55.65,
+          "max": 103.35
+        },
+        "sky_ratio": {
+          "median": 0.147,
+          "min": 0,
+          "max": 0.297
+        },
+        "night_score": {
+          "median": 0.756,
+          "min": 0.556,
+          "max": 0.956
+        },
+        "indoor_score": {
+          "median": 0.397,
+          "min": 0.197,
+          "max": 0.597
+        }
+      }
+    },
+    "SS-090": {
+      "name_zh": "白天中性色调低饱和高对比度天空可见户外",
+      "combo_key": "日-中-低饱-高对-有天-外",
+      "frame_count": 8,
+      "categories": [
+        "日",
+        "中",
+        "低饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.434,
+          "min": 0.304,
+          "max": 0.564
+        },
+        "avg_saturation": {
+          "median": 41.0,
+          "min": 28.7,
+          "max": 53.3
+        },
+        "contrast": {
+          "median": 0.8235,
+          "min": 0.576,
+          "max": 1.071
+        },
+        "avg_brightness": {
+          "median": 121.4,
+          "min": 84.98,
+          "max": 157.82
+        },
+        "sky_ratio": {
+          "median": 0.3985,
+          "min": 0.249,
+          "max": 0.548
+        },
+        "night_score": {
+          "median": 0.088,
+          "min": 0,
+          "max": 0.288
+        },
+        "indoor_score": {
+          "median": 0.383,
+          "min": 0.183,
+          "max": 0.583
+        }
+      }
+    },
+    "SS-091": {
+      "name_zh": "白天中性色调高饱和低对比度天空可见户外",
+      "combo_key": "日-中-高饱-低对-有天-外",
+      "frame_count": 8,
+      "categories": [
+        "日",
+        "中",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.4615,
+          "min": 0.323,
+          "max": 0.6
+        },
+        "avg_saturation": {
+          "median": 116.65,
+          "min": 81.655,
+          "max": 151.645
+        },
+        "contrast": {
+          "median": 0.6385,
+          "min": 0.447,
+          "max": 0.83
+        },
+        "avg_brightness": {
+          "median": 136.1,
+          "min": 95.27,
+          "max": 176.93
+        },
+        "sky_ratio": {
+          "median": 0.5145,
+          "min": 0.364,
+          "max": 0.664
+        },
+        "night_score": {
+          "median": 0.025,
+          "min": 0,
+          "max": 0.225
+        },
+        "indoor_score": {
+          "median": 0.395,
+          "min": 0.195,
+          "max": 0.595
+        }
+      }
+    },
+    "SS-092": {
+      "name_zh": "夜晚中性色调中等饱和高对比度天空可见户外",
+      "combo_key": "夜-中-中饱-高对-有天-外",
+      "frame_count": 8,
+      "categories": [
+        "夜",
+        "中",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.5655,
+          "min": 0.396,
+          "max": 0.735
+        },
+        "avg_saturation": {
+          "median": 85.2,
+          "min": 59.64,
+          "max": 110.76
+        },
+        "contrast": {
+          "median": 0.9435,
+          "min": 0.66,
+          "max": 1.227
+        },
+        "avg_brightness": {
+          "median": 52.95,
+          "min": 37.065,
+          "max": 68.835
+        },
+        "sky_ratio": {
+          "median": 0.131,
+          "min": 0,
+          "max": 0.281
+        },
+        "night_score": {
+          "median": 0.7625,
+          "min": 0.562,
+          "max": 0.962
+        },
+        "indoor_score": {
+          "median": 0.233,
+          "min": 0.033,
+          "max": 0.433
+        }
+      }
+    },
+    "SS-093": {
+      "name_zh": "夜晚中性色调中等饱和高对比度无天空室内",
+      "combo_key": "夜-中-中饱-高对-无天-内",
+      "frame_count": 8,
+      "categories": [
+        "夜",
+        "中",
+        "中饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.5635,
+          "min": 0.394,
+          "max": 0.733
+        },
+        "avg_saturation": {
+          "median": 81.55,
+          "min": 57.085,
+          "max": 106.015
+        },
+        "contrast": {
+          "median": 0.8015,
+          "min": 0.561,
+          "max": 1.042
+        },
+        "avg_brightness": {
+          "median": 37.05,
+          "min": 25.935,
+          "max": 48.165
+        },
+        "sky_ratio": {
+          "median": 0.005,
+          "min": 0,
+          "max": 0.155
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.5585,
+          "min": 0.358,
+          "max": 0.758
+        }
+      }
+    },
+    "SS-094": {
+      "name_zh": "黄昏暮光中性色调高饱和低对比度无天空室内",
+      "combo_key": "暮-中-高饱-低对-无天-内",
+      "frame_count": 8,
+      "categories": [
+        "暮",
+        "中",
+        "高饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.449,
+          "min": 0.314,
+          "max": 0.584
+        },
+        "avg_saturation": {
+          "median": 124.2,
+          "min": 86.94,
+          "max": 161.46
+        },
+        "contrast": {
+          "median": 0.507,
+          "min": 0.355,
+          "max": 0.659
+        },
+        "avg_brightness": {
+          "median": 92.5,
+          "min": 64.75,
+          "max": 120.25
+        },
+        "sky_ratio": {
+          "median": 0.056,
+          "min": 0,
+          "max": 0.206
+        },
+        "night_score": {
+          "median": 0.4895,
+          "min": 0.289,
+          "max": 0.69
+        },
+        "indoor_score": {
+          "median": 0.6165,
+          "min": 0.417,
+          "max": 0.817
+        }
+      }
+    },
+    "SS-096": {
+      "name_zh": "夜晚中性色调中等饱和低对比度天空可见室内",
+      "combo_key": "夜-中-中饱-低对-有天-内",
+      "frame_count": 8,
+      "categories": [
+        "夜",
+        "中",
+        "中饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.5735,
+          "min": 0.401,
+          "max": 0.746
+        },
+        "avg_saturation": {
+          "median": 96.85,
+          "min": 67.795,
+          "max": 125.905
+        },
+        "contrast": {
+          "median": 0.5415,
+          "min": 0.379,
+          "max": 0.704
+        },
+        "avg_brightness": {
+          "median": 97.55,
+          "min": 68.285,
+          "max": 126.815
+        },
+        "sky_ratio": {
+          "median": 0.273,
+          "min": 0.123,
+          "max": 0.423
+        },
+        "night_score": {
+          "median": 0.707,
+          "min": 0.507,
+          "max": 0.907
+        },
+        "indoor_score": {
+          "median": 0.6425,
+          "min": 0.442,
+          "max": 0.843
+        }
+      }
+    },
+    "SS-097": {
+      "name_zh": "黄昏暮光暖色调低饱和低对比度无天空室内",
+      "combo_key": "暮-暖-低饱-低对-无天-内",
+      "frame_count": 8,
+      "categories": [
+        "暮",
+        "暖",
+        "低饱",
+        "低对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.995,
+          "min": 0.697,
+          "max": 1.294
+        },
+        "avg_saturation": {
+          "median": 31.0,
+          "min": 21.7,
+          "max": 40.3
+        },
+        "contrast": {
+          "median": 0.473,
+          "min": 0.331,
+          "max": 0.615
+        },
+        "avg_brightness": {
+          "median": 107.1,
+          "min": 74.97,
+          "max": 139.23
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.361,
+          "min": 0.161,
+          "max": 0.561
+        },
+        "indoor_score": {
+          "median": 0.608,
+          "min": 0.408,
+          "max": 0.808
+        }
+      }
+    },
+    "SS-098": {
+      "name_zh": "黄昏暮光暖色调高饱和低对比度无天空户外",
+      "combo_key": "暮-暖-高饱-低对-有天-外",
+      "frame_count": 7,
+      "categories": [
+        "暮",
+        "暖",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.978,
+          "min": 0.685,
+          "max": 1.271
+        },
+        "avg_saturation": {
+          "median": 147.1,
+          "min": 102.97,
+          "max": 191.23
+        },
+        "contrast": {
+          "median": 0.676,
+          "min": 0.473,
+          "max": 0.879
+        },
+        "avg_brightness": {
+          "median": 88.3,
+          "min": 61.81,
+          "max": 114.79
+        },
+        "sky_ratio": {
+          "median": 0.0,
+          "min": 0,
+          "max": 0.15
+        },
+        "night_score": {
+          "median": 0.346,
+          "min": 0.146,
+          "max": 0.546
+        },
+        "indoor_score": {
+          "median": 0.454,
+          "min": 0.254,
+          "max": 0.654
+        }
+      }
+    },
+    "SS-099": {
+      "name_zh": "白天中性色调低饱和低对比度天空可见户外",
+      "combo_key": "日-中-低饱-低对-有天-外",
+      "frame_count": 7,
+      "categories": [
+        "日",
+        "中",
+        "低饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.525,
+          "min": 0.367,
+          "max": 0.683
+        },
+        "avg_saturation": {
+          "median": 34.2,
+          "min": 23.94,
+          "max": 44.46
+        },
+        "contrast": {
+          "median": 0.313,
+          "min": 0.219,
+          "max": 0.407
+        },
+        "avg_brightness": {
+          "median": 139.6,
+          "min": 97.72,
+          "max": 181.48
+        },
+        "sky_ratio": {
+          "median": 0.744,
+          "min": 0.594,
+          "max": 0.894
+        },
+        "night_score": {
+          "median": 0.057,
+          "min": 0,
+          "max": 0.257
+        },
+        "indoor_score": {
+          "median": 0.263,
+          "min": 0.063,
+          "max": 0.463
+        }
+      }
+    },
+    "SS-100": {
+      "name_zh": "黄昏暮光暖色调低饱和低对比度天空可见室内",
+      "combo_key": "暮-暖-低饱-低对-有天-内",
+      "frame_count": 7,
+      "categories": [
+        "暮",
+        "暖",
+        "低饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.892,
+          "min": 0.624,
+          "max": 1.16
+        },
+        "avg_saturation": {
+          "median": 42.8,
+          "min": 29.96,
+          "max": 55.64
+        },
+        "contrast": {
+          "median": 0.435,
+          "min": 0.304,
+          "max": 0.566
+        },
+        "avg_brightness": {
+          "median": 100.6,
+          "min": 70.42,
+          "max": 130.78
+        },
+        "sky_ratio": {
+          "median": 0.182,
+          "min": 0.032,
+          "max": 0.332
+        },
+        "night_score": {
+          "median": 0.34,
+          "min": 0.14,
+          "max": 0.54
+        },
+        "indoor_score": {
+          "median": 0.625,
+          "min": 0.425,
+          "max": 0.825
+        }
+      }
+    },
+    "SS-101": {
+      "name_zh": "黄昏暮光冷色调高饱和低对比度天空可见室内",
+      "combo_key": "暮-冷-高饱-低对-有天-内",
+      "frame_count": 7,
+      "categories": [
+        "暮",
+        "冷",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.266,
+          "min": 0.186,
+          "max": 0.346
+        },
+        "avg_saturation": {
+          "median": 139.0,
+          "min": 97.3,
+          "max": 180.7
+        },
+        "contrast": {
+          "median": 0.421,
+          "min": 0.295,
+          "max": 0.547
+        },
+        "avg_brightness": {
+          "median": 128.0,
+          "min": 89.6,
+          "max": 166.4
+        },
+        "sky_ratio": {
+          "median": 0.205,
+          "min": 0.055,
+          "max": 0.355
+        },
+        "night_score": {
+          "median": 0.386,
+          "min": 0.186,
+          "max": 0.586
+        },
+        "indoor_score": {
+          "median": 0.602,
+          "min": 0.402,
+          "max": 0.802
+        }
+      }
+    },
+    "SS-102": {
+      "name_zh": "白天中性色调高饱和低对比度天空可见室内",
+      "combo_key": "日-中-高饱-低对-有天-内",
+      "frame_count": 6,
+      "categories": [
+        "日",
+        "中",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.573,
+          "min": 0.401,
+          "max": 0.745
+        },
+        "avg_saturation": {
+          "median": 108.95,
+          "min": 76.265,
+          "max": 141.635
+        },
+        "contrast": {
+          "median": 0.463,
+          "min": 0.324,
+          "max": 0.602
+        },
+        "avg_brightness": {
+          "median": 125.25,
+          "min": 87.675,
+          "max": 162.825
+        },
+        "sky_ratio": {
+          "median": 0.265,
+          "min": 0.115,
+          "max": 0.415
+        },
+        "night_score": {
+          "median": 0.216,
+          "min": 0.016,
+          "max": 0.416
+        },
+        "indoor_score": {
+          "median": 0.605,
+          "min": 0.405,
+          "max": 0.805
+        }
+      }
+    },
+    "SS-103": {
+      "name_zh": "白天中性色调中等饱和高对比度无天空室内",
+      "combo_key": "日-中-中饱-高对-无天-内",
+      "frame_count": 6,
+      "categories": [
+        "日",
+        "中",
+        "中饱",
+        "高对",
+        "无天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.508,
+          "min": 0.356,
+          "max": 0.66
+        },
+        "avg_saturation": {
+          "median": 77.1,
+          "min": 53.97,
+          "max": 100.23
+        },
+        "contrast": {
+          "median": 0.817,
+          "min": 0.572,
+          "max": 1.062
+        },
+        "avg_brightness": {
+          "median": 127.9,
+          "min": 89.53,
+          "max": 166.27
+        },
+        "sky_ratio": {
+          "median": 0.007,
+          "min": 0,
+          "max": 0.157
+        },
+        "night_score": {
+          "median": 0.0725,
+          "min": 0,
+          "max": 0.273
+        },
+        "indoor_score": {
+          "median": 0.635,
+          "min": 0.435,
+          "max": 0.835
+        }
+      }
+    },
+    "SS-104": {
+      "name_zh": "夜晚暖色调中等饱和高对比度天空可见户外",
+      "combo_key": "夜-暖-中饱-高对-有天-外",
+      "frame_count": 6,
+      "categories": [
+        "夜",
+        "暖",
+        "中饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.846,
+          "min": 0.592,
+          "max": 1.1
+        },
+        "avg_saturation": {
+          "median": 88.25,
+          "min": 61.775,
+          "max": 114.725
+        },
+        "contrast": {
+          "median": 0.902,
+          "min": 0.631,
+          "max": 1.173
+        },
+        "avg_brightness": {
+          "median": 64.05,
+          "min": 44.835,
+          "max": 83.265
+        },
+        "sky_ratio": {
+          "median": 0.1725,
+          "min": 0.022,
+          "max": 0.323
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.438,
+          "min": 0.238,
+          "max": 0.638
+        }
+      }
+    },
+    "SS-106": {
+      "name_zh": "黄昏暮光中性色调中等饱和低对比度天空可见户外",
+      "combo_key": "暮-中-中饱-低对-有天-外",
+      "frame_count": 6,
+      "categories": [
+        "暮",
+        "中",
+        "中饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.536,
+          "min": 0.375,
+          "max": 0.697
+        },
+        "avg_saturation": {
+          "median": 84.4,
+          "min": 59.08,
+          "max": 109.72
+        },
+        "contrast": {
+          "median": 0.4975,
+          "min": 0.348,
+          "max": 0.647
+        },
+        "avg_brightness": {
+          "median": 114.0,
+          "min": 79.8,
+          "max": 148.2
+        },
+        "sky_ratio": {
+          "median": 0.291,
+          "min": 0.141,
+          "max": 0.441
+        },
+        "night_score": {
+          "median": 0.354,
+          "min": 0.154,
+          "max": 0.554
+        },
+        "indoor_score": {
+          "median": 0.4525,
+          "min": 0.253,
+          "max": 0.653
+        }
+      }
+    },
+    "SS-107": {
+      "name_zh": "夜晚中性色调高饱和低对比度天空可见室内",
+      "combo_key": "夜-中-高饱-低对-有天-内",
+      "frame_count": 6,
+      "categories": [
+        "夜",
+        "中",
+        "高饱",
+        "低对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.6155,
+          "min": 0.431,
+          "max": 0.8
+        },
+        "avg_saturation": {
+          "median": 119.65,
+          "min": 83.755,
+          "max": 155.545
+        },
+        "contrast": {
+          "median": 0.624,
+          "min": 0.437,
+          "max": 0.811
+        },
+        "avg_brightness": {
+          "median": 80.3,
+          "min": 56.21,
+          "max": 104.39
+        },
+        "sky_ratio": {
+          "median": 0.186,
+          "min": 0.036,
+          "max": 0.336
+        },
+        "night_score": {
+          "median": 0.676,
+          "min": 0.476,
+          "max": 0.876
+        },
+        "indoor_score": {
+          "median": 0.582,
+          "min": 0.382,
+          "max": 0.782
+        }
+      }
+    },
+    "SS-108": {
+      "name_zh": "白天暖色调中等饱和高对比度天空可见室内",
+      "combo_key": "日-暖-中饱-高对-有天-内",
+      "frame_count": 5,
+      "categories": [
+        "日",
+        "暖",
+        "中饱",
+        "高对",
+        "有天",
+        "内"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.89,
+          "min": 0.623,
+          "max": 1.157
+        },
+        "avg_saturation": {
+          "median": 72.0,
+          "min": 50.4,
+          "max": 93.6
+        },
+        "contrast": {
+          "median": 0.837,
+          "min": 0.586,
+          "max": 1.088
+        },
+        "avg_brightness": {
+          "median": 153.1,
+          "min": 107.17,
+          "max": 199.03
+        },
+        "sky_ratio": {
+          "median": 0.202,
+          "min": 0.052,
+          "max": 0.352
+        },
+        "night_score": {
+          "median": 0.153,
+          "min": 0,
+          "max": 0.353
+        },
+        "indoor_score": {
+          "median": 0.595,
+          "min": 0.395,
+          "max": 0.795
+        }
+      }
+    },
+    "SS-109": {
+      "name_zh": "白天冷色调低饱和低对比度天空可见户外",
+      "combo_key": "日-冷-低饱-低对-有天-外",
+      "frame_count": 5,
+      "categories": [
+        "日",
+        "冷",
+        "低饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.052,
+          "min": 0.036,
+          "max": 0.068
+        },
+        "avg_saturation": {
+          "median": 29.9,
+          "min": 20.93,
+          "max": 38.87
+        },
+        "contrast": {
+          "median": 0.571,
+          "min": 0.4,
+          "max": 0.742
+        },
+        "avg_brightness": {
+          "median": 122.1,
+          "min": 85.47,
+          "max": 158.73
+        },
+        "sky_ratio": {
+          "median": 0.697,
+          "min": 0.547,
+          "max": 0.847
+        },
+        "night_score": {
+          "median": 0.011,
+          "min": 0,
+          "max": 0.211
+        },
+        "indoor_score": {
+          "median": 0.239,
+          "min": 0.039,
+          "max": 0.439
+        }
+      }
+    },
+    "SS-111": {
+      "name_zh": "夜晚冷色调中等饱和低对比度无天空户外",
+      "combo_key": "夜-冷-中饱-低对-无天-外",
+      "frame_count": 5,
+      "categories": [
+        "夜",
+        "冷",
+        "中饱",
+        "低对",
+        "无天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.258,
+          "min": 0.181,
+          "max": 0.335
+        },
+        "avg_saturation": {
+          "median": 76.2,
+          "min": 53.34,
+          "max": 99.06
+        },
+        "contrast": {
+          "median": 0.622,
+          "min": 0.435,
+          "max": 0.809
+        },
+        "avg_brightness": {
+          "median": 56.3,
+          "min": 39.41,
+          "max": 73.19
+        },
+        "sky_ratio": {
+          "median": 0.026,
+          "min": 0,
+          "max": 0.176
+        },
+        "night_score": {
+          "median": 0.929,
+          "min": 0.729,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.479,
+          "min": 0.279,
+          "max": 0.679
+        }
+      }
+    },
+    "SS-112": {
+      "name_zh": "夜晚暖色调高饱和高对比度天空可见户外",
+      "combo_key": "夜-暖-高饱-高对-有天-外",
+      "frame_count": 5,
+      "categories": [
+        "夜",
+        "暖",
+        "高饱",
+        "高对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.937,
+          "min": 0.656,
+          "max": 1.218
+        },
+        "avg_saturation": {
+          "median": 165.5,
+          "min": 115.85,
+          "max": 215.15
+        },
+        "contrast": {
+          "median": 1.074,
+          "min": 0.752,
+          "max": 1.396
+        },
+        "avg_brightness": {
+          "median": 57.0,
+          "min": 39.9,
+          "max": 74.1
+        },
+        "sky_ratio": {
+          "median": 0.207,
+          "min": 0.057,
+          "max": 0.357
+        },
+        "night_score": {
+          "median": 1.0,
+          "min": 0.8,
+          "max": 1
+        },
+        "indoor_score": {
+          "median": 0.396,
+          "min": 0.196,
+          "max": 0.596
+        }
+      }
+    },
+    "SS-113": {
+      "name_zh": "夜晚中性色调高饱和低对比度天空可见户外",
+      "combo_key": "夜-中-高饱-低对-有天-外",
+      "frame_count": 5,
+      "categories": [
+        "夜",
+        "中",
+        "高饱",
+        "低对",
+        "有天",
+        "外"
+      ],
+      "params": {
+        "color_temp_ratio": {
+          "median": 0.557,
+          "min": 0.39,
+          "max": 0.724
+        },
+        "avg_saturation": {
+          "median": 108.8,
+          "min": 76.16,
+          "max": 141.44
+        },
+        "contrast": {
+          "median": 0.609,
+          "min": 0.426,
+          "max": 0.792
+        },
+        "avg_brightness": {
+          "median": 85.7,
+          "min": 59.99,
+          "max": 111.41
+        },
+        "sky_ratio": {
+          "median": 0.135,
+          "min": 0,
+          "max": 0.285
+        },
+        "night_score": {
+          "median": 0.704,
+          "min": 0.504,
+          "max": 0.904
+        },
+        "indoor_score": {
+          "median": 0.473,
+          "min": 0.273,
+          "max": 0.673
+        }
+      }
+    }
+  },
+  "meta": {
+    "version": "3.0",
+    "clustering": "6-dim: time×color_temp×saturation×contrast×sky×indoor",
+    "min_frames": 5,
+    "sparse_merge": "nearest-neighbor in 6-dim param space",
+    "total_frames": 3665,
+    "total_scenes": 102,
+    "created": "2026-06-22",
+    "note": "v3.1: 暮+外+无天→有天(12场景), 合并重复combo_key(11场景删除), 净减11场景"
+  }
+}

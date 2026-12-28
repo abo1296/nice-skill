@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/zenstory-ai/drama-skills",
+  "license": "MIT",
+  "commit": "dafe80ee390ec8be5a7ec8dd156a84d511f8e7dd",
+  "fetchedAt": "2026-10-17",
+  "scope": "非整仓收录。只取 4 个 skill 的 14 个文件：short-drama-assets（连续性锁/人物/地点/道具）、short-drama-image-prompts（lookdev/场景板/道具板/人物板/定点修改）、short-drama-edit（SKILL/入出点/静帧段/交付校验）、short-drama-write（duration_estimate.py）。理由与查重结论见 PROVENANCE.md。"
+}

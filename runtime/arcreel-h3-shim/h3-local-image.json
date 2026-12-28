@@ -1,0 +1,75 @@
+{
+  "kind": "declarative",
+  "schema_version": "1.2.0",
+  "media_type": "image",
+  "meta": {
+    "name": "WanGP Qwen Image (Local)",
+    "author": "user",
+    "version": "1.1.0",
+    "description": "本地 WanGP 的 Qwen Image 2.1（7B int8），经 arcreel-h3-shim 暴露为「提交+轮询」HTTP 接口。支持文生图与多张参考图生图（参考图经 image_refs 传入，shim 侧上限见 SHIM_MAX_IMAGE_REFS）。",
+    "hints": {
+      "suggested_models": [
+        { "id": "qwen_image_21_7B" }
+      ]
+    }
+  },
+  "auth": {
+    "headers": {
+      "Authorization": "Bearer {{ api_key }}"
+    }
+  },
+  "inputs": {
+    "refs": {
+      "source": "reference_images",
+      "encoding": "data_uri"
+    }
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "seed": -1
+  },
+  "submit": {
+    "method": "POST",
+    "url": "{{ base_url }}/images",
+    "body": {
+      "model_type": "{{ model }}",
+      "prompt": "{{ prompt }}",
+      "aspect_ratio": "{{ aspect_ratio }}",
+      "seed": "{{ seed }}",
+      "reference_images": [
+        {
+          "$each": {
+            "in": "inputs.refs",
+            "as": "ref",
+            "item": "{{ ref }}"
+          }
+        }
+      ]
+    },
+    "extract": {
+      "task_id": ["$.id"],
+      "error": ["$.error"]
+    }
+  },
+  "poll": {
+    "method": "GET",
+    "url": "{{ base_url }}/images/{{ task_id }}",
+    "extract": {
+      "status": ["$.status"],
+      "image_url": ["$.image_url"],
+      "error": ["$.error"]
+    }
+  },
+  "status_map": {
+    "queued": "queued",
+    "loading": "queued",
+    "running": "running",
+    "succeeded": "succeeded",
+    "failed": "failed"
+  },
+  "capabilities": {
+    "text_to_image": true,
+    "image_to_image": true,
+    "max_reference_images": 5
+  }
+}

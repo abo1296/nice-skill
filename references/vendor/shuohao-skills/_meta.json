@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/eternityspring/shuohao-skills",
+  "license": "Apache-2.0",
+  "commit": "d28a9c539b40523d081794b25ff9113016bd98e0",
+  "fetchedAt": "2026-10-17",
+  "scope": "非整仓收录。只取 2 个 skill 的 5 个方法论文件：novel-staging（SKILL + staging-pass + read-pass）、novel-storyboard（SKILL + storyboard-pass）。它的 JSON/Node 校验门（schema.md、.mjs 脚本）与模型协议语法（h3-prompt/seedance-prompt）不搬。理由与查重结论见 PROVENANCE.md §一-E。"
+}

@@ -1,0 +1,4119 @@
+[
+ {
+  "id": "shot_opening_hook",
+  "name": "开场钩子（3 秒冲突）",
+  "when": "第一镜，用一次身体冲突/动作把矛盾顶到观众脸上",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "中景",
+   "camera": "跟拍转固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "人物进入画面",
+   "发生冲突动作",
+   "对方受力反应"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、慢动作、多余人物"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "开场",
+   "冲突",
+   "钩子",
+   "中景"
+  ]
+ },
+ {
+  "id": "shot_close_reversal",
+  "name": "近景反转（说出关键信息）",
+  "when": "角色说出反转信息、局面第一次翻转",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "近景特写",
+   "camera": "缓推",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "抬眼",
+   "说出关键句",
+   "对方表情变化"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、夸张表情"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "近景",
+   "反转",
+   "对话",
+   "关键信息"
+  ]
+ },
+ {
+  "id": "shot_prop_closeup",
+  "name": "手部/道具特写（证据）",
+  "when": "需要让观众看清一件物品、证据、动作细节",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "极近特写",
+   "camera": "固定/俯拍",
+   "lens": "微距"
+  },
+  "action_chain": [
+   "手进入画面",
+   "触碰/展开道具",
+   "道具状态改变"
+  ],
+  "template": {
+   "scene": "{{character}}的{{body_part}}与{{prop}}，{{wardrobe_detail}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{hand_action1}}；{{t1}}–{{t2}}s：{{hand_action2}}，{{prop_result}}",
+   "composition": {
+    "shot_type": "Extreme Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余手指、畸形手"
+  },
+  "required_assets": [
+   "character",
+   "prop"
+  ],
+  "tags": [
+   "特写",
+   "手部",
+   "道具",
+   "证据",
+   "微距"
+  ]
+ },
+ {
+  "id": "shot_crowd_recoil",
+  "name": "群像后退（局面翻转）",
+  "when": "公开场合里众人态度变化、主角反将一军",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中景/广角远景",
+   "camera": "固定",
+   "lens": "广角"
+  },
+  "action_chain": [
+   "众人停顿",
+   "先后后退半步",
+   "形成半圆/空场"
+  ],
+  "template": {
+   "scene": "{{crowd}}，{{character}}居中，{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{crowd}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人群正脸、杂乱动作"
+  },
+  "required_assets": [
+   "crowd",
+   "scene"
+  ],
+  "tags": [
+   "群像",
+   "后退",
+   "翻转",
+   "广角"
+  ]
+ },
+ {
+  "id": "shot_whisper_threat",
+  "name": "耳语威胁（极近特写）",
+  "when": "一方贴近另一方耳边低声威胁，制造压迫感",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "极近特写/双人近景",
+   "camera": "缓推",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "靠近",
+   "耳语",
+   "听者脸色变化"
+  ],
+  "template": {
+   "scene": "{{character_a}}与{{character_b}}极近对峙，{{wardrobe_a}}，{{wardrobe_b}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character_a}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{listener_reaction}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、亲吻、夸张表情"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "scene"
+  ],
+  "tags": [
+   "耳语",
+   "威胁",
+   "极近",
+   "压迫"
+  ]
+ },
+ {
+  "id": "shot_blackout_hook",
+  "name": "黑屏钩子（结尾留问题）",
+  "when": "结尾用一个问题/动作切断，画面立即变黑",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景特写",
+   "camera": "缓推/固定",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "人物抬眼/笑",
+   "说出问题",
+   "画面切黑"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{final_line}}；画面渐黑",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、片尾字幕、渐变以外的转场"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "结尾",
+   "钩子",
+   "黑屏",
+   "近景"
+  ]
+ },
+ {
+  "id": "asset_character_six",
+  "name": "角色六维卡",
+  "when": "为角色登记 description，供资产图和后续镜头引用",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{age}} 岁{{gender}}，身高 {{height}} cm，{{build}}；{{hair}}，{{face}}，{{skin}}；身穿{{top}}，配{{bottom}}与{{shoes}}，{{accessory}}；{{feature}}。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "角色",
+   "description",
+   "六维"
+  ]
+ },
+ {
+  "id": "asset_scene_five",
+  "name": "场景五维卡",
+  "when": "为场景登记 description，供资产图和分镜引用",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{indoor_outdoor}}，{{space_type}}；前景是{{foreground}}，中景是{{midground}}，背景是{{background}}；主光为{{key_light}}，{{fill_light}}；{{time_weather}}；氛围{{mood}}。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "场景",
+   "description",
+   "五维"
+  ]
+ },
+ {
+  "id": "swap_reference_video",
+  "name": "STORM 换人模板（角色图 + 原视频）",
+  "when": "保留原视频动作/镜头，只替换人物（外部 v2v；ArcReel 只能文字复述动作）",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "character_image + source_video -> swapped_video",
+   "node_count": 3,
+   "edge_count": 2,
+   "prompt_max_chars": 220,
+   "prompt": "把{{character}}替换到原视频动作里；保持原视频运镜与构图；不换脸、不换服装。",
+   "note": "ArcReel 的 reference_video 不是 v2v；若要真换人，需外部 v2v 工具。"
+  },
+  "required_assets": [
+   "character"
+  ],
+  "tags": [
+   "换人",
+   "reference_video",
+   "v2v",
+   "STORM",
+   "模板"
+  ]
+ },
+ {
+  "id": "shot_over_shoulder_confrontation",
+  "name": "过肩对峙（双人关系）",
+  "when": "两人对峙，需要同时看到双方位置、距离和视线关系",
+  "duration": [
+   3,
+   8
+  ],
+  "shot": {
+   "size": "过肩中近景",
+   "camera": "固定/轻微手持",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "前景人物肩背入画",
+   "后景人物抬眼",
+   "两人视线对上"
+  ],
+  "template": {
+   "scene": "{{character_a}}的肩背在前景，{{character_b}}在后景；{{wardrobe_a}}，{{wardrobe_b}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、越轴、换脸"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "scene"
+  ],
+  "tags": [
+   "过肩",
+   "对峙",
+   "双人",
+   "关系",
+   "视线"
+  ]
+ },
+ {
+  "id": "shot_reaction_beat",
+  "name": "反应镜（听到关键信息）",
+  "when": "一句关键台词落地后，给听者一个短反应",
+  "duration": [
+   1,
+   3
+  ],
+  "shot": {
+   "size": "近景特写",
+   "camera": "固定",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "眼神变化",
+   "嘴唇微动",
+   "呼吸停顿"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}听到{{line}}后，{{micro_action}}；{{t1}}–{{t2}}s：{{micro_action2}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、夸张表情、哭腔"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "反应",
+   "特写",
+   "情绪",
+   "停顿",
+   "台词后"
+  ]
+ },
+ {
+  "id": "shot_power_low_high",
+  "name": "权力机位（仰拍/俯拍）",
+  "when": "表现谁在上风、谁被压住",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中景/近景",
+   "camera": "固定",
+   "lens": "35mm/50mm"
+  },
+  "action_chain": [
+   "机位压低仰拍强者",
+   "切俯拍弱者",
+   "空间高度差被强调"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{camera_move}}，{{action1}}；{{t1}}–{{t2}}s：{{action2}}",
+   "composition": {
+    "shot_type": "{{shot_type}}",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、鱼眼、极端畸变"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "权力",
+   "仰拍",
+   "俯拍",
+   "机位",
+   "压迫"
+  ]
+ },
+ {
+  "id": "shot_walk_toward_camera",
+  "name": "走向镜头（决意）",
+  "when": "人物下定决心，穿过空间走向镜头/冲突",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中景",
+   "camera": "跟拍转固定",
+   "lens": "35mm/50mm"
+  },
+  "action_chain": [
+   "起步",
+   "穿过空间",
+   "停在镜头前"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}从{{start_point}}起步；{{t1}}–{{t2}}s：穿过{{space}}，停在{{end_point}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、同手同脚、滑步"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "走向",
+   "跟拍",
+   "决意",
+   "空间",
+   "中景"
+  ]
+ },
+ {
+  "id": "shot_mirror_identity",
+  "name": "镜子/倒影（身份确认）",
+  "when": "角色面对镜子确认自己的变化、身份或伪装",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中近景",
+   "camera": "固定/缓推",
+   "lens": "50mm/85mm"
+  },
+  "action_chain": [
+   "看向镜面",
+   "抬手触碰",
+   "眼神变化"
+  ],
+  "template": {
+   "scene": "{{character}}站在{{mirror_type}}前，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{expression_change}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、镜中多出一人、镜面穿模"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "镜子",
+   "倒影",
+   "身份",
+   "蜕变",
+   "确认"
+  ]
+ },
+ {
+  "id": "shot_object_grab",
+  "name": "抢夺/传递道具",
+  "when": "一件关键道具被抢、被递、被夺回",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景/手部特写",
+   "camera": "固定/快摇",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "一只手伸入",
+   "抓住道具",
+   "另一只手争夺"
+  ],
+  "template": {
+   "scene": "{{character_a}}与{{character_b}}的{{body_part}}同时入画，{{prop}}在两人之间；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{prop_result}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余手指、道具变形"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "prop"
+  ],
+  "tags": [
+   "抢夺",
+   "传递",
+   "道具",
+   "手部",
+   "冲突"
+  ]
+ },
+ {
+  "id": "shot_wide_isolation",
+  "name": "广角孤立（人群中的一个人）",
+  "when": "表现主角被孤立、被排除、独自承担",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "广角远景",
+   "camera": "固定/缓慢横移",
+   "lens": "24mm/35mm"
+  },
+  "action_chain": [
+   "小人物站在大空间",
+   "周围空荡/人群远离",
+   "保持不动"
+  ],
+  "template": {
+   "scene": "{{character}}独自站在{{space}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}静止/缓慢动作；{{t1}}–{{t2}}s：{{small_action}}，周围{{environment_change}}",
+   "composition": {
+    "shot_type": "Wide Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人群正脸、画面过满"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "广角",
+   "孤立",
+   "空间",
+   "留白",
+   "远景"
+  ]
+ },
+ {
+  "id": "shot_flashback_memory",
+  "name": "闪回/记忆片段",
+  "when": "插叙过去、回忆、创伤闪回",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "中景/近景",
+   "camera": "缓慢推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "画面失焦/褪色",
+   "回到过去场景",
+   "动作放慢"
+  ],
+  "template": {
+   "scene": "{{character}}在{{past_scene}}，{{past_wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{memory_action1}}；{{t1}}–{{t2}}s：{{memory_action2}}，{{memory_result}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、现代元素、过度柔焦"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "闪回",
+   "记忆",
+   "褪色",
+   "柔焦",
+   "插叙"
+  ]
+ },
+ {
+  "id": "shot_ending_lookback",
+  "name": "结尾回眸（停顿钩子）",
+  "when": "结尾人物停步、回头、留下一个眼神",
+  "duration": [
+   3,
+   5
+  ],
+  "shot": {
+   "size": "中近景",
+   "camera": "固定/缓推",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "停步",
+   "回头",
+   "眼神落点"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：停步回头，{{eye_action}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、转头过快、脖子变形"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "结尾",
+   "回眸",
+   "停顿",
+   "钩子",
+   "眼神"
+  ]
+ },
+ {
+  "id": "asset_prop_four",
+  "name": "道具四维卡",
+  "when": "为道具登记 description，供资产图和分镜引用",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{color}}{{material}}{{prop_name}}，约 {{size}}，{{appearance}}；{{condition}}；{{text_note}}。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "道具",
+   "description",
+   "四维"
+  ]
+ },
+ {
+  "id": "asset_character_derivative",
+  "name": "角色衍生卡（战损/换装/年龄）",
+  "when": "同一角色的形态变化，只写相对本体的变化",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{change_time}}：{{change_1}}，{{change_2}}，{{change_3}}；其余外观保持不变。",
+   "note": "不要把本体六维重写一遍；只写变了什么、变成什么。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "角色",
+   "衍生",
+   "战损",
+   "换装",
+   "年龄"
+  ]
+ },
+ {
+  "id": "workflow_draft_final",
+  "name": "草稿→正片",
+  "when": "长镜或高风险镜，先低清/少步数草稿，选版后出正片",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "draft -> review -> final",
+   "note": "本地 H3 没有 per-request steps；需按 draft-final.md 切 shim 参数，草稿窗口与正片窗口分开。",
+   "check": "草稿只看构图/动作/角色，不看画质；选版后再出正片。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "草稿",
+   "正片",
+   "选版",
+   "draft"
+  ]
+ },
+ {
+  "id": "workflow_multi_version",
+  "name": "多版本（高风险/首尾镜）",
+  "when": "高风险镜、开场镜、结尾镜，出 2 版再选",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "generate 2 variants -> compare -> select",
+   "note": "用 run_videos.py 的 variants/force 追加第二版；选版用 video_versions.py。",
+   "check": "两版都过像素验收；不许把「没得选」说成「选过了」。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "多版本",
+   "选版",
+   "首尾镜",
+   "高风险"
+  ]
+ },
+ {
+  "id": "shot_reverse_shot",
+  "name": "正反打（双人对话）",
+  "when": "两人一来一回说话，需要保持视线和轴线",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "近景/中近景",
+   "camera": "固定",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "A 说话",
+   "切 B 反应",
+   "切回 A 继续说"
+  ],
+  "template": {
+   "scene": "{{character_a}}与{{character_b}}对话；{{wardrobe_a}}，{{wardrobe_b}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character_a}}{{action1}}；{{t1}}–{{t2}}s：{{character_b}}{{reaction}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、越轴、两人同向看"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "scene"
+  ],
+  "tags": [
+   "正反打",
+   "对话",
+   "反应",
+   "轴线",
+   "近景"
+  ]
+ },
+ {
+  "id": "shot_pov",
+  "name": "主观视角（POV）",
+  "when": "让观众代入角色，看角色看到的东西",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "主观视角",
+   "camera": "手持/固定",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "视线扫过",
+   "目标出现",
+   "手伸入画面"
+  ],
+  "template": {
+   "scene": "主观视角：{{character}}看到的{{target}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、出现自己的脸、镜头穿帮"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "主观",
+   "POV",
+   "代入",
+   "手持",
+   "视角"
+  ]
+ },
+ {
+  "id": "shot_emotional_burst",
+  "name": "情绪爆发特写",
+  "when": "角色忍到极限后哭/怒/崩溃",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "极近特写/近景",
+   "camera": "固定/轻微手持",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "忍耐",
+   "崩溃",
+   "眼泪/吼叫"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression_before}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{burst}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、五官扭曲、夸张哭腔"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "情绪",
+   "爆发",
+   "哭",
+   "怒",
+   "特写"
+  ]
+ },
+ {
+  "id": "shot_silent_beat",
+  "name": "沉默停顿（留白）",
+  "when": "一句重话之后，让观众消化，不急着切",
+  "duration": [
+   1,
+   3
+  ],
+  "shot": {
+   "size": "中近景",
+   "camera": "固定",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "不說話",
+   "眼神/呼吸",
+   "环境声填满"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}沉默，{{micro_action}}；{{t1}}–{{t2}}s：{{micro_action2}}，环境声{{ambiance}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、强行加台词、频繁切镜"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "沉默",
+   "停顿",
+   "留白",
+   "呼吸",
+   "反应"
+  ]
+ },
+ {
+  "id": "shot_product_hero",
+  "name": "产品英雄镜",
+  "when": "广告/带货里展示产品本体、材质、细节",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "产品特写",
+   "camera": "环绕/推近",
+   "lens": "微距/85mm"
+  },
+  "action_chain": [
+   "产品入画",
+   "光扫过",
+   "细节展示"
+  ],
+  "template": {
+   "scene": "{{product}}置于{{surface}}，{{scene_anchor}}，{{background}}；主光{{key_light}}，{{fill_light}}",
+   "action": "0–{{t1}}s：{{camera_move}}，{{product_action1}}；{{t1}}–{{t2}}s：{{product_action2}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、手部、人物、产品变形"
+  },
+  "required_assets": [
+   "product",
+   "scene"
+  ],
+  "tags": [
+   "产品",
+   "英雄镜",
+   "广告",
+   "特写",
+   "材质"
+  ]
+ },
+ {
+  "id": "shot_action_fight",
+  "name": "打斗/动作冲突",
+  "when": "推搡、扇巴掌、抢夺、短兵相接",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "中景/近景",
+   "camera": "手持/快摇",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "出招",
+   "接触",
+   "受力/闪避"
+  ],
+  "template": {
+   "scene": "{{character_a}}与{{character_b}}，{{wardrobe_a}}，{{wardrobe_b}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{impact}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、肢体融合、多余手脚、血腥特写"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "scene"
+  ],
+  "tags": [
+   "打斗",
+   "动作",
+   "冲突",
+   "手持",
+   "受力"
+  ]
+ },
+ {
+  "id": "shot_time_lapse",
+  "name": "时间流逝（光影变化）",
+  "when": "等待、闭关、季节/昼夜变化",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中景/广角",
+   "camera": "固定/延时",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "光线变化",
+   "影子移动",
+   "人物保持"
+  ],
+  "template": {
+   "scene": "{{character}}在{{space}}，{{wardrobe}}；{{scene_anchor}}；{{light_start}} → {{light_end}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：光影{{light_change}}，{{action2}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人物瞬移、背景跳变"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "时间",
+   "流逝",
+   "延时",
+   "光影",
+   "等待"
+  ]
+ },
+ {
+  "id": "shot_screen_info",
+  "name": "屏幕信息（手机/电脑）",
+  "when": "用屏幕传递信息，但不想让观众读字",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "屏幕特写/过肩",
+   "camera": "固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "屏幕亮起",
+   "手指滑动",
+   "表情变化"
+  ],
+  "template": {
+   "scene": "{{character}}手中的{{device}}，屏幕亮着但内容不可读，只有大面积{{screen_light}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、可读界面、字幕、水印、Logo、真实 App 图标"
+  },
+  "required_assets": [
+   "character",
+   "device"
+  ],
+  "tags": [
+   "屏幕",
+   "手机",
+   "信息",
+   "文字风险",
+   "过肩"
+  ]
+ },
+ {
+  "id": "workflow_lip_sync",
+  "name": "对口型（lip sync）",
+  "when": "角色需要按音频对口型说话",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "audio -> lip_sync -> video",
+   "note": "先确认本机是否有可用的 lip-sync 能力；没有就退回「背对/侧脸/画外音」，不要假装支持。",
+   "check": "口型与音频逐字对齐；不对齐就重做或改走画外音。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "对口型",
+   "音频",
+   "lip_sync",
+   "限制"
+  ]
+ },
+ {
+  "id": "workflow_audio_driven",
+  "name": "音频驱动（MV/旁白/歌曲）",
+  "when": "先有音频时间轴，再按节拍/歌词排镜头",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "audio timeline -> beat map -> shots -> video",
+   "note": "先定音频段落和卡点，再拆镜头；不要把画面写完才去凑音乐。",
+   "check": "每个镜头入出点落在节拍/歌词边界；旁白不越镜。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "音频驱动",
+   "MV",
+   "旁白",
+   "卡点"
+  ]
+ },
+ {
+  "id": "shot_establishing",
+  "name": "环境建立镜（空镜开场）",
+  "when": "场景第一次出现，先让观众看清空间、时代与气氛",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "全景/大远景",
+   "camera": "缓推/升降",
+   "lens": "24–35mm"
+  },
+  "action_chain": [
+   "局部细节起幅",
+   "镜头展开空间",
+   "气氛落定"
+  ],
+  "template": {
+   "scene": "{{scene_anchor}}，{{space_detail}}；{{light}}；无人物",
+   "action": "0–{{t1}}s：{{camera_move}}，画面从{{start_detail}}展开到{{scene_anchor}}；{{t1}}–{{t2}}s：{{atmosphere_change}}",
+   "composition": {
+    "shot_type": "Long Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人物、现代物件"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "建立镜",
+   "空镜",
+   "环境",
+   "开场",
+   "空间"
+  ]
+ },
+ {
+  "id": "shot_continuous_take",
+  "name": "一镜到底（连贯动作）",
+  "when": "要在同一镜里完成走位、转身、操作、离开，不切镜",
+  "duration": [
+   6,
+   15
+  ],
+  "shot": {
+   "size": "中景/中近景",
+   "camera": "跟随/环绕",
+   "lens": "35–50mm"
+  },
+  "action_chain": [
+   "跟随主体移动",
+   "主体转身/操作",
+   "主体离开或停住"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：镜头跟随{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}；{{t2}}–{{t3}}s：{{action3}}，最后{{end_state}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、切镜、人物变形"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "一镜到底",
+   "连贯",
+   "跟拍",
+   "长镜",
+   "走位"
+  ]
+ },
+ {
+  "id": "shot_object_transition",
+  "name": "物体遮挡转场（无缝）",
+  "when": "两个空间/时间要无缝衔接，用前景物体划过或填满画面",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "特写/极近特写",
+   "camera": "固定/跟随",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "前景物体逼近",
+   "填满画面",
+   "移开露出新空间"
+  ],
+  "template": {
+   "scene": "{{prop}}贴近镜头，逐渐填满画面；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{prop}}移入并遮住镜头；{{t1}}–{{t2}}s：{{prop}}移开，露出{{next_scene}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、穿模、物体变形"
+  },
+  "required_assets": [
+   "prop",
+   "scene"
+  ],
+  "tags": [
+   "转场",
+   "遮挡",
+   "无缝",
+   "匹配",
+   "物体"
+  ]
+ },
+ {
+  "id": "shot_product_demo",
+  "name": "产品功能演示（局部→全貌→操作）",
+  "when": "广告/带货要展示产品怎么用、材质细节和使用结果",
+  "duration": [
+   4,
+   10
+  ],
+  "shot": {
+   "size": "特写/中景",
+   "camera": "环绕/缓推",
+   "lens": "微距/50mm"
+  },
+  "action_chain": [
+   "局部细节",
+   "拉开看全貌",
+   "手部操作并出结果"
+  ],
+  "template": {
+   "scene": "{{product}}置于{{surface}}，{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{product}}局部，{{detail_action}}；{{t1}}–{{t2}}s：镜头拉开露出{{product}}整体；{{t2}}–{{t3}}s：{{hand_action}}，{{result}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、手部畸形、产品变形"
+  },
+  "required_assets": [
+   "product",
+   "scene"
+  ],
+  "tags": [
+   "产品",
+   "演示",
+   "功能",
+   "广告",
+   "微距"
+  ]
+ },
+ {
+  "id": "shot_low_angle_feet",
+  "name": "低机位脚步（压迫逼近）",
+  "when": "用脚步落地和逼近制造压迫，不露脸",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "特写",
+   "camera": "固定/低机位跟随",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "脚步进入画面",
+   "落地逼近",
+   "停住或转向"
+  ],
+  "template": {
+   "scene": "低机位贴近地面，{{character}}的{{footwear}}与{{prop}}进入画面；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}的脚步{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、畸形脚、多余腿"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "低机位",
+   "脚步",
+   "压迫",
+   "逼近",
+   "特写"
+  ]
+ },
+ {
+  "id": "shot_group_surround",
+  "name": "多人围拢（半圆压迫）",
+  "when": "多人围住主角，空间被压缩，制造孤立或霸凌感",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中景/中远景",
+   "camera": "环绕/固定",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "人群合围",
+   "主角被压缩在中间",
+   "有人伸手或逼近"
+  ],
+  "template": {
+   "scene": "{{crowd}}围成半圆，{{character}}在中间，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{crowd}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{character}}{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人群正脸、动作穿模"
+  },
+  "required_assets": [
+   "crowd",
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "围拢",
+   "群像",
+   "压迫",
+   "霸凌",
+   "孤立"
+  ]
+ },
+ {
+  "id": "shot_handheld_follow",
+  "name": "肩扛手持跟随（纪实感）",
+  "when": "要跟住人物动作、制造现场感和不安定感",
+  "duration": [
+   3,
+   8
+  ],
+  "shot": {
+   "size": "中近景",
+   "camera": "手持跟随",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "镜头贴身跟随",
+   "主体加速/转向",
+   "画面轻微晃动"
+  ],
+  "template": {
+   "scene": "肩扛手持近距离跟随{{character}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：镜头跟随{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，画面随动作轻微晃动",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、剧烈甩动、失焦"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "手持",
+   "肩扛",
+   "跟随",
+   "纪实",
+   "现场感"
+  ]
+ },
+ {
+  "id": "shot_doorway_confront",
+  "name": "门口堵截（空间对峙）",
+  "when": "一方堵在门口，另一方在门内，利用门框形成压迫与边界",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中景/过肩",
+   "camera": "固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "堵门者占住门框",
+   "门内者停步",
+   "双方视线对上"
+  ],
+  "template": {
+   "scene": "{{character_a}}堵在{{doorway}}，{{character_b}}在门内；{{wardrobe_a}}，{{wardrobe_b}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character_a}}{{action1}}；{{t1}}–{{t2}}s：{{character_b}}{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、越轴、门框变形"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "scene"
+  ],
+  "tags": [
+   "门口",
+   "堵截",
+   "对峙",
+   "双人",
+   "空间"
+  ]
+ },
+ {
+  "id": "shot_weapon_aim",
+  "name": "举械指向（枪/剑/刀）",
+  "when": "一方举起武器指向另一方，威胁成立",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "中近景/过肩",
+   "camera": "固定/轻推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "武器抬起",
+   "指向目标",
+   "目标反应"
+  ],
+  "template": {
+   "scene": "{{character}}举起{{weapon}}指向{{target}}；{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{target}}{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、武器穿模、多余手指"
+  },
+  "required_assets": [
+   "character",
+   "weapon",
+   "scene"
+  ],
+  "tags": [
+   "武器",
+   "指向",
+   "威胁",
+   "对峙",
+   "动作"
+  ]
+ },
+ {
+  "id": "shot_tear_hold",
+  "name": "强忍泪水（情绪特写）",
+  "when": "角色不哭出来，但泪水在眼眶里打转，情绪压住",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景特写",
+   "camera": "固定/极缓推",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "眼眶发红",
+   "眨眼忍住",
+   "泪光或一滴落下"
+  ],
+  "template": {
+   "scene": "{{character}}面部极近特写，{{expression}}；{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{tear_beat}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、夸张哭泣、面部变形"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "眼泪",
+   "强忍",
+   "特写",
+   "情绪",
+   "克制"
+  ]
+ },
+ {
+  "id": "shot_hand_offer",
+  "name": "递物/伸手（关系动作）",
+  "when": "一方把东西递给另一方，或伸手拉人，关系发生变化",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "特写/中近景",
+   "camera": "固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "手伸出",
+   "物件进入对方视野",
+   "对方接/不接"
+  ],
+  "template": {
+   "scene": "{{character_a}}向{{character_b}}伸出{{hand_object}}，{{wardrobe_a}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character_a}}{{action1}}；{{t1}}–{{t2}}s：{{character_b}}{{action2}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余手指、畸形手"
+  },
+  "required_assets": [
+   "character_a",
+   "character_b",
+   "hand_object"
+  ],
+  "tags": [
+   "递物",
+   "伸手",
+   "关系",
+   "双人",
+   "手部"
+  ]
+ },
+ {
+  "id": "shot_rain_reveal",
+  "name": "雨中揭示（天气情绪）",
+  "when": "雨中揭露身份/真相，天气参与情绪",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中景/近景",
+   "camera": "缓推/固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "雨幕中的主体",
+   "抬头或转身",
+   "说出/看到真相"
+  ],
+  "template": {
+   "scene": "{{character}}站在{{scene_anchor}}，{{rain_state}}；{{wardrobe}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、雨丝穿模、人物变形"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "雨",
+   "天气",
+   "揭示",
+   "情绪",
+   "氛围"
+  ]
+ },
+ {
+  "id": "shot_silhouette_backlight",
+  "name": "逆光剪影（轮廓压迫）",
+  "when": "人物背光只剩轮廓，强调权力、神秘或距离",
+  "duration": [
+   2,
+   6
+  ],
+  "shot": {
+   "size": "中景/全景",
+   "camera": "固定/缓推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "剪影站定",
+   "轮廓微动",
+   "光源变化或转身"
+  ],
+  "template": {
+   "scene": "{{character}}背对{{light_source}}形成剪影，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、面部细节、剪影糊成块"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "剪影",
+   "逆光",
+   "轮廓",
+   "氛围",
+   "权力"
+  ]
+ },
+ {
+  "id": "shot_push_door_enter",
+  "name": "推门进入（空间切换）",
+  "when": "角色推门进入新空间，带出期待或闯入感",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "中景/全景",
+   "camera": "固定/跟随",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "门被推开",
+   "人物进入",
+   "空间展开/里面的人反应"
+  ],
+  "template": {
+   "scene": "{{character}}推开{{door}}进入{{scene_anchor}}，{{wardrobe}}；{{light}}",
+   "action": "0–{{t1}}s：门被推开；{{t1}}–{{t2}}s：{{character}}{{action1}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、门变形、人物穿模"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "推门",
+   "进入",
+   "空间",
+   "开场",
+   "闯入"
+  ]
+ },
+ {
+  "id": "shot_sword_draw",
+  "name": "拔剑/出鞘（古风动作）",
+  "when": "古风/武侠里亮兵器，动作要有金属质感和决断",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "特写/中近景",
+   "camera": "固定/快推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "手握剑柄",
+   "剑身出鞘",
+   "定势或指向"
+  ],
+  "template": {
+   "scene": "{{character}}手握{{weapon}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{weapon}}出鞘，{{action2}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、武器穿模、多余手指"
+  },
+  "required_assets": [
+   "character",
+   "weapon",
+   "scene"
+  ],
+  "tags": [
+   "拔剑",
+   "出鞘",
+   "古风",
+   "武侠",
+   "武器"
+  ]
+ },
+ {
+  "id": "asset_character_expression",
+  "name": "角色表情表（同一张脸）",
+  "when": "需要角色多种情绪的表情参考，保证同一张脸",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{expression_list}}；同一张脸、同一发型与服装；{{face_anchor}}；无文字、无标签。",
+   "note": "表情数量按版式决定；只写可观察的面部变化，不写「悲伤」这类抽象词。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "角色",
+   "表情",
+   "九宫格",
+   "同一张脸"
+  ]
+ },
+ {
+  "id": "asset_character_pose",
+  "name": "角色姿态表（关键动作）",
+  "when": "需要角色站/坐/走/回头等关键姿态参考",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{pose_list}}；同一角色、同一发型与服装；{{face_anchor}}；无文字、无标签。",
+   "note": "姿态要写清重心、手脚位置和朝向，不写「帅气地站着」。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "角色",
+   "姿态",
+   "动作",
+   "参考"
+  ]
+ },
+ {
+  "id": "asset_scene_time",
+  "name": "场景时间变体（日/昏/夜/雨）",
+  "when": "同一空间要跨时间出现，保证陈设不变、只变光与天气",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{scene_anchor}}；{{time_variants}}；空间结构与陈设保持不变；无人物、无文字。",
+   "note": "先写清固定陈设，再分别写每种时间/天气的光位与色温。"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "资产",
+   "场景",
+   "时间",
+   "昼夜",
+   "天气"
+  ]
+ },
+ {
+  "id": "asset_prop_state",
+  "name": "道具状态变体（新/旧/破损）",
+  "when": "同一道具在剧情中状态变化，需要参考图保持一致",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{prop_name}}；{{state_list}}；材质与尺寸保持一致；无文字、无标签。",
+   "note": "只写相对本体的变化：磨损、污渍、裂纹、缺失件；不要把本体描述重写一遍。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "道具",
+   "状态",
+   "新旧",
+   "破损"
+  ]
+ },
+ {
+  "id": "asset_costume",
+  "name": "服装造型卡",
+  "when": "角色换装或需要服装细节参考",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{costume_name}}；{{color}}{{material}}；{{silhouette}}；{{details}}；穿在{{character}}身上，同一发型与面部。",
+   "note": "服装写颜色、材质、廓形、磨损和配饰；不要写品牌名或可读文字。"
+  },
+  "required_assets": [
+   "character"
+  ],
+  "tags": [
+   "资产",
+   "服装",
+   "造型",
+   "换装",
+   "细节"
+  ]
+ },
+ {
+  "id": "workflow_image_chain",
+  "name": "首尾帧接力（image chain）",
+  "when": "相邻镜要严丝合缝，或一镜拆成多段生成",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "prev_last_frame -> next_first_frame -> image_to_video",
+   "note": "上一镜尾帧与下一镜首帧必须同构图、同光位、同人物状态；ArcReel 用首尾帧端点设置。",
+   "check": "接缝处人物/服装/道具/光向一致；跨场景不接力。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "首尾帧",
+   "接力",
+   "无缝",
+   "image_chain"
+  ]
+ },
+ {
+  "id": "workflow_reference_group",
+  "name": "多参考图分组（不超上限）",
+  "when": "一镜要同时参考人物、场景、道具，参考图容易塞爆",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "group refs by role -> cap at model limit -> generate",
+   "note": "本地 qwen_image_21_7B 参考图上限 5 张；超出会被静默丢弃（v4 错人的根因之一）。",
+   "check": "每镜参考图 ≤ 5；人物/场景/道具分组，不混塞；超限先删次要参考。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "参考图",
+   "上限",
+   "分组",
+   "一致性"
+  ]
+ },
+ {
+  "id": "workflow_retake",
+  "name": "单镜返工（stale→force）",
+  "when": "某镜错人/烧字/动作不对，要只重做这一镜",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "patch prompt -> regeneration_required_ids -> generate_videos(force=true) -> re-audit",
+   "note": "改提示词不会自动重生；必须显式 force；只重生受影响镜，别整集重跑。",
+   "check": "返工后重跑像素验收、身份锁、文字风险；确认没有污染相邻镜。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "返工",
+   "单镜",
+   "stale",
+   "force"
+  ]
+ },
+ {
+  "id": "workflow_long_take_split",
+  "name": "长镜分段（超 15s 拆）",
+  "when": "设计的长镜超过本地单镜 15s 硬顶",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "split at 15s -> shared first/last frame -> generate segments -> edit",
+   "note": "按动作段落拆，不按秒数硬切；接缝用尾帧/首帧对齐，剪辑时藏切点。",
+   "check": "接缝无跳变；总时长符合目标；每段仍满足单镜时长档位。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "长镜",
+   "分段",
+   "15s",
+   "接缝"
+  ]
+ },
+ {
+  "id": "shot_door_crack_peek",
+  "name": "门缝/窗棂窥视",
+  "when": "有人在外面偷看、偷听，前景被门框/窗棂切成窄缝",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景/特写",
+   "camera": "固定/轻微手持",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "窄缝中看到局部",
+   "视线移动",
+   "被发现或退开"
+  ],
+  "template": {
+   "scene": "{{character}}从{{door_gap}}外向内看，前景是{{foreground_frame}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、门框变形、多余手指"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "门缝",
+   "窗棂",
+   "窥视",
+   "偷听",
+   "前景遮挡"
+  ]
+ },
+ {
+  "id": "shot_overhead_table",
+  "name": "桌面俯拍（信息摊开）",
+  "when": "把证据、道具、手部动作摊在桌面上，让观众一次看清",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "中景/特写",
+   "camera": "俯拍固定",
+   "lens": "35–50mm"
+  },
+  "action_chain": [
+   "俯拍全貌",
+   "手进入画面",
+   "移动/拿起/摊开"
+  ],
+  "template": {
+   "scene": "俯拍{{surface}}，{{prop_list}}按{{layout}}摆放，{{character}}的手在画面{{hand_position}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{hand_action1}}；{{t1}}–{{t2}}s：{{hand_action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余手指、物体穿模"
+  },
+  "required_assets": [
+   "character",
+   "prop",
+   "scene"
+  ],
+  "tags": [
+   "俯拍",
+   "桌面",
+   "手部",
+   "信息",
+   "证据"
+  ]
+ },
+ {
+  "id": "shot_mirror_dialogue",
+  "name": "镜中对话（自我/双人）",
+  "when": "角色对着镜子说话，或通过镜面同时看到两个人",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中近景/近景",
+   "camera": "固定/缓推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "镜前站定",
+   "镜中眼神变化",
+   "说出/咽下台词"
+  ],
+  "template": {
+   "scene": "{{character}}站在{{mirror_type}}前，镜中映出{{reflection_state}}；{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：镜中{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、镜面错位、两个不同的人"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "镜子",
+   "对话",
+   "双重",
+   "自我",
+   "倒影"
+  ]
+ },
+ {
+  "id": "shot_handwriting_insert",
+  "name": "手写字/翻页（信息插入）",
+  "when": "要表现写下一个名字、划掉一行字、翻到某一页",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "极近特写",
+   "camera": "固定/俯拍",
+   "lens": "微距"
+  },
+  "action_chain": [
+   "笔尖落下",
+   "写出/划掉",
+   "翻页或合上"
+  ],
+  "template": {
+   "scene": "{{character}}的手持{{writing_tool}}在{{paper}}上书写，{{paper_state}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{hand_action1}}；{{t1}}–{{t2}}s：{{hand_action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Extreme Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、可读完整字句、字幕、水印、Logo、多余手指"
+  },
+  "required_assets": [
+   "character",
+   "writing_tool",
+   "paper"
+  ],
+  "tags": [
+   "手写",
+   "翻页",
+   "特写",
+   "道具",
+   "文字风险"
+  ]
+ },
+ {
+  "id": "shot_light_shift",
+  "name": "光灭/天亮（时间流逝）",
+  "when": "用光的变化表示时间过去、灯被吹灭、天亮了",
+  "duration": [
+   2,
+   6
+  ],
+  "shot": {
+   "size": "全景/中景",
+   "camera": "固定",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "起始光位",
+   "光渐变压暗或变亮",
+   "空间细节显现"
+  ],
+  "template": {
+   "scene": "{{scene_anchor}}，{{light_start}}；{{space_detail}}",
+   "action": "0–{{t1}}s：{{light_start}}；{{t1}}–{{t2}}s：光线变为{{light_end}}，{{atmosphere_change}}",
+   "composition": {
+    "shot_type": "Long Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、灯光闪烁、曝光跳变"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "光线",
+   "时间",
+   "天亮",
+   "灯灭",
+   "气氛"
+  ]
+ },
+ {
+  "id": "shot_defocus_vertigo",
+  "name": "失焦/眩晕（主观状态）",
+  "when": "角色意识模糊、受击、恐慌，画面需要主观失真",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景/特写",
+   "camera": "手持/轻微旋转",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "焦点开始漂移",
+   "主体变虚",
+   "重新聚焦或倒下"
+  ],
+  "template": {
+   "scene": "{{character}}面部，焦点从{{focus_start}}滑向{{focus_end}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，画面{{distort_effect}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、面部扭曲、换脸、过度重影"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "失焦",
+   "眩晕",
+   "主观",
+   "意识",
+   "手持"
+  ]
+ },
+ {
+  "id": "shot_still_life",
+  "name": "静物空镜（无人物）",
+  "when": "转场、情绪停顿、时间过去，用一个静物承载气氛",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "特写/中景",
+   "camera": "固定/极缓推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "静物全貌",
+   "光或尘埃移动",
+   "状态发生细微变化"
+  ],
+  "template": {
+   "scene": "{{object_group}}摆在{{surface}}，{{arrangement}}；{{scene_anchor}}；{{light}}；无人物",
+   "action": "0–{{t1}}s：{{light_move}}扫过{{object_group}}；{{t1}}–{{t2}}s：{{object_change}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人物、手部、物件穿模"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "静物",
+   "空镜",
+   "细节",
+   "氛围",
+   "无人物"
+  ]
+ },
+ {
+  "id": "shot_crowd_pan",
+  "name": "群众反应横移（扫视）",
+  "when": "一句话说完，镜头扫过一圈人的反应",
+  "duration": [
+   3,
+   6
+  ],
+  "shot": {
+   "size": "中景/中近景",
+   "camera": "横移/左摇右摇",
+   "lens": "35–50mm"
+  },
+  "action_chain": [
+   "扫过第一组人",
+   "扫过第二组人",
+   "停在主角或空位"
+  ],
+  "template": {
+   "scene": "{{crowd}}站成{{formation}}，{{character}}在{{position}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：镜头横移扫过{{crowd}}，{{reaction1}}；{{t1}}–{{t2}}s：停在{{character}}，{{reaction2}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人群正脸重复、动作穿模"
+  },
+  "required_assets": [
+   "crowd",
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "群众",
+   "横移",
+   "反应",
+   "群像",
+   "扫视"
+  ]
+ },
+ {
+  "id": "shot_match_cut",
+  "name": "匹配剪辑（相似转场）",
+  "when": "两个时空/空间用相同构图或相同形状无缝切换",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "特写/中景",
+   "camera": "固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "前一个物体/动作",
+   "相同构图切换",
+   "后一个物体/动作"
+  ],
+  "template": {
+   "scene": "{{object_a}}在{{scene_a}}，{{object_b}}在{{scene_b}}，两者{{similarity}}；{{light}}",
+   "action": "0–{{t1}}s：{{object_a}}{{action1}}；{{t1}}–{{t2}}s：切到{{object_b}}{{action2}}，构图与{{object_a}}一致",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、构图跳变、物体变形"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "匹配剪辑",
+   "转场",
+   "相似",
+   "跨时空",
+   "构图"
+  ]
+ },
+ {
+  "id": "shot_memory_distort",
+  "name": "主观记忆扭曲（闪回变体）",
+  "when": "回忆不可靠、被美化或篡改，画面要明显不同于现实",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "近景/中景",
+   "camera": "手持/缓推",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "记忆片段出现",
+   "细节被强调或抹掉",
+   "画面失真回到现实"
+  ],
+  "template": {
+   "scene": "{{character}}在{{memory_scene}}，{{memory_style}}；{{wardrobe}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，画面{{distort_effect}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、换脸、过度重影、人物崩坏"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "回忆",
+   "扭曲",
+   "主观",
+   "记忆",
+   "失真"
+  ]
+ },
+ {
+  "id": "asset_character_age",
+  "name": "角色年龄阶段卡",
+  "when": "同一角色要出现少年/青年/中年/老年形态",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{character}}的{{age_stage}}：{{face_change}}，{{body_change}}，{{hair_change}}；服装{{wardrobe_change}}；其余特征保持可辨认。",
+   "note": "只写相对本体的变化；五官骨相要能认出是同一个人。"
+  },
+  "required_assets": [
+   "character"
+  ],
+  "tags": [
+   "资产",
+   "角色",
+   "年龄",
+   "阶段",
+   "变体"
+  ]
+ },
+ {
+  "id": "asset_scene_damage",
+  "name": "场景破坏前/后",
+  "when": "同一空间在剧情中被打砸、烧毁或重建，需要前后对照",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{scene_anchor}}；{{damage_state}}；{{damage_details}}；空间结构保持不变，只改变破坏程度；无人物、无文字。",
+   "note": "先锁定固定结构（门/窗/柱/桌），再写破坏增量；不要让模型把整个场景重画。"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "资产",
+   "场景",
+   "破坏",
+   "前后",
+   "状态"
+  ]
+ },
+ {
+  "id": "asset_prop_set",
+  "name": "道具组合套装",
+  "when": "一组道具要一起出现（餐具/文具/武器/化妆台）",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{set_name}}：{{item_list}}；统一{{material}}与{{style}}；摆放关系{{arrangement}}；无文字、无标签。",
+   "note": "先写整套的统一材质，再逐件写差异；数量控制在 3–6 件，多了模型会糊。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "道具",
+   "套装",
+   "组合",
+   "统一"
+  ]
+ },
+ {
+  "id": "asset_animal_crowd",
+  "name": "动物/群演卡",
+  "when": "画面里需要动物或可重复的群众，避免每镜长得不一样",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{subject_type}}：{{count}}，{{appearance}}；{{formation}}；{{light}}；无文字、无标签。",
+   "note": "群众不要写具体人脸；动物写毛色/体型/年龄，不写品种名堆砌。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "动物",
+   "群演",
+   "群众",
+   "数量"
+  ]
+ },
+ {
+  "id": "asset_signage_risk",
+  "name": "牌匾/招牌文字风险卡",
+  "when": "场景里有牌匾、招牌、门牌、屏幕，容易烧出乱码文字",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{sign_type}}，{{placement}}；{{material}}与{{color}}；牌面{{text_state}}；安装方式{{mounting}}。",
+   "note": "牌匾/招牌/屏幕是烧字高风险：优先写「文字不可读/只有色块与光」，不要写具体字。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "牌匾",
+   "招牌",
+   "文字风险",
+   "场景"
+  ]
+ },
+ {
+  "id": "asset_vehicle_building",
+  "name": "车辆/建筑外景卡",
+  "when": "需要稳定的车、楼、店面外景，跨镜保持同一造型",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{subject_name}}；{{type}}，{{era_style}}；{{color}}{{material}}；{{scale}}；{{distinct_features}}；无文字、无标志。",
+   "note": "写年代和轮廓特征，不写真实品牌/车标；建筑写层数、材质、门窗比例。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "车辆",
+   "建筑",
+   "外景",
+   "年代"
+  ]
+ },
+ {
+  "id": "workflow_first_frame_lock",
+  "name": "首帧锁定",
+  "when": "首帧构图必须精确，避免模型自由发挥",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "storyboard -> first_frame -> image_to_video",
+   "note": "先出分镜图并人工过；首帧不通过就不进视频，别指望视频阶段救。",
+   "check": "人物/服装/道具/光位与分镜图一致；首帧没有文字。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "首帧",
+   "锁定",
+   "分镜",
+   "构图"
+  ]
+ },
+ {
+  "id": "workflow_last_frame_lock",
+  "name": "尾帧锁定",
+  "when": "本镜动作终点必须精确，或要接下一镜首帧",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "action_target -> last_frame -> generate -> verify",
+   "note": "尾帧该是「本镜动作终态」，不是下一镜首帧；接下一镜时再另做首帧。",
+   "check": "末帧与尾帧图差异小；人物位置/手部/道具状态正确。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "尾帧",
+   "锁定",
+   "接镜",
+   "终态"
+  ]
+ },
+ {
+  "id": "workflow_negative_block",
+  "name": "负面词块（统一 Avoid）",
+  "when": "多镜反复出现字幕/水印/换脸/畸形，需要统一负面约束",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "collect risks -> negative block -> append to every shot",
+   "note": "负面词按风险分组：文字类、身份类、结构类、动作类；不要把所有词塞进每一镜。",
+   "check": "高风险镜有对应负面词；负面词不与正面描述自相矛盾。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "负面词",
+   "Avoid",
+   "风险",
+   "统一"
+  ]
+ },
+ {
+  "id": "workflow_reference_weight",
+  "name": "参考图权重（主/次参考）",
+  "when": "参考图很多，模型会平均用力，导致主角不像",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "rank refs -> primary/secondary -> cap",
+   "note": "主角只放一张最像的正面参考；场景/道具退为次要参考；总数仍受 5 张上限约束。",
+   "check": "每镜主参考唯一；次参考不抢脸；超限先删次参考。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "参考图",
+   "权重",
+   "主参考",
+   "一致性"
+  ]
+ },
+ {
+  "id": "workflow_recut",
+  "name": "成片重剪返工",
+  "when": "素材没变，但节奏/顺序/转场不对，需要重剪",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "cut_map -> timeline edit -> loudnorm -> re-audit",
+   "note": "重剪不重生成；先改 cut_map，再动时间线；BGM/旁白入出点跟着重算。",
+   "check": "总时长、信息断供、首尾钩子、响度全部重跑；不要只看出片成功。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "重剪",
+   "剪辑",
+   "返工",
+   "时间线"
+  ]
+ },
+ {
+  "id": "shot_food_closeup",
+  "name": "食物特写（质感/蒸汽）",
+  "when": "美食、烹饪、餐饮广告，要让观众产生食欲",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "特写/极近特写",
+   "camera": "缓推/俯拍",
+   "lens": "微距/85mm"
+  },
+  "action_chain": [
+   "食物全貌",
+   "蒸汽/油光运动",
+   "夹起/切开/倾倒"
+  ],
+  "template": {
+   "scene": "{{scene_anchor}}，{{food}}盛在{{vessel}}，{{garnish}}点缀，{{steam_state}}；{{surface}}；{{light}}",
+   "action": "0–{{t1}}s：{{camera_move}}，{{food_action1}}；{{t1}}–{{t2}}s：{{food_action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、菜单、品牌标志、食物变形"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "食物",
+   "特写",
+   "美食",
+   "蒸汽",
+   "质感"
+  ]
+ },
+ {
+  "id": "shot_sports_tracking",
+  "name": "运动跟拍（速度感）",
+  "when": "跑步、球类、骑行等运动镜头，要跟住动作和速度",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中景/中远景",
+   "camera": "跟拍/手持",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "主体加速",
+   "镜头贴身跟随",
+   "动作完成或转向"
+  ],
+  "template": {
+   "scene": "{{athlete}}在{{venue}}，{{sport_action}}，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：镜头跟随{{athlete}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、球衣号码、广告牌、字幕、水印、Logo、肢体穿模"
+  },
+  "required_assets": [
+   "athlete",
+   "scene"
+  ],
+  "tags": [
+   "运动",
+   "跟拍",
+   "速度",
+   "竞技",
+   "动态"
+  ]
+ },
+ {
+  "id": "shot_stage_wide",
+  "name": "舞台全景（表演/仪式）",
+  "when": "舞台、演讲台、朝堂，先给空间和权力关系",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "全景/大远景",
+   "camera": "固定/缓推",
+   "lens": "24–35mm"
+  },
+  "action_chain": [
+   "舞台全貌",
+   "表演者动作",
+   "观众/环境反应"
+  ],
+  "template": {
+   "scene": "{{performer}}在{{stage}}中央，{{lighting_state}}；{{scene_anchor}}；{{audience_state}}",
+   "action": "0–{{t1}}s：{{performer}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Long Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、观众正脸、舞台灯过曝"
+  },
+  "required_assets": [
+   "performer",
+   "scene"
+  ],
+  "tags": [
+   "舞台",
+   "全景",
+   "表演",
+   "灯光",
+   "观众"
+  ]
+ },
+ {
+  "id": "shot_cctv_view",
+  "name": "监控视角（证据/纪实）",
+  "when": "要表现监控拍到的画面、案发经过或不可靠记录",
+  "duration": [
+   2,
+   6
+  ],
+  "shot": {
+   "size": "全景/中景",
+   "camera": "固定高处俯拍",
+   "lens": "广角"
+  },
+  "action_chain": [
+   "监控画面建立",
+   "目标进入",
+   "动作发生"
+  ],
+  "template": {
+   "scene": "监控画面视角，{{scene_anchor}}，{{camera_position}}，{{timestamp_area}}；{{light}}",
+   "action": "0–{{t1}}s：{{subject}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}",
+   "composition": {
+    "shot_type": "Long Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、可读时间码、字幕、水印、Logo、现代品牌标志"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "监控",
+   "俯拍",
+   "纪实",
+   "证据",
+   "低画质"
+  ]
+ },
+ {
+  "id": "shot_selfie_pov",
+  "name": "手机自拍视角",
+  "when": "角色自己举手机拍，画面带设备前景和主观感",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景/中近景",
+   "camera": "手持/固定",
+   "lens": "广角"
+  },
+  "action_chain": [
+   "举起设备",
+   "对准自己",
+   "说话或转向环境"
+  ],
+  "template": {
+   "scene": "{{character}}举着{{device}}自拍，{{device}}在画面前景，{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、可读界面、字幕、水印、Logo、多余手指"
+  },
+  "required_assets": [
+   "character",
+   "device",
+   "scene"
+  ],
+  "tags": [
+   "自拍",
+   "手机",
+   "主观",
+   "竖屏",
+   "前景"
+  ]
+ },
+ {
+  "id": "shot_interview_two",
+  "name": "访谈双机位（过肩）",
+  "when": "采访、证词、纪录片式对话，保留采访者在场",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中近景/过肩",
+   "camera": "固定",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "受访者回答",
+   "采访者肩背在前景",
+   "受访者停顿/看向对方"
+  ],
+  "template": {
+   "scene": "{{interviewee}}坐在{{seat}}，{{interviewer}}只露肩背在前景；{{wardrobe}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{interviewee}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Over-the-shoulder",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、采访者正脸、越轴"
+  },
+  "required_assets": [
+   "interviewee",
+   "interviewer",
+   "scene"
+  ],
+  "tags": [
+   "访谈",
+   "双机位",
+   "过肩",
+   "对话",
+   "纪实"
+  ]
+ },
+ {
+  "id": "shot_unboxing_hands",
+  "name": "开箱手部（揭晓）",
+  "when": "电商开箱、礼物拆封，重点在手的动作和揭晓",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "特写/中近景",
+   "camera": "俯拍/固定",
+   "lens": "35–50mm"
+  },
+  "action_chain": [
+   "手打开包装",
+   "取出产品",
+   "展示/放下"
+  ],
+  "template": {
+   "scene": "{{character}}的双手在{{surface}}上打开{{package}}，{{package_state}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{hand_action1}}；{{t1}}–{{t2}}s：{{hand_action2}}，{{reveal}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、包装上的可读字、字幕、水印、Logo、多余手指"
+  },
+  "required_assets": [
+   "character",
+   "package",
+   "scene"
+  ],
+  "tags": [
+   "开箱",
+   "手部",
+   "产品",
+   "揭晓",
+   "特写"
+  ]
+ },
+ {
+  "id": "shot_before_after",
+  "name": "前后对比（同构图转变）",
+  "when": "同一构图内展示使用前/后、坏/好、旧/新",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中景/特写",
+   "camera": "固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "前一状态",
+   "转变发生",
+   "后一状态落定"
+  ],
+  "template": {
+   "scene": "同一构图：{{scene_anchor}}，{{state_before}}；{{light}}",
+   "action": "0–{{t1}}s：{{state_before}}；{{t1}}–{{t2}}s：{{transition_effect}}，变为{{state_after}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、分屏线、物件穿模"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "对比",
+   "前后",
+   "转变",
+   "同构图",
+   "效果"
+  ]
+ },
+ {
+  "id": "shot_cooking_process",
+  "name": "烹饪过程（步骤手部）",
+  "when": "美食内容要展示处理、下锅、翻炒、装盘",
+  "duration": [
+   3,
+   8
+  ],
+  "shot": {
+   "size": "特写/中近景",
+   "camera": "俯拍/固定",
+   "lens": "35–50mm"
+  },
+  "action_chain": [
+   "处理食材",
+   "下锅/翻炒",
+   "装盘完成"
+  ],
+  "template": {
+   "scene": "{{character}}在{{kitchen_surface}}处理{{ingredient}}，{{tool}}在手边；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{hand_action1}}；{{t1}}–{{t2}}s：{{hand_action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、菜谱、品牌标志、手部畸形"
+  },
+  "required_assets": [
+   "character",
+   "ingredient",
+   "scene"
+  ],
+  "tags": [
+   "烹饪",
+   "过程",
+   "手部",
+   "食物",
+   "步骤"
+  ]
+ },
+ {
+  "id": "shot_pet_eye",
+  "name": "宠物视角（低机位）",
+  "when": "宠物内容，用宠物高度看世界，突出可爱与好奇",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "近景/中景",
+   "camera": "低机位跟随",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "宠物看向目标",
+   "靠近/扑向",
+   "反应"
+  ],
+  "template": {
+   "scene": "低机位贴近地面，{{pet}}的视线朝向{{target}}，{{environment}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{pet}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、宠物变形、多余腿"
+  },
+  "required_assets": [
+   "pet",
+   "scene"
+  ],
+  "tags": [
+   "宠物",
+   "低机位",
+   "主观",
+   "可爱",
+   "视角"
+  ]
+ },
+ {
+  "id": "shot_landscape_travel",
+  "name": "旅拍大景（人物入景）",
+  "when": "旅行、风景、品牌形象片，用大景建立呼吸感",
+  "duration": [
+   3,
+   8
+  ],
+  "shot": {
+   "size": "大远景/全景",
+   "camera": "升降/横移",
+   "lens": "24mm"
+  },
+  "action_chain": [
+   "大景展开",
+   "人物进入画面",
+   "停留或走向远处"
+  ],
+  "template": {
+   "scene": "{{landscape}}，{{weather}}，{{foreground}}作为前景；{{character}}在画面{{position}}；{{light}}",
+   "action": "0–{{t1}}s：{{camera_move}}扫过{{landscape}}；{{t1}}–{{t2}}s：{{character}}{{action1}}，{{reaction}}",
+   "composition": {
+    "shot_type": "Extreme Long Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、游客人群、建筑穿模"
+  },
+  "required_assets": [
+   "character",
+   "landscape"
+  ],
+  "tags": [
+   "旅拍",
+   "大景",
+   "风景",
+   "人物",
+   "呼吸感"
+  ]
+ },
+ {
+  "id": "shot_time_freeze",
+  "name": "时间冻结（定格瞬间）",
+  "when": "关键瞬间要停住，让观众看清细节",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "中景/特写",
+   "camera": "环绕/固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "动作进行",
+   "突然停住",
+   "只有微小动态"
+  ],
+  "template": {
+   "scene": "{{character}}在{{scene_anchor}}，动作停在{{frozen_moment}}；{{wardrobe}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：动作突然停住，{{frozen_detail}}，只有{{micro_motion}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、肢体穿模、人物变形"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "时间冻结",
+   "定格",
+   "慢动作",
+   "细节",
+   "瞬间"
+  ]
+ },
+ {
+  "id": "shot_screen_recording",
+  "name": "屏录/界面操作",
+  "when": "需要表现 App、系统、聊天界面的操作过程",
+  "duration": [
+   2,
+   5
+  ],
+  "shot": {
+   "size": "屏幕特写",
+   "camera": "固定",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "界面出现",
+   "手指操作",
+   "结果反馈"
+  ],
+  "template": {
+   "scene": "{{device}}屏幕占据画面，显示{{ui_state}}，{{hand_state}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{action1}}；{{t1}}–{{t2}}s：{{action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、可读界面、真实 App 图标、字幕、水印、Logo"
+  },
+  "required_assets": [
+   "device",
+   "scene"
+  ],
+  "tags": [
+   "屏录",
+   "界面",
+   "操作",
+   "手机",
+   "文字风险"
+  ]
+ },
+ {
+  "id": "shot_product_compare",
+  "name": "产品对比（并排差异）",
+  "when": "广告里对比两代产品、两种方案、使用前后差异",
+  "duration": [
+   3,
+   7
+  ],
+  "shot": {
+   "size": "中景/特写",
+   "camera": "固定/横移",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "两件产品并排",
+   "分别指出差异",
+   "落在胜出方"
+  ],
+  "template": {
+   "scene": "{{product_a}}与{{product_b}}并排放在{{surface}}，{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{product_a}}{{action1}}；{{t1}}–{{t2}}s：{{product_b}}{{action2}}，{{result}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、价格标签、品牌标志、产品变形"
+  },
+  "required_assets": [
+   "product",
+   "scene"
+  ],
+  "tags": [
+   "对比",
+   "产品",
+   "并排",
+   "差异",
+   "广告"
+  ]
+ },
+ {
+  "id": "asset_food",
+  "name": "食物卡（质感/摆盘）",
+  "when": "美食内容需要稳定的食物外观",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{food_name}}；{{color}}{{texture}}；{{shape}}；{{plating}}；{{temperature_state}}；无文字、无菜单、无品牌。",
+   "note": "写颜色、表面质感、切面、酱汁状态；不要写菜名当标签。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "食物",
+   "美食",
+   "质感",
+   "摆盘"
+  ]
+ },
+ {
+  "id": "asset_hairstyle",
+  "name": "发型卡",
+  "when": "角色发型复杂或跨镜容易变，需要单独锁定",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{hairstyle_name}}；{{length}}{{color}}{{hair_texture}}；{{parting}}；{{hair_accessory}}；{{character}}保持同一张脸。",
+   "note": "写长度、分缝、发饰、碎发；不要只写「古风发型」。"
+  },
+  "required_assets": [
+   "character"
+  ],
+  "tags": [
+   "资产",
+   "发型",
+   "角色",
+   "造型",
+   "细节"
+  ]
+ },
+ {
+  "id": "asset_jewelry_hands",
+  "name": "首饰/手部卡",
+  "when": "戒指、手镯、指甲是剧情道具或特写重点",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{character}}的{{hand_state}}，佩戴{{jewelry}}；{{skin_state}}；{{nail_state}}；{{light}}；无文字。",
+   "note": "手指数量、佩戴位置、材质反光要写清；手部特写最容易崩。"
+  },
+  "required_assets": [
+   "character"
+  ],
+  "tags": [
+   "资产",
+   "手部",
+   "首饰",
+   "细节",
+   "角色"
+  ]
+ },
+ {
+  "id": "asset_pet",
+  "name": "宠物卡",
+  "when": "宠物要跨镜出现，毛色和体型必须一致",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{pet_name}}；{{species_appearance}}，{{size}}，{{fur_color}}，{{age_stage}}；{{markings}}；无文字、无标签。",
+   "note": "写毛色分布、耳朵/尾巴形状、体型；不要只写品种名。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "宠物",
+   "动物",
+   "毛色",
+   "体型"
+  ]
+ },
+ {
+  "id": "asset_instrument",
+  "name": "乐器卡",
+  "when": "乐器是表演道具，需要材质和细节稳定",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{instrument_name}}；{{material}}，{{color}}，{{size}}；{{distinct_details}}；{{condition}}；无文字、无品牌标志。",
+   "note": "写材质、漆面、磨损、尺寸；不写真实品牌。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "乐器",
+   "材质",
+   "细节",
+   "道具"
+  ]
+ },
+ {
+  "id": "asset_furniture",
+  "name": "家具卡",
+  "when": "重要家具（案几/床/柜）要跨镜保持同一造型",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{furniture_name}}；{{era_style}}，{{material}}，{{color}}；{{size}}；{{distinct_details}}；{{placement}}；无文字。",
+   "note": "写年代、木料、雕花、高度；家具是空间连续性的锚。"
+  },
+  "required_assets": [],
+  "tags": [
+   "资产",
+   "家具",
+   "场景",
+   "年代",
+   "陈设"
+  ]
+ },
+ {
+  "id": "asset_makeup",
+  "name": "妆容卡",
+  "when": "角色妆容是辨识点，或剧情里有妆容变化",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "description": "{{character}}的{{makeup_style}}：{{base}}，{{brows}}，{{eyes}}，{{lips}}；{{skin_finish}}；保持同一张脸与发型。",
+   "note": "写颜色和位置，不写「精致妆容」；保证是同一张脸。"
+  },
+  "required_assets": [
+   "character"
+  ],
+  "tags": [
+   "资产",
+   "妆容",
+   "角色",
+   "面部",
+   "造型"
+  ]
+ },
+ {
+  "id": "workflow_split_screen",
+  "name": "分屏/画中画合成",
+  "when": "要同时展示两个空间、通话双方或对比画面",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "two clips -> split layout -> composite",
+   "note": "本地 H3 单次生成不保证分屏；更稳的是分别出片后在剪辑层合成。",
+   "check": "两侧人物/光位一致；接缝不跳；音频只保留一条主轨。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "分屏",
+   "画中画",
+   "合成",
+   "剪辑"
+  ]
+ },
+ {
+  "id": "workflow_montage_mix",
+  "name": "素材混剪",
+  "when": "已有多个片段/素材，要按主题或节奏重新组合",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "shot list -> select takes -> cut to beat -> mix",
+   "note": "先定主题句和节奏，再选素材；不要按拍摄顺序硬拼。",
+   "check": "素材来源/授权清楚；同一主体跨素材不跳变；总时长符合目标。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "混剪",
+   "素材",
+   "节奏",
+   "重组"
+  ]
+ },
+ {
+  "id": "workflow_voice_sync",
+  "name": "配音对位",
+  "when": "先有旁白/配音，再按声音长度排画面",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "voice track -> segment -> align shots -> mix",
+   "note": "先定每句旁白的入出点，再定镜头长度；不要先写满画面再硬塞配音。",
+   "check": "每句不越镜、不截断；停顿处有画面承接；响度统一。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "配音",
+   "对位",
+   "旁白",
+   "声音"
+  ]
+ },
+ {
+  "id": "workflow_batch_retry",
+  "name": "批量重跑失败镜",
+  "when": "一批镜头里若干条失败或超时，需要只重跑坏的",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "collect failed -> inspect error -> fix input -> rerun failed only",
+   "note": "不改输入直接重跑只是重 roll；先分类：输入错/模型错/超时/资源不足。",
+   "check": "只重跑失败镜；成功镜不重复消耗；重跑后重新过像素与一致性闸门。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "批量",
+   "重跑",
+   "失败",
+   "断点"
+  ]
+ },
+ {
+  "id": "workflow_version_ab",
+  "name": "A/B 版本对比选版",
+  "when": "同一镜有 2 个版本，需要可解释地选一版",
+  "duration": null,
+  "shot": null,
+  "action_chain": [],
+  "template": {
+   "workflow": "2 variants -> blind review -> select -> archive reason",
+   "note": "先盲看再对参数；评审维度固定：人物一致性/动作完成度/构图/文字风险/可用性。",
+   "check": "两版都过像素验收；选择理由落文件；不把「没得选」说成「选过了」。"
+  },
+  "required_assets": [],
+  "tags": [
+   "工作流",
+   "A/B",
+   "版本",
+   "选版",
+   "评审"
+  ]
+ },
+ {
+  "id": "shot_fast_reaction_listen",
+  "name": "快切听者反应（一句话后）",
+  "when": "对方说完一句话，镜头切到听者的身体反应，只给一个可读变化",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Close-up",
+   "camera": "Static",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "听到内容",
+   "身体反应",
+   "保持一拍"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，视线停在对方方向",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "快切",
+   "反应",
+   "听者",
+   "近景"
+  ]
+ },
+ {
+  "id": "shot_fast_dialogue_ots",
+  "name": "过肩正反打（短句）",
+  "when": "两人对话，一句一发，用过一个肩的正反打，不切双人全景",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Over-the-shoulder",
+   "camera": "Static",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "前景肩背",
+   "焦点人物说话",
+   "对方肩部保持不动"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：前景肩背入画，{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}",
+   "composition": {
+    "shot_type": "Over-the-shoulder",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "对话",
+   "过肩",
+   "正反打",
+   "快切"
+  ]
+ },
+ {
+  "id": "shot_fast_eye_exchange",
+  "name": "眼神交换（双人近景）",
+  "when": "两人不说话，用一次对视完成态度变化",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Medium Close-up",
+   "camera": "Static",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "A抬眼",
+   "B接收",
+   "视线错开"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，两人视线相接后分开",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "眼神",
+   "沉默",
+   "双人",
+   "近景"
+  ]
+ },
+ {
+  "id": "shot_fast_hand_prop",
+  "name": "手部道具单拍",
+  "when": "只让观众看清手与一件道具的接触，不拍脸",
+  "duration": [
+   1,
+   3
+  ],
+  "shot": {
+   "size": "Extreme Close-up",
+   "camera": "Static",
+   "lens": "微距"
+  },
+  "action_chain": [
+   "手进入",
+   "触碰",
+   "状态改变"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}的手伸向{{prop}}，{{action1}}；{{t1}}–{{t2}}s：{{action2}}，指腹压住{{prop}}边缘",
+   "composition": {
+    "shot_type": "Extreme Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "prop"
+  ],
+  "tags": [
+   "手部",
+   "道具",
+   "特写",
+   "插入"
+  ]
+ },
+ {
+  "id": "shot_fast_push_peak",
+  "name": "缓推到脸（情绪峰值）",
+  "when": "情绪到一个顶点，用短推近把压力落到脸上",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "Close-up",
+   "camera": "Push In",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "起幅中近",
+   "身体信号出现",
+   "推到近景停住"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：镜头推近，{{action2}}，尾帧停在面部",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "推近",
+   "情绪",
+   "峰值",
+   "近景"
+  ]
+ },
+ {
+  "id": "shot_fast_pull_reveal",
+  "name": "拉远揭示（人与空间）",
+  "when": "先看人，再拉开露出他所处的空间关系",
+  "duration": [
+   3,
+   4
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Pull Out",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "起幅近景",
+   "主体不变",
+   "拉出环境"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：镜头拉远，露出{{action2}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "拉远",
+   "揭示",
+   "空间",
+   "关系"
+  ]
+ },
+ {
+  "id": "shot_fast_turn_away",
+  "name": "转身离开（短促）",
+  "when": "对话结束，人物转身走出画面，留一个背影",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Static",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "停住",
+   "转身",
+   "迈步离开"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：转身{{action2}}，背对镜头向画外走",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "转身",
+   "离开",
+   "背影",
+   "收束"
+  ]
+ },
+ {
+  "id": "shot_fast_step_in",
+  "name": "上前一步逼压",
+  "when": "一方逼近半步，用距离变化表达压迫",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Static",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "重心前移",
+   "迈步",
+   "对方后退或僵住"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：上前半步，{{action2}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "逼近",
+   "距离",
+   "压迫",
+   "动作"
+  ]
+ },
+ {
+  "id": "shot_fast_sit_down",
+  "name": "坐下 / 起身（单拍）",
+  "when": "一次坐下或起身，交代状态变化，不拖完整过程",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Static",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "支撑接触",
+   "重心下沉",
+   "坐稳或站定"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，重心落定",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "坐下",
+   "起身",
+   "状态",
+   "动作"
+  ]
+ },
+ {
+  "id": "shot_fast_door_open",
+  "name": "开门 / 关门（短切）",
+  "when": "门被推开或带上，用门的运动切换空间",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Static",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "手触门把",
+   "门扇转动",
+   "门缝露出或闭合"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，门扇停住",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "开门",
+   "关门",
+   "空间",
+   "转场"
+  ]
+ },
+ {
+  "id": "shot_fast_phone_screen",
+  "name": "手机屏幕特写（无字）",
+  "when": "只拍手与手机，屏幕内容用亮面和反光表达，不生成可读文字",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Extreme Close-up",
+   "camera": "Static",
+   "lens": "微距"
+  },
+  "action_chain": [
+   "手举起手机",
+   "屏幕亮起",
+   "拇指停住"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}的手拿着{{prop}}，{{action1}}；{{t1}}–{{t2}}s：{{prop}}屏幕亮起，{{action2}}，屏幕无可读文字",
+   "composition": {
+    "shot_type": "Extreme Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、可读数字、多余人物"
+  },
+  "required_assets": [
+   "character",
+   "prop"
+  ],
+  "tags": [
+   "手机",
+   "屏幕",
+   "特写",
+   "无字"
+  ]
+ },
+ {
+  "id": "shot_fast_handoff",
+  "name": "递物 / 接手（一次交接）",
+  "when": "一件东西从一只手到另一只手，焦点只在交接瞬间",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Medium Close-up",
+   "camera": "Static",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "递出",
+   "接住",
+   "双方松手"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}把{{prop}}递出，{{action1}}；{{t1}}–{{t2}}s：{{action2}}，接稳后双方松手",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "prop"
+  ],
+  "tags": [
+   "递物",
+   "交接",
+   "手部",
+   "动作"
+  ]
+ },
+ {
+  "id": "shot_fast_wipe_transition",
+  "name": "遮挡转场（人物经过前景）",
+  "when": "人物从镜头前经过遮住画面，完成一次短转场",
+  "duration": [
+   1,
+   2
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Static",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "人物进入前景",
+   "遮住画面",
+   "出画"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，身体完全遮住画面后出画",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "遮挡",
+   "转场",
+   "前景",
+   "短切"
+  ]
+ },
+ {
+  "id": "shot_fast_empty_beat",
+  "name": "空镜喘息（一拍）",
+  "when": "重信息之后给一个环境空镜，让观众消化",
+  "duration": [
+   1,
+   2
+  ],
+  "shot": {
+   "size": "Long Shot",
+   "camera": "Static",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "环境静止",
+   "一个轻动因",
+   "保持"
+  ],
+  "template": {
+   "scene": "{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{scene_anchor}}，{{action1}}；{{t1}}–{{t2}}s：{{action2}}，画面中无人物进入",
+   "composition": {
+    "shot_type": "Long Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人物、人群、人影"
+  },
+  "required_assets": [
+   "scene"
+  ],
+  "tags": [
+   "空镜",
+   "留白",
+   "喘息",
+   "环境"
+  ]
+ },
+ {
+  "id": "shot_fast_crowd_reaction",
+  "name": "群像反应（一个中心）",
+  "when": "多人同场，只让一个人做出可读反应，其余人保持各自状态",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Static",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "中心人物反应",
+   "旁人不同步",
+   "保持各自动作"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，旁人保持各自原有动作",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "群像",
+   "反应",
+   "多人",
+   "不同步"
+  ]
+ },
+ {
+  "id": "shot_fast_stare_silence",
+  "name": "侧脸沉默（不给台词）",
+  "when": "人物不说话，用侧脸和呼吸表达未说出口的话",
+  "duration": [
+   2,
+   3
+  ],
+  "shot": {
+   "size": "Close-up",
+   "camera": "Static",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "视线离开",
+   "呼吸变化",
+   "嘴唇合拢"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，不说话",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "沉默",
+   "侧脸",
+   "未说出口",
+   "近景"
+  ]
+ },
+ {
+  "id": "shot_fast_snap_look",
+  "name": "猛然回头（信息触发）",
+  "when": "一个声音或动作触发，人物猛地回头",
+  "duration": [
+   1,
+   2
+  ],
+  "shot": {
+   "size": "Close-up",
+   "camera": "Static",
+   "lens": "85mm"
+  },
+  "action_chain": [
+   "听到",
+   "转头",
+   "视线定住"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：猛地转头{{action2}}，视线定住",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "回头",
+   "触发",
+   "反应",
+   "短切"
+  ]
+ },
+ {
+  "id": "shot_fast_walk_follow",
+  "name": "背后跟拍（短段）",
+  "when": "跟在人物背后走一小段，交代方向与前方空间",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "Medium Shot",
+   "camera": "Tracking Shot",
+   "lens": "35mm"
+  },
+  "action_chain": [
+   "背影起步",
+   "向前走",
+   "前方露出目标"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：向前走，{{action2}}",
+   "composition": {
+    "shot_type": "Medium Shot",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "跟拍",
+   "背影",
+   "走位",
+   "空间"
+  ]
+ },
+ {
+  "id": "shot_fast_desk_detail",
+  "name": "桌面细节插入（证据）",
+  "when": "只拍桌面上的一件东西，交代线索，不拍人",
+  "duration": [
+   1,
+   3
+  ],
+  "shot": {
+   "size": "Close-up",
+   "camera": "Static",
+   "lens": "微距"
+  },
+  "action_chain": [
+   "物件在桌面",
+   "一只手或风带动",
+   "露出一处细节"
+  ],
+  "template": {
+   "scene": "{{scene_anchor}}，{{prop}}；{{light}}",
+   "action": "0–{{t1}}s：{{scene_anchor}}，{{action1}}；{{t1}}–{{t2}}s：{{action2}}，画面中不出现人物面部",
+   "composition": {
+    "shot_type": "Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、人物面部、多余道具"
+  },
+  "required_assets": [
+   "scene",
+   "prop"
+  ],
+  "tags": [
+   "桌面",
+   "细节",
+   "插入",
+   "证据"
+  ]
+ },
+ {
+  "id": "shot_fast_face_to_face",
+  "name": "双人对峙近景（一句一发）",
+  "when": "两人近距离对峙，一人一句，镜头只在一个人的近景上停一拍",
+  "duration": [
+   2,
+   4
+  ],
+  "shot": {
+   "size": "Medium Close-up",
+   "camera": "Static",
+   "lens": "50mm"
+  },
+  "action_chain": [
+   "两人相对",
+   "一方开口",
+   "另一方不动"
+  ],
+  "template": {
+   "scene": "{{character}}，{{wardrobe}}，{{expression}}；{{scene_anchor}}；{{light}}",
+   "action": "0–{{t1}}s：{{character}}{{action1}}；{{t1}}–{{t2}}s：{{action2}}，两人不看镜头",
+   "composition": {
+    "shot_type": "Medium Close-up",
+    "lighting": "{{light}}",
+    "ambiance": "{{ambiance}}"
+   },
+   "avoid": "画面文字、字幕、水印、Logo、多余人物、定格不动"
+  },
+  "required_assets": [
+   "character",
+   "scene"
+  ],
+  "tags": [
+   "对峙",
+   "双人",
+   "近景",
+   "对话"
+  ]
+ }
+]

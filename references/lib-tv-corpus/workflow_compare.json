@@ -1,0 +1,3175 @@
+{
+ "短剧": [
+  {
+   "name": "降解师",
+   "author": "造梦时代AI",
+   "uuid": "f9612dfb92184d43ae1b578361ed0746",
+   "videos": 402,
+   "nodes": 1377,
+   "edges": 1197,
+   "types": {
+    "group": 13,
+    "image": 921,
+    "video": 433,
+    "text": 8,
+    "video-story": 2
+   },
+   "models": [
+    "nebula-ultra",
+    "star-video2",
+    "lib-image-2",
+    "star-video2-fast",
+    "nebula-2-flash",
+    "aurora-3-prime",
+    "topaz-image-upscaler",
+    "kling-v3-omni"
+   ],
+   "avg_duration": 8.58,
+   "median_duration": 8.0,
+   "durations": {
+    "10": 50,
+    "11": 10,
+    "12": 44,
+    "13": 3,
+    "14": 5,
+    "15": 54,
+    "4": 40,
+    "5": 87,
+    "6": 32,
+    "7": 22,
+    "8": 45,
+    "9": 10
+   },
+   "ratio": "21:9",
+   "ratios": {
+    "21:9": 388,
+    "16:9": 14
+   },
+   "ref_min": 0,
+   "ref_median": 1.0,
+   "ref_max": 9,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 2,
+   "groups": 13,
+   "edge_top": [
+    [
+     "image->image",
+     695
+    ],
+    [
+     "image->video",
+     462
+    ],
+    [
+     "video->video",
+     25
+    ],
+    [
+     "image->text",
+     7
+    ],
+    [
+     "text->image",
+     3
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 25,
+   "image_to_video": 462,
+   "draft_nodes": 0,
+   "upscale_nodes": 3,
+   "prompt": {
+    "count": 393,
+    "avg_len": 584.0,
+    "timecode_pct": 2.3,
+    "refs_pct": 51.9,
+    "avoid_pct": 45.0,
+    "dialogue_pct": 16.3
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/a1b3eb0b2fef43e4b549096c480f6d5f/58cce399ed9323bfe87f6489c6046f531764ebce.mov",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/a1b3eb0b2fef43e4b549096c480f6d5f/90a1c06639761d68e4ea59cdbf02f234c3c6f989.jpg"
+  },
+  {
+   "name": "幕Scene",
+   "author": "草帽小蔡",
+   "uuid": "9efd64b5aa144b3a9a224d93c27f37c1",
+   "videos": 293,
+   "nodes": 617,
+   "edges": 1313,
+   "types": {
+    "group": 11,
+    "audio": 6,
+    "image": 214,
+    "text": 21,
+    "video": 365
+   },
+   "models": [
+    "star-video2.5-draft",
+    "star-video2.5",
+    "lib-image-2.5-s",
+    "topaz-video-upscaler",
+    "doubao-seedream-5-0-pro",
+    "aurora-3-prime",
+    "nebula-2-flash",
+    "volcano-video-upscaler",
+    "wanx3.0-prime"
+   ],
+   "avg_duration": 13.0,
+   "median_duration": 10.0,
+   "durations": {
+    "0": 16,
+    "10": 25,
+    "11": 1,
+    "12": 13,
+    "16": 1,
+    "17": 5,
+    "18": 4,
+    "19": 1,
+    "2": 1,
+    "20": 6,
+    "22": 13,
+    "25": 3,
+    "26": 1,
+    "27": 6,
+    "28": 1,
+    "30": 45,
+    "4": 41,
+    "5": 31,
+    "6": 12,
+    "7": 6,
+    "8": 15
+   },
+   "ratio": "21:9",
+   "ratios": {
+    "adaptive": 44,
+    "21:9": 203
+   },
+   "ref_min": 0,
+   "ref_median": 2,
+   "ref_max": 9,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 11,
+   "edge_top": [
+    [
+     "image->video",
+     798
+    ],
+    [
+     "video->video",
+     224
+    ],
+    [
+     "image->image",
+     185
+    ],
+    [
+     "text->video",
+     90
+    ],
+    [
+     "audio->video",
+     6
+    ]
+   ],
+   "audio_nodes": 6,
+   "video_chain": 224,
+   "image_to_video": 798,
+   "draft_nodes": 162,
+   "upscale_nodes": 46,
+   "prompt": {
+    "count": 150,
+    "avg_len": 604.0,
+    "timecode_pct": 3.3,
+    "refs_pct": 58.0,
+    "avoid_pct": 4.0,
+    "dialogue_pct": 30.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/194cb9c5048443b2bce77364a3259184/550393505a5cab1173b8facba4d96d4279091b05.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/194cb9c5048443b2bce77364a3259184/712875c6372ae4cf327e36f42e706277192064bf.png"
+  },
+  {
+   "name": "非妖哉-哑女小荷",
+   "author": "不吃榨菜",
+   "uuid": "385c4036c86441a29994f53d57011e64",
+   "videos": 207,
+   "nodes": 684,
+   "edges": 804,
+   "types": {
+    "script-v2": 1,
+    "image": 463,
+    "text": 2,
+    "video": 218
+   },
+   "models": [
+    "star-video2",
+    "lib-image-2",
+    "nebula-ultra",
+    "kling-v3-omni",
+    "topaz-image-upscaler",
+    "aurora-3-prime",
+    "volcano-subtitle-eraser",
+    "happy-horse-1.1"
+   ],
+   "avg_duration": 6.32,
+   "median_duration": 5.0,
+   "durations": {
+    "10": 6,
+    "11": 7,
+    "12": 2,
+    "13": 2,
+    "15": 4,
+    "4": 19,
+    "5": 95,
+    "6": 26,
+    "7": 23,
+    "8": 12,
+    "9": 10
+   },
+   "ratio": "4:3",
+   "ratios": {
+    "16:9": 7,
+    "4:3": 199
+   },
+   "ref_min": 0,
+   "ref_median": 1,
+   "ref_max": 9,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 1,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->image",
+     442
+    ],
+    [
+     "image->video",
+     284
+    ],
+    [
+     "video->image",
+     72
+    ],
+    [
+     "video->video",
+     5
+    ],
+    [
+     "text->image",
+     1
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 5,
+   "image_to_video": 284,
+   "draft_nodes": 0,
+   "upscale_nodes": 3,
+   "prompt": {
+    "count": 165,
+    "avg_len": 119.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 96.4,
+    "avoid_pct": 1.8,
+    "dialogue_pct": 38.8
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/97dfbed962ab41a4a16ad1103d7df41e/99f7abd994dfab0abac74abcfcf450c87f76a9ef.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/97dfbed962ab41a4a16ad1103d7df41e/03e9d39bc24789ca1580bf532e2d2ad2ef78759e.png"
+  },
+  {
+   "name": "抵达之前 before arrive",
+   "author": "牛斗",
+   "uuid": "e4ce0a2ed6434a4e956c3e9d48e223e8",
+   "videos": 165,
+   "nodes": 406,
+   "edges": 555,
+   "types": {
+    "group": 76,
+    "image": 148,
+    "text": 5,
+    "video": 165,
+    "audio": 12
+   },
+   "models": [
+    "star-video2.5",
+    "doubao-seedream-5-0-pro",
+    "lib-image-2.5-s",
+    "seed-audio-1.0",
+    "mj-v8.2",
+    "wanx3.0",
+    "aurora-3-prime",
+    "lib-image-2",
+    "MiniMax-Hailuo-H3",
+    "kling-video-o3"
+   ],
+   "avg_duration": 11.72,
+   "median_duration": 9.0,
+   "durations": {
+    "10": 4,
+    "11": 5,
+    "12": 8,
+    "13": 6,
+    "14": 4,
+    "15": 19,
+    "17": 4,
+    "20": 4,
+    "21": 5,
+    "23": 1,
+    "26": 5,
+    "27": 8,
+    "28": 7,
+    "4": 15,
+    "5": 22,
+    "6": 17,
+    "7": 19,
+    "8": 7,
+    "9": 5
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 162,
+    "adaptive": 1
+   },
+   "ref_min": 1,
+   "ref_median": 3,
+   "ref_max": 6,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 76,
+   "edge_top": [
+    [
+     "image->video",
+     486
+    ],
+    [
+     "image->image",
+     45
+    ],
+    [
+     "audio->audio",
+     9
+    ],
+    [
+     "None->None",
+     6
+    ],
+    [
+     "video->video",
+     6
+    ]
+   ],
+   "audio_nodes": 12,
+   "video_chain": 6,
+   "image_to_video": 486,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 165,
+    "avg_len": 730.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 92.7,
+    "avoid_pct": 16.4,
+    "dialogue_pct": 54.5
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/c124bbc3b9ff4c60b4311c1b77d90a0f/6f5afbae30d08f09ad4eeeed857301f3972bc861.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/c124bbc3b9ff4c60b4311c1b77d90a0f/939f3cc427ae64ed1c8c4e366b15c9bb3e441f96.png"
+  },
+  {
+   "name": "长生无忌第20集",
+   "author": "小安Anleo",
+   "uuid": "8275c1e729f348b28d5ba94615aaf370",
+   "videos": 205,
+   "nodes": 400,
+   "edges": 1691,
+   "types": {
+    "group": 3,
+    "audio": 15,
+    "image": 170,
+    "text": 1,
+    "video": 211
+   },
+   "models": [
+    "star-video2",
+    "star-video2.5",
+    "lib-image-2.5-s",
+    "nebula-ultra",
+    "volcano-subtitle-eraser",
+    "mj-v8.2",
+    "lib-image-2"
+   ],
+   "avg_duration": 19.0,
+   "median_duration": 15.0,
+   "durations": {
+    "10": 5,
+    "12": 17,
+    "13": 4,
+    "15": 88,
+    "20": 1,
+    "22": 3,
+    "25": 6,
+    "30": 64,
+    "4": 4,
+    "5": 2,
+    "6": 5,
+    "7": 2,
+    "8": 3
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 204
+   },
+   "ref_min": 0,
+   "ref_median": 6,
+   "ref_max": 15,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 3,
+   "edge_top": [
+    [
+     "image->video",
+     1173
+    ],
+    [
+     "audio->video",
+     431
+    ],
+    [
+     "image->image",
+     54
+    ],
+    [
+     "video->image",
+     24
+    ],
+    [
+     "video->video",
+     9
+    ]
+   ],
+   "audio_nodes": 15,
+   "video_chain": 9,
+   "image_to_video": 1173,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 204,
+    "avg_len": 956.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 99.0,
+    "avoid_pct": 57.8,
+    "dialogue_pct": 67.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/3e0a9eb869dd4cd283e06dacb4737080/20b1f448ac7c0df895683d5bf7cc5ddc6155c7d8.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/3e0a9eb869dd4cd283e06dacb4737080/abbe39f28bc95348eaa048f24a0ad0a340cbd621.jpg"
+  },
+  {
+   "name": "我东北丫头在日本我还能让你欺负了?《东北子涵整治日本高中》",
+   "author": "未小羊剧场",
+   "uuid": "21a011f29e3743159bf7894a2821bac7",
+   "videos": 124,
+   "nodes": 255,
+   "edges": 579,
+   "types": {
+    "group": 4,
+    "audio": 19,
+    "image": 107,
+    "video": 125
+   },
+   "models": [
+    "star-video2-fast",
+    "star-video2.5",
+    "volcano-subtitle-eraser",
+    "lib-image-2",
+    "star-video2"
+   ],
+   "avg_duration": 13.03,
+   "median_duration": 14.0,
+   "durations": {
+    "10": 6,
+    "11": 2,
+    "12": 9,
+    "13": 10,
+    "14": 5,
+    "15": 51,
+    "21": 1,
+    "25": 4,
+    "30": 4,
+    "5": 10,
+    "6": 6,
+    "7": 8,
+    "8": 2,
+    "9": 4
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 122
+   },
+   "ref_min": 0,
+   "ref_median": 3.0,
+   "ref_max": 6,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 4,
+   "edge_top": [
+    [
+     "image->video",
+     389
+    ],
+    [
+     "audio->video",
+     166
+    ],
+    [
+     "video->image",
+     17
+    ],
+    [
+     "image->image",
+     4
+    ],
+    [
+     "video->video",
+     3
+    ]
+   ],
+   "audio_nodes": 19,
+   "video_chain": 3,
+   "image_to_video": 389,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 118,
+    "avg_len": 1626.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 97.5,
+    "avoid_pct": 3.4,
+    "dialogue_pct": 100.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/da5f267668364bf5b23e7103058796ae/0c919669adc3adb8e0539a959f28d238a205be51.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/da5f267668364bf5b23e7103058796ae/f7155ff2b3ccbad06e2bf9d0a6d7427fe631c65c.png"
+  },
+  {
+   "name": "微恐短片《回魂》",
+   "author": "小懒",
+   "uuid": "9098c1d6ed98405594101348c2a88977",
+   "videos": 120,
+   "nodes": 294,
+   "edges": 540,
+   "types": {
+    "group": 3,
+    "audio": 5,
+    "image": 161,
+    "video": 125
+   },
+   "models": [
+    "star-video2.5",
+    "star-video2-fast",
+    "star-video2",
+    "kling-v3-omni",
+    "lib-image-2",
+    "doubao-seedream-5-0-pro",
+    "nebula-2-flash"
+   ],
+   "avg_duration": 13.34,
+   "median_duration": 10.0,
+   "durations": {
+    "0": 1,
+    "10": 4,
+    "11": 3,
+    "12": 2,
+    "13": 2,
+    "14": 7,
+    "15": 18,
+    "18": 1,
+    "22": 2,
+    "30": 24,
+    "4": 16,
+    "5": 14,
+    "6": 7,
+    "7": 8,
+    "8": 3,
+    "9": 8
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 112,
+    "adaptive": 8
+   },
+   "ref_min": 0,
+   "ref_median": 3.0,
+   "ref_max": 9,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 3,
+   "edge_top": [
+    [
+     "image->video",
+     415
+    ],
+    [
+     "audio->video",
+     86
+    ],
+    [
+     "video->video",
+     29
+    ],
+    [
+     "image->image",
+     10
+    ]
+   ],
+   "audio_nodes": 5,
+   "video_chain": 29,
+   "image_to_video": 415,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 119,
+    "avg_len": 1942.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 89.9,
+    "avoid_pct": 14.3,
+    "dialogue_pct": 83.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/ddab25747f994f35b7159930c17aee8c/3aa154d58bc0c0880ea2bfbf68fcf15829a34e3d.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/ddab25747f994f35b7159930c17aee8c/0a6108a9216b8249328e5c55e80af5c17b4b368f.png"
+  },
+  {
+   "name": "过道生人",
+   "author": "MetaAI",
+   "uuid": "b4f5dfb1920742c6a0c1ef0004f90de5",
+   "videos": 119,
+   "nodes": 211,
+   "edges": 946,
+   "types": {
+    "group": 6,
+    "audio": 4,
+    "image": 76,
+    "text": 3,
+    "video": 122
+   },
+   "models": [
+    "star-video2.5",
+    "lib-image-2.5-s",
+    "star-video2.5-draft",
+    "lib-image-2",
+    "star-video2"
+   ],
+   "avg_duration": 19.87,
+   "median_duration": 20.0,
+   "durations": {
+    "0": 2,
+    "10": 4,
+    "13": 1,
+    "14": 3,
+    "15": 8,
+    "17": 1,
+    "18": 2,
+    "19": 3,
+    "20": 12,
+    "22": 3,
+    "24": 2,
+    "25": 11,
+    "26": 1,
+    "27": 1,
+    "29": 3,
+    "30": 38,
+    "4": 1,
+    "5": 18,
+    "6": 3,
+    "9": 2
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 112,
+    "adaptive": 7
+   },
+   "ref_min": 0,
+   "ref_median": 8,
+   "ref_max": 18,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 6,
+   "edge_top": [
+    [
+     "image->video",
+     879
+    ],
+    [
+     "image->image",
+     55
+    ],
+    [
+     "video->video",
+     8
+    ],
+    [
+     "video->audio",
+     3
+    ],
+    [
+     "audio->video",
+     1
+    ]
+   ],
+   "audio_nodes": 4,
+   "video_chain": 8,
+   "image_to_video": 879,
+   "draft_nodes": 3,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 104,
+    "avg_len": 3866.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 91.3,
+    "avoid_pct": 98.1,
+    "dialogue_pct": 96.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/a902f1ddffda4048a532308d2f6e1efe/29d6f37b11dfdb870a502cc08dafe1ee12df6926.mov",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/a902f1ddffda4048a532308d2f6e1efe/1283a77767f3bebeaf9cb24fb4d8f525b681dfa1.jpg"
+  },
+  {
+   "name": "《弥寿计划》Ⅴ",
+   "author": "小小汤AIGC",
+   "uuid": "5f6f114382594e4c839b934de706f417",
+   "videos": 115,
+   "nodes": 180,
+   "edges": 775,
+   "types": {
+    "group": 19,
+    "text": 1,
+    "image": 42,
+    "video": 118
+   },
+   "models": [
+    "star-video2.5",
+    "lib-image-2",
+    "mj-v8.2",
+    "lib-image-2.5-s"
+   ],
+   "avg_duration": 24.37,
+   "median_duration": 25.0,
+   "durations": {
+    "0": 2,
+    "10": 1,
+    "11": 2,
+    "14": 1,
+    "15": 3,
+    "18": 1,
+    "20": 5,
+    "21": 7,
+    "22": 1,
+    "23": 5,
+    "24": 22,
+    "25": 4,
+    "26": 8,
+    "27": 2,
+    "28": 2,
+    "29": 7,
+    "30": 38,
+    "5": 4
+   },
+   "ratio": "21:9",
+   "ratios": {
+    "21:9": 112,
+    "adaptive": 2,
+    "16:9": 1
+   },
+   "ref_min": 0,
+   "ref_median": 8,
+   "ref_max": 12,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 19,
+   "edge_top": [
+    [
+     "image->video",
+     659
+    ],
+    [
+     "video->video",
+     112
+    ],
+    [
+     "video->image",
+     4
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 112,
+   "image_to_video": 659,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 114,
+    "avg_len": 3512.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 99.1,
+    "avoid_pct": 99.1,
+    "dialogue_pct": 91.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/d57c1d0524784da190f4d7f58ef4d0d8/e7bed53e102c3f3428025999aac932f43c8b13de.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/d57c1d0524784da190f4d7f58ef4d0d8/197a5767b5ad300ce2b73ea51124115ca8b58038.png"
+  },
+  {
+   "name": "《窃丹-求水》",
+   "author": "洋月亮鉴定师",
+   "uuid": "b9e788c67fe54b0bb00d1d8bbac9cb8d",
+   "videos": 164,
+   "nodes": 476,
+   "edges": 958,
+   "types": {
+    "group": 26,
+    "audio": 49,
+    "image": 234,
+    "video": 167
+   },
+   "models": [
+    "lib-image-2",
+    "star-video2.5",
+    "star-video2",
+    "seed-audio-1.0",
+    "kling-v3-omni",
+    "doubao-seedream-5-0-pro",
+    "MiniMax-Hailuo-H3",
+    "volcano-subtitle-eraser",
+    "nebula-ultra",
+    "star-video2-fast"
+   ],
+   "avg_duration": 15.33,
+   "median_duration": 15.0,
+   "durations": {
+    "10": 9,
+    "11": 1,
+    "13": 6,
+    "15": 22,
+    "17": 3,
+    "18": 3,
+    "19": 5,
+    "20": 1,
+    "21": 1,
+    "22": 2,
+    "25": 10,
+    "27": 4,
+    "3": 15,
+    "30": 34,
+    "4": 20,
+    "5": 9,
+    "6": 4,
+    "7": 3,
+    "8": 6,
+    "9": 2
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 151,
+    " ": 1,
+    "adaptive": 8
+   },
+   "ref_min": 0,
+   "ref_median": 4.0,
+   "ref_max": 10,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 26,
+   "edge_top": [
+    [
+     "image->video",
+     673
+    ],
+    [
+     "audio->video",
+     177
+    ],
+    [
+     "image->image",
+     79
+    ],
+    [
+     "audio->audio",
+     13
+    ],
+    [
+     "video->video",
+     11
+    ]
+   ],
+   "audio_nodes": 49,
+   "video_chain": 11,
+   "image_to_video": 673,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 159,
+    "avg_len": 2761.0,
+    "timecode_pct": 7.5,
+    "refs_pct": 84.3,
+    "avoid_pct": 13.2,
+    "dialogue_pct": 74.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/aa6b2c19d55643aa8c63b5bc119fc235/78c1562b6c4202eda3935ba839638bc5bbe22b97.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/aa6b2c19d55643aa8c63b5bc119fc235/99efb46bd50f3d57f59f74b8db99bced7844c46d.png"
+  }
+ ],
+ "广告 TVC": [
+  {
+   "name": "运动相机TVC广告",
+   "author": "小杰AIGC",
+   "uuid": "6a95033e85ba4d8bba595ee032507770",
+   "videos": 44,
+   "nodes": 238,
+   "edges": 124,
+   "types": {
+    "group": 14,
+    "text": 8,
+    "image": 139,
+    "audio": 4,
+    "script": 6,
+    "video": 67
+   },
+   "models": [
+    "nebula-2-flash",
+    "kling-v3-omni",
+    "kling-video-o3",
+    "nebula-ultra",
+    "aurora-3-prime",
+    "mureka-8",
+    "kling-video-o1"
+   ],
+   "avg_duration": 5.8,
+   "median_duration": 5.0,
+   "durations": {
+    "10": 1,
+    "15": 4,
+    "3": 5,
+    "5": 34
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 42
+   },
+   "ref_min": 1,
+   "ref_median": 1.0,
+   "ref_max": 3,
+   "script_rows": 41,
+   "script_seconds": 146.0,
+   "script_columns": 14,
+   "grid_nodes": 31,
+   "groups": 14,
+   "edge_top": [
+    [
+     "image->image",
+     69
+    ],
+    [
+     "image->video",
+     42
+    ],
+    [
+     "script->group",
+     5
+    ],
+    [
+     "text->script",
+     5
+    ],
+    [
+     "group->group",
+     1
+    ]
+   ],
+   "audio_nodes": 4,
+   "video_chain": 1,
+   "image_to_video": 42,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 37,
+    "avg_len": 91.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 2.7,
+    "dialogue_pct": 29.7
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/d78b399fc68a4cb58c52b83e8de1cc68/5c95c062e8a016bb852b88a381fae92d877b95c8.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/d78b399fc68a4cb58c52b83e8de1cc68/994de2033b3387f80989adfac57071a18b0f17d7.png"
+  },
+  {
+   "name": "《小米空调·巨省电》电商广告TVC案例｜附含主图详情案例",
+   "author": "Dave",
+   "uuid": "67d0e9ab23b44506834fefbc50d1927e",
+   "videos": 19,
+   "nodes": 130,
+   "edges": 317,
+   "types": {
+    "group": 14,
+    "text": 24,
+    "video": 21,
+    "audio": 6,
+    "image": 57,
+    "material-style": 8
+   },
+   "models": [
+    "aurora-3-prime",
+    "star-video2.5",
+    "lib-image-2",
+    "nebula-ultra",
+    "mureka-8",
+    "nebula-2-flash",
+    "lib-image-2.5-s",
+    "MiniMax-Hailuo-H3"
+   ],
+   "avg_duration": 17.58,
+   "median_duration": 11.0,
+   "durations": {
+    "10": 1,
+    "11": 7,
+    "24": 2,
+    "30": 6,
+    "5": 2,
+    "9": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 19
+   },
+   "ref_min": 4,
+   "ref_median": 12,
+   "ref_max": 12,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 14,
+   "edge_top": [
+    [
+     "image->video",
+     195
+    ],
+    [
+     "image->image",
+     63
+    ],
+    [
+     "video->video",
+     18
+    ],
+    [
+     "material-style->image",
+     16
+    ],
+    [
+     "text->image",
+     15
+    ]
+   ],
+   "audio_nodes": 6,
+   "video_chain": 18,
+   "image_to_video": 195,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 19,
+    "avg_len": 1491.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 100.0,
+    "avoid_pct": 10.5,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/ea845bc2267c4c1aa6df5099a6da594c/5a10046734d97f2fff73083c21267ce02676358b.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/ea845bc2267c4c1aa6df5099a6da594c/ab23f7762e2813a62b4bba627ea6762d2275f01f.jpg"
+  },
+  {
+   "name": "智能穿戴产品 TVC 尝试｜高级感",
+   "author": "布知布觉",
+   "uuid": "b3fe06ba1d274308962f0e42d0072c7d",
+   "videos": 16,
+   "nodes": 129,
+   "edges": 110,
+   "types": {
+    "text": 2,
+    "group": 9,
+    "image": 101,
+    "video": 17
+   },
+   "models": [
+    "nebula-ultra",
+    "kling-v3-omni",
+    "nebula-2-flash",
+    "aurora-3-prime",
+    "topaz-image-upscaler"
+   ],
+   "avg_duration": 6.62,
+   "median_duration": 7.0,
+   "durations": {
+    "3": 1,
+    "5": 4,
+    "7": 5,
+    "8": 6
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 16
+   },
+   "ref_min": 0,
+   "ref_median": 0.0,
+   "ref_max": 6,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 16,
+   "groups": 9,
+   "edge_top": [
+    [
+     "image->image",
+     89
+    ],
+    [
+     "image->video",
+     21
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 21,
+   "draft_nodes": 0,
+   "upscale_nodes": 1,
+   "prompt": {
+    "count": 13,
+    "avg_len": 88.0,
+    "timecode_pct": 7.7,
+    "refs_pct": 38.5,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/b3c4b98efac3494a923efca2fcfafea7/8c23684dd5782143a8714027cd4d1cc6feaa0d1c.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/b3c4b98efac3494a923efca2fcfafea7/c7b400776e3bf72799c3c7e98f51c4db00fcc88e.jpg"
+  },
+  {
+   "name": "007版时装TVC | Takemaru",
+   "author": "环屿AI",
+   "uuid": "b4c889eff9d84c6fa649ae1c2838ae02",
+   "videos": 2,
+   "nodes": 7,
+   "edges": 7,
+   "types": {
+    "image": 5,
+    "video": 2
+   },
+   "models": [
+    "star-video2.5"
+   ],
+   "avg_duration": 30.0,
+   "median_duration": 30.0,
+   "durations": {
+    "30": 2
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 2
+   },
+   "ref_min": 3,
+   "ref_median": 3.5,
+   "ref_max": 4,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     7
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 7,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 2,
+    "avg_len": 4449.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 50.0,
+    "dialogue_pct": 100.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/17f101c4b5d545aa8f50fa799ba55e93/c56a5ed0c25fa7ac7425d58e45690b7bc4e64331.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/17f101c4b5d545aa8f50fa799ba55e93/4041b2c7528b7650ece1e28719e4be151022e072.png"
+  },
+  {
+   "name": "《火了之后》",
+   "author": "YOUNG",
+   "uuid": "eaac03bc4139490bb5030630c3db8a76",
+   "videos": 9,
+   "nodes": 29,
+   "edges": 41,
+   "types": {
+    "image": 10,
+    "text": 9,
+    "video": 10
+   },
+   "models": [
+    "lib-image-2",
+    "cvlm-5.5",
+    "star-video2.5",
+    "nebula-ultra"
+   ],
+   "avg_duration": 8.0,
+   "median_duration": 8.0,
+   "durations": {
+    "8": 9
+   },
+   "ratio": "9:16",
+   "ratios": {
+    "9:16": 9
+   },
+   "ref_min": 1,
+   "ref_median": 1,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     9
+    ],
+    [
+     "video->video",
+     9
+    ],
+    [
+     "text->video",
+     9
+    ],
+    [
+     "image->text",
+     8
+    ],
+    [
+     "image->image",
+     6
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 9,
+   "image_to_video": 9,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 0,
+    "avg_len": 0.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/be53863c67054d8b8fa70d070d48395c/e60d36a776808eb2c23cd3cfb20d474439a533c3.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/be53863c67054d8b8fa70d070d48395c/e24b624b1b0fa92c6ace4c46e32d773b9302103f.png"
+  },
+  {
+   "name": "呱比的悲催时刻",
+   "author": "Muertu木二土",
+   "uuid": "be037253a7884851805a160d90d31db7",
+   "videos": 19,
+   "nodes": 78,
+   "edges": 93,
+   "types": {
+    "group": 9,
+    "image": 36,
+    "text": 11,
+    "audio": 1,
+    "video": 21
+   },
+   "models": [
+    "nebula-ultra",
+    "star-video2",
+    "aurora-3-prime",
+    "lib-image-2",
+    "volcano-video-upscaler"
+   ],
+   "avg_duration": 14.41,
+   "median_duration": 15.0,
+   "durations": {
+    "15": 16,
+    "5": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 17
+   },
+   "ref_min": 0,
+   "ref_median": 0,
+   "ref_max": 5,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 9,
+   "edge_top": [
+    [
+     "image->image",
+     30
+    ],
+    [
+     "image->video",
+     23
+    ],
+    [
+     "image->text",
+     20
+    ],
+    [
+     "text->video",
+     7
+    ],
+    [
+     "video->video",
+     5
+    ]
+   ],
+   "audio_nodes": 1,
+   "video_chain": 5,
+   "image_to_video": 23,
+   "draft_nodes": 0,
+   "upscale_nodes": 2,
+   "prompt": {
+    "count": 17,
+    "avg_len": 60.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 47.1,
+    "avoid_pct": 94.1,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/2c74665bdb03430bb48d6df029b7bdd5/706613b0789fc090bc257c48d6fa8e14c32d0071.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/2c74665bdb03430bb48d6df029b7bdd5/4b75dc0bcbb2ede7f816af5900ed0b4d48a8ea12.png"
+  },
+  {
+   "name": "展示类服装工作流",
+   "author": "花栗薯AI",
+   "uuid": "84e8bc4c79c54e1b865065a89bc39921",
+   "videos": 3,
+   "nodes": 11,
+   "edges": 12,
+   "types": {
+    "group": 1,
+    "video": 4,
+    "audio": 1,
+    "image": 3,
+    "text": 2
+   },
+   "models": [
+    "aurora-3-prime",
+    "volcano-video-upscaler",
+    "star-video2-fast",
+    "volcano-subtitle-eraser",
+    "nebula-ultra"
+   ],
+   "avg_duration": 12.0,
+   "median_duration": 12.0,
+   "durations": {
+    "12": 1
+   },
+   "ratio": "9:16",
+   "ratios": {
+    "9:16": 1
+   },
+   "ref_min": 0,
+   "ref_median": 0,
+   "ref_max": 3,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 1,
+   "edge_top": [
+    [
+     "image->video",
+     3
+    ],
+    [
+     "image->text",
+     2
+    ],
+    [
+     "video->video",
+     2
+    ],
+    [
+     "video->text",
+     1
+    ],
+    [
+     "text->text",
+     1
+    ]
+   ],
+   "audio_nodes": 1,
+   "video_chain": 2,
+   "image_to_video": 3,
+   "draft_nodes": 0,
+   "upscale_nodes": 1,
+   "prompt": {
+    "count": 1,
+    "avg_len": 107.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 100.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/video/8526620d24f143f5ac2b07a74be66966/12c4de9aa0326feb596d034fbeb41911c7abdaa9fed4e6b92bb68a79c4a74d5e_1785396777_lib_upscaled.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/8526620d24f143f5ac2b07a74be66966/837470574_1f43520b830e44a9a0122d01407ca147.png"
+  },
+  {
+   "name": "600年鸭界顶流，出单曲了",
+   "author": "有無劇院",
+   "uuid": "5d06f09084c24cd1ae1dd0d4c8a3bd97",
+   "videos": 64,
+   "nodes": 241,
+   "edges": 292,
+   "types": {
+    "group": 23,
+    "text": 1,
+    "video": 65,
+    "video-clip": 1,
+    "image": 151
+   },
+   "models": [
+    "lib-image-2.5-s",
+    "kling-v3-omni",
+    "star-video2.5-draft",
+    "star-video2-mini",
+    "star-video2.5",
+    "star-video2",
+    "aurora-3-prime",
+    "lib-image-2",
+    "kling-v3-turbo"
+   ],
+   "avg_duration": 5.39,
+   "median_duration": 5.0,
+   "durations": {
+    "10": 2,
+    "4": 3,
+    "5": 52,
+    "6": 2,
+    "8": 4,
+    "9": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 63
+   },
+   "ref_min": 1,
+   "ref_median": 2.0,
+   "ref_max": 7,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 23,
+   "edge_top": [
+    [
+     "image->image",
+     150
+    ],
+    [
+     "image->video",
+     138
+    ],
+    [
+     "video->video-clip",
+     3
+    ],
+    [
+     "video-clip->video",
+     1
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 138,
+   "draft_nodes": 10,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 64,
+    "avg_len": 131.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 81.2,
+    "avoid_pct": 71.9,
+    "dialogue_pct": 7.8
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/d4a7a9586c13499a8538afa624ab8430/744fa3fc091f9228c7ae6af8d4a51881b2439246.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/d4a7a9586c13499a8538afa624ab8430/c5c622dd67265f1b9c1ab6d43efe66086ffb913b.jpg"
+  },
+  {
+   "name": "首尔有点甜",
+   "author": "133****6853",
+   "uuid": "30a5bdad962649a1be387a35684df385",
+   "videos": 18,
+   "nodes": 49,
+   "edges": 107,
+   "types": {
+    "group": 2,
+    "image": 25,
+    "video": 19,
+    "audio": 3
+   },
+   "models": [
+    "star-video2-fast",
+    "lib-image-2",
+    "star-video2.5"
+   ],
+   "avg_duration": 12.5,
+   "median_duration": 15.0,
+   "durations": {
+    "11": 1,
+    "13": 1,
+    "15": 10,
+    "27": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 18
+   },
+   "ref_min": 2,
+   "ref_median": 4.0,
+   "ref_max": 7,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 2,
+   "edge_top": [
+    [
+     "image->video",
+     69
+    ],
+    [
+     "audio->video",
+     27
+    ],
+    [
+     "image->image",
+     6
+    ],
+    [
+     "video->image",
+     4
+    ],
+    [
+     "video->video",
+     1
+    ]
+   ],
+   "audio_nodes": 3,
+   "video_chain": 1,
+   "image_to_video": 69,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 18,
+    "avg_len": 1700.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 100.0,
+    "avoid_pct": 22.2,
+    "dialogue_pct": 83.3
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/b49e15d6668f4cddb9ff17c45d8c3745/51448fd1b765188560ce458a0190adb131b95bbb.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/b49e15d6668f4cddb9ff17c45d8c3745/3aa292852320b15d82b42eceef0073bbdbd4c8cd.png"
+  },
+  {
+   "name": "超写实电影级人像旅拍VLOG",
+   "author": "鸟叔AIGC导演",
+   "uuid": "03288d39fac1473a8de958d3a2c7ea93",
+   "videos": 27,
+   "nodes": 58,
+   "edges": 57,
+   "types": {
+    "image": 31,
+    "video": 27
+   },
+   "models": [
+    "star-video2",
+    "lib-image-2",
+    "nebula-ultra",
+    "star-video2.5",
+    "kling-v3-omni"
+   ],
+   "avg_duration": 6.22,
+   "median_duration": 6.0,
+   "durations": {
+    "15": 1,
+    "4": 4,
+    "5": 9,
+    "6": 4,
+    "7": 4,
+    "8": 5
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 27
+   },
+   "ref_min": 2,
+   "ref_median": 2,
+   "ref_max": 3,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     55
+    ],
+    [
+     "image->image",
+     2
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 55,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 27,
+    "avg_len": 441.0,
+    "timecode_pct": 3.7,
+    "refs_pct": 100.0,
+    "avoid_pct": 96.3,
+    "dialogue_pct": 100.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/ccf3fe1fc4dc4692821d31845430391c/860f54a76be9911a550bc2116c10677a7627c24a.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/ccf3fe1fc4dc4692821d31845430391c/a0cdc64008085899e97304997b56c5e91f8010a2.png"
+  }
+ ],
+ "动画": [
+  {
+   "name": "繁城之下",
+   "author": "极兔工作室",
+   "uuid": "0534f6b27dd04bd2a4163ea0323ecd33",
+   "videos": 206,
+   "nodes": 381,
+   "edges": 703,
+   "types": {
+    "audio": 31,
+    "image": 139,
+    "video": 211
+   },
+   "models": [
+    "star-video2.5",
+    "topaz-video-upscaler",
+    "lib-image-2.5-s",
+    "seed-audio-1.0",
+    "lib-image-2",
+    "star-video2",
+    "nebula-ultra"
+   ],
+   "avg_duration": 12.73,
+   "median_duration": 11.0,
+   "durations": {
+    "10": 5,
+    "11": 7,
+    "12": 4,
+    "13": 4,
+    "14": 2,
+    "15": 4,
+    "16": 5,
+    "17": 2,
+    "18": 6,
+    "19": 1,
+    "20": 9,
+    "21": 2,
+    "22": 3,
+    "23": 3,
+    "25": 5,
+    "26": 5,
+    "28": 2,
+    "4": 14,
+    "5": 16,
+    "6": 6,
+    "7": 4,
+    "8": 7,
+    "9": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 106,
+    "adaptive": 11
+   },
+   "ref_min": 0,
+   "ref_median": 2.0,
+   "ref_max": 8,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     453
+    ],
+    [
+     "video->video",
+     91
+    ],
+    [
+     "audio->video",
+     89
+    ],
+    [
+     "video->image",
+     49
+    ],
+    [
+     "image->image",
+     20
+    ]
+   ],
+   "audio_nodes": 31,
+   "video_chain": 91,
+   "image_to_video": 453,
+   "draft_nodes": 0,
+   "upscale_nodes": 89,
+   "prompt": {
+    "count": 117,
+    "avg_len": 480.0,
+    "timecode_pct": 68.4,
+    "refs_pct": 94.0,
+    "avoid_pct": 93.2,
+    "dialogue_pct": 3.4
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/1fc2b4052e74418a8d98960b17019651/6a5b50fec3ed2a067b7e0cb1e342ac04b33593fd.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/1fc2b4052e74418a8d98960b17019651/57fd2ba7778382e461aa373f6aaf239f44f61cc0.jpg"
+  },
+  {
+   "name": "东方曜|《查无此人》难道人只能为他人而活？",
+   "author": "蚀刻Etch",
+   "uuid": "974e4a0dd24a491987eb29657198302e",
+   "videos": 71,
+   "nodes": 136,
+   "edges": 330,
+   "types": {
+    "group": 12,
+    "image": 53,
+    "video": 71
+   },
+   "models": [
+    "star-video2.5",
+    "seedream-4",
+    "star-video2",
+    "lib-image-2",
+    "volcano-subtitle-eraser"
+   ],
+   "avg_duration": 21.47,
+   "median_duration": 24.0,
+   "durations": {
+    "11": 4,
+    "13": 1,
+    "14": 1,
+    "16": 2,
+    "17": 2,
+    "18": 5,
+    "19": 2,
+    "20": 1,
+    "22": 2,
+    "23": 4,
+    "24": 3,
+    "25": 3,
+    "26": 3,
+    "27": 2,
+    "28": 1,
+    "30": 24,
+    "4": 3,
+    "5": 4,
+    "7": 1,
+    "8": 2
+   },
+   "ratio": "21:9",
+   "ratios": {
+    "21:9": 70
+   },
+   "ref_min": 0,
+   "ref_median": 5,
+   "ref_max": 9,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 12,
+   "edge_top": [
+    [
+     "image->video",
+     317
+    ],
+    [
+     "video->image",
+     9
+    ],
+    [
+     "image->image",
+     3
+    ],
+    [
+     "video->video",
+     1
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 1,
+   "image_to_video": 317,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 69,
+    "avg_len": 1415.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 100.0,
+    "avoid_pct": 2.9,
+    "dialogue_pct": 85.5
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/5bfba5ffe39740b097218f35c0fdcb10/2821367685478ac57ecbf5efd188fac60d1c204e.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/5bfba5ffe39740b097218f35c0fdcb10/816506008cb3ff33c077fbb343c0a2a655d5f136.png"
+  },
+  {
+   "name": "《妲己·缘起》｜一念初生，万物有情",
+   "author": "茶壶方方OOST",
+   "uuid": "d72923acd9aa46ca8e8cb06c7a906fa4",
+   "videos": 38,
+   "nodes": 93,
+   "edges": 135,
+   "types": {
+    "group": 7,
+    "image": 29,
+    "video": 57
+   },
+   "models": [
+    "star-video2.5",
+    "doubao-seedream-5-0-pro",
+    "star-video2.5-draft",
+    "nebula-ultra",
+    "lib-image-2.5-s",
+    "wanx3.0",
+    "star-video2"
+   ],
+   "avg_duration": 18.87,
+   "median_duration": 20.0,
+   "durations": {
+    "10": 1,
+    "12": 1,
+    "15": 6,
+    "20": 18,
+    "22": 2,
+    "25": 1,
+    "28": 1,
+    "30": 4,
+    "6": 2,
+    "8": 2
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 38
+   },
+   "ref_min": 1,
+   "ref_median": 3.0,
+   "ref_max": 6,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 7,
+   "edge_top": [
+    [
+     "image->video",
+     129
+    ],
+    [
+     "image->image",
+     3
+    ],
+    [
+     "video->image",
+     2
+    ],
+    [
+     "video->video",
+     1
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 1,
+   "image_to_video": 129,
+   "draft_nodes": 6,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 38,
+    "avg_len": 1077.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 97.4,
+    "avoid_pct": 100.0,
+    "dialogue_pct": 89.5
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/83b501cded594b27ac559a6ebc6be5ed/da23687f01ffb06e95ca8713621ab1b40cfa4e7b.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/83b501cded594b27ac559a6ebc6be5ed/e35f946f176d86e92c4f668e90dbf76ba9786e88.png"
+  },
+  {
+   "name": "大象｜L’ELEFANTE",
+   "author": "不加班艺术中心",
+   "uuid": "e0098a0a61f347a59aca05670f70318e",
+   "videos": 34,
+   "nodes": 134,
+   "edges": 184,
+   "types": {
+    "audio": 1,
+    "shot-breakdown": 1,
+    "image": 94,
+    "video": 37,
+    "video-clip": 1
+   },
+   "models": [
+    "lib-image-2.5-s",
+    "star-video2.5",
+    "lib-image-2",
+    "topaz-video-upscaler",
+    "vocal-music",
+    "doubao-seedream-5-0-pro",
+    "nebula-ultra"
+   ],
+   "avg_duration": 21.22,
+   "median_duration": 26.0,
+   "durations": {
+    "0": 3,
+    "15": 1,
+    "18": 2,
+    "20": 1,
+    "21": 1,
+    "22": 2,
+    "23": 1,
+    "24": 1,
+    "28": 2,
+    "30": 14,
+    "5": 4
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 29,
+    "adaptive": 3
+   },
+   "ref_min": 0,
+   "ref_median": 4.0,
+   "ref_max": 8,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     122
+    ],
+    [
+     "image->image",
+     49
+    ],
+    [
+     "video->video",
+     10
+    ],
+    [
+     "image->None",
+     1
+    ],
+    [
+     "video->shot-breakdown",
+     1
+    ]
+   ],
+   "audio_nodes": 1,
+   "video_chain": 10,
+   "image_to_video": 122,
+   "draft_nodes": 0,
+   "upscale_nodes": 2,
+   "prompt": {
+    "count": 26,
+    "avg_len": 2536.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 92.3,
+    "avoid_pct": 57.7,
+    "dialogue_pct": 96.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/e905a91841694261b2f15f6cf57a7725/057b052c72b3d96e6786c6079e8ddf04edda1496.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/e905a91841694261b2f15f6cf57a7725/9d6e82205d77319e8d6270caf7d3f9a04153e63a.png"
+  },
+  {
+   "name": "王与刃",
+   "author": "六斤",
+   "uuid": "e0a543c385f34f8889b9674cbe2fab14",
+   "videos": 26,
+   "nodes": 249,
+   "edges": 167,
+   "types": {
+    "image": 195,
+    "group": 8,
+    "shot-breakdown": 2,
+    "video": 43,
+    "audio": 1
+   },
+   "models": [
+    "star-video2.5",
+    "lib-image-2",
+    "topaz-image-upscaler",
+    "media-platform",
+    "star-video2",
+    "lib-image-2.5-s",
+    "topaz-video-upscaler",
+    "volcano-subtitle-eraser"
+   ],
+   "avg_duration": 18.5,
+   "median_duration": 22.0,
+   "durations": {
+    "0": 4,
+    "10": 1,
+    "15": 1,
+    "18": 1,
+    "19": 1,
+    "22": 2,
+    "25": 1,
+    "28": 1,
+    "30": 9,
+    "5": 3
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 18,
+    "adaptive": 6
+   },
+   "ref_min": 0,
+   "ref_median": 4.0,
+   "ref_max": 12,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 1,
+   "groups": 8,
+   "edge_top": [
+    [
+     "image->video",
+     85
+    ],
+    [
+     "image->image",
+     48
+    ],
+    [
+     "video->image",
+     15
+    ],
+    [
+     "video->video",
+     11
+    ],
+    [
+     "shot-breakdown->group",
+     6
+    ]
+   ],
+   "audio_nodes": 1,
+   "video_chain": 11,
+   "image_to_video": 85,
+   "draft_nodes": 0,
+   "upscale_nodes": 6,
+   "prompt": {
+    "count": 20,
+    "avg_len": 4642.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 90.0,
+    "avoid_pct": 25.0,
+    "dialogue_pct": 85.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/890e3f2205bb4841a85d40b099ce745f/1da7960a229e0f8735704ab856407c4b1bfdb977.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/890e3f2205bb4841a85d40b099ce745f/612a7d11855e7993bab176bd38e8f117d89bd031.png"
+  },
+  {
+   "name": "《山海奇都之听月楼惊变》",
+   "author": "曾小寻",
+   "uuid": "9ed9a0dcd37f41fbbd10e6c52f0339f5",
+   "videos": 25,
+   "nodes": 157,
+   "edges": 351,
+   "types": {
+    "group": 16,
+    "video": 32,
+    "image": 90,
+    "audio": 13,
+    "material-style": 6
+   },
+   "models": [
+    "lib-image-2.5-s",
+    "star-video2.5",
+    "lib-image-2",
+    "nebula-ultra",
+    "mj-v8.2",
+    "seed-audio-1.0",
+    "doubao-seedream-5-0-pro",
+    "topaz-video-upscaler",
+    "mureka-8",
+    "volcano-video-upscaler"
+   ],
+   "avg_duration": 19.95,
+   "median_duration": 21.0,
+   "durations": {
+    "10": 1,
+    "15": 1,
+    "16": 2,
+    "20": 4,
+    "22": 2,
+    "23": 1,
+    "25": 3,
+    "26": 1,
+    "27": 1,
+    "29": 1,
+    "30": 2,
+    "6": 3
+   },
+   "ratio": "21:9",
+   "ratios": {
+    "21:9": 22
+   },
+   "ref_min": 0,
+   "ref_median": 8,
+   "ref_max": 15,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 16,
+   "edge_top": [
+    [
+     "image->video",
+     183
+    ],
+    [
+     "image->image",
+     82
+    ],
+    [
+     "video->video",
+     28
+    ],
+    [
+     "audio->video",
+     26
+    ],
+    [
+     "material-style->image",
+     14
+    ]
+   ],
+   "audio_nodes": 13,
+   "video_chain": 28,
+   "image_to_video": 183,
+   "draft_nodes": 0,
+   "upscale_nodes": 3,
+   "prompt": {
+    "count": 22,
+    "avg_len": 3022.0,
+    "timecode_pct": 4.5,
+    "refs_pct": 100.0,
+    "avoid_pct": 95.5,
+    "dialogue_pct": 68.2
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/6fc0978574fc42009792ba8b00fa0464/11eb28385939c944386450dd7c61c135403da306.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/6fc0978574fc42009792ba8b00fa0464/29c0ddaadfc02d082d3e15400baaf325326f168e.jpg"
+  },
+  {
+   "name": "第1集:《当混的姐成了全省第一》",
+   "author": "桐嘟嘟",
+   "uuid": "8659fb68b760490e873e78842e570ca1",
+   "videos": 14,
+   "nodes": 45,
+   "edges": 77,
+   "types": {
+    "image": 30,
+    "video": 15
+   },
+   "models": [
+    "star-video2.5"
+   ],
+   "avg_duration": 12.79,
+   "median_duration": 14.0,
+   "durations": {
+    "10": 1,
+    "11": 1,
+    "13": 2,
+    "14": 8,
+    "15": 1,
+    "5": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 14
+   },
+   "ref_min": 4,
+   "ref_median": 6.0,
+   "ref_max": 6,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     77
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 77,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 14,
+    "avg_len": 1894.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 100.0,
+    "avoid_pct": 14.3,
+    "dialogue_pct": 100.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/bafbde18ffef4e2da4cca419d67f227d/b51875c27241c9e7c39b50aabf202f8ba11a0ec9.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/bafbde18ffef4e2da4cca419d67f227d/fb235897e11b2d4bfc67c01b2001e9f310ddf7ac.png"
+  },
+  {
+   "name": "《铁兵小队》一键出片工作流+角色裂变",
+   "author": "YOUNG",
+   "uuid": "df97cefa6fbf4d4fa9c7f08a0020c024",
+   "videos": 14,
+   "nodes": 84,
+   "edges": 88,
+   "types": {
+    "group": 5,
+    "image": 54,
+    "text": 11,
+    "video": 14
+   },
+   "models": [
+    "lib-image-2",
+    "star-video2",
+    "mj-niji7",
+    "cvlm-5.5",
+    "aurora-3-prime",
+    "nebula-ultra"
+   ],
+   "avg_duration": 15.0,
+   "median_duration": 15.0,
+   "durations": {
+    "15": 14
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 14
+   },
+   "ref_min": 1,
+   "ref_median": 1.0,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 5,
+   "edge_top": [
+    [
+     "image->image",
+     43
+    ],
+    [
+     "image->video",
+     14
+    ],
+    [
+     "text->video",
+     13
+    ],
+    [
+     "image->text",
+     9
+    ],
+    [
+     "text->image",
+     9
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 14,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 1,
+    "avg_len": 465.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/be53863c67054d8b8fa70d070d48395c/6c378a96b0603c252eedabfbe703561d1798349e.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/be53863c67054d8b8fa70d070d48395c/79ed4796792262b14444a3f91d0b05ce2a9c0259.png"
+  },
+  {
+   "name": "《猫镇外送指南》01",
+   "author": "池獭獭",
+   "uuid": "93d05bfafe244450ae2a88f89a9d4d77",
+   "videos": 13,
+   "nodes": 47,
+   "edges": 80,
+   "types": {
+    "image": 25,
+    "group": 3,
+    "text": 1,
+    "audio": 1,
+    "video": 17
+   },
+   "models": [
+    "star-video2.5",
+    "star-video2-fast",
+    "aurora-3-prime"
+   ],
+   "avg_duration": 16.08,
+   "median_duration": 12.0,
+   "durations": {
+    "10": 2,
+    "12": 1,
+    "17": 1,
+    "20": 1,
+    "25": 1,
+    "30": 3,
+    "5": 2,
+    "6": 1,
+    "9": 1
+   },
+   "ratio": "21:9",
+   "ratios": {
+    "21:9": 13
+   },
+   "ref_min": 1,
+   "ref_median": 5,
+   "ref_max": 7,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 3,
+   "edge_top": [
+    [
+     "image->video",
+     61
+    ],
+    [
+     "audio->video",
+     11
+    ],
+    [
+     "video->image",
+     8
+    ]
+   ],
+   "audio_nodes": 1,
+   "video_chain": 0,
+   "image_to_video": 61,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 13,
+    "avg_len": 1510.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 92.3,
+    "avoid_pct": 92.3,
+    "dialogue_pct": 53.8
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/f1ed6bc544e94b698707ae48e912ee7f/37ead8987eb955d6e656cac13d7a6689d3619ca0.mov",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/f1ed6bc544e94b698707ae48e912ee7f/32cecb0505873df97a47f469a62eca363e123ba2.png"
+  },
+  {
+   "name": "武松",
+   "author": "白马少年",
+   "uuid": "842c2a40e7854fa684ebf56e0d1fca40",
+   "videos": 7,
+   "nodes": 273,
+   "edges": 22,
+   "types": {
+    "video": 56,
+    "text": 5,
+    "group": 8,
+    "image": 203,
+    "script": 1
+   },
+   "models": [
+    "star-video2-fast",
+    "aurora-3-prime",
+    "kling-v3-omni",
+    "nebula-ultra"
+   ],
+   "avg_duration": 9.57,
+   "median_duration": 10.0,
+   "durations": {
+    "10": 1,
+    "15": 3,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 7
+   },
+   "ref_min": 2,
+   "ref_median": 3,
+   "ref_max": 5,
+   "script_rows": 37,
+   "script_seconds": 143,
+   "script_columns": 14,
+   "grid_nodes": 0,
+   "groups": 8,
+   "edge_top": [
+    [
+     "image->video",
+     22
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 22,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 7,
+    "avg_len": 168.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 71.4,
+    "avoid_pct": 14.3,
+    "dialogue_pct": 28.6
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/408c67616f5940509f4f8a4670aa5f0e/4c91f031bc53caaad21de68b18064963ce0cefb8.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/408c67616f5940509f4f8a4670aa5f0e/fadfb1e273fafd2f64797a04a3aafa2ed3977d54.png"
+  }
+ ],
+ "古风": [
+  {
+   "name": "《云阙天宫》中式美学",
+   "author": "Jcy樂多",
+   "uuid": "413f8e567bd548c988ce4757cd479ac5",
+   "videos": 36,
+   "nodes": 122,
+   "edges": 79,
+   "types": {
+    "group": 17,
+    "text": 18,
+    "image": 45,
+    "material-style": 1,
+    "video": 41
+   },
+   "models": [
+    "mj-v8.2",
+    "aurora-3-prime",
+    "topaz-video-upscaler",
+    "star-video2.5",
+    "lib-image-2",
+    "doubao-seedream-5-0-pro",
+    "kling-video-o3"
+   ],
+   "avg_duration": 4.39,
+   "median_duration": 4.0,
+   "durations": {
+    "4": 13,
+    "5": 3,
+    "6": 2
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 15,
+    "adaptive": 2
+   },
+   "ref_min": 0,
+   "ref_median": 0.5,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 17,
+   "edge_top": [
+    [
+     "video->video",
+     34
+    ],
+    [
+     "image->video",
+     18
+    ],
+    [
+     "text->video",
+     18
+    ],
+    [
+     "image->image",
+     6
+    ],
+    [
+     "material-style->image",
+     3
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 34,
+   "image_to_video": 18,
+   "draft_nodes": 0,
+   "upscale_nodes": 18,
+   "prompt": {
+    "count": 0,
+    "avg_len": 0.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/785ad06f390049d4837e32aece721659/f531161dbcc10416a4af8c00113864beec09fde0.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/785ad06f390049d4837e32aece721659/e3b2da6f0453dc4c19b569613aaf760d451212f0.png"
+  },
+  {
+   "name": "国风武侠《江湖》",
+   "author": "Jcy樂多",
+   "uuid": "fe2160a1429d4dd79168bdcbaee5f3ce",
+   "videos": 20,
+   "nodes": 113,
+   "edges": 91,
+   "types": {
+    "group": 14,
+    "image": 70,
+    "material-style": 5,
+    "video": 24
+   },
+   "models": [
+    "mj-v8.2",
+    "nebula-ultra",
+    "star-video2.5",
+    "lib-image-2",
+    "doubao-seedream-5-0-pro"
+   ],
+   "avg_duration": 4.75,
+   "median_duration": 4.5,
+   "durations": {
+    "4": 10,
+    "5": 7,
+    "6": 2,
+    "8": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 20
+   },
+   "ref_min": 1,
+   "ref_median": 1.0,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 14,
+   "edge_top": [
+    [
+     "image->image",
+     27
+    ],
+    [
+     "material-style->image",
+     24
+    ],
+    [
+     "video->video",
+     20
+    ],
+    [
+     "image->video",
+     20
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 20,
+   "image_to_video": 20,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 20,
+    "avg_len": 387.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/785ad06f390049d4837e32aece721659/1cbc3a2a2c983539178c36df395e8f3ce864c84d.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/785ad06f390049d4837e32aece721659/2932fa7fccf6d507fc9b24c35afd54e9aae96364.png"
+  },
+  {
+   "name": "中式美学丨古风胶片",
+   "author": "Whitelang",
+   "uuid": "a3d4fa07bf0c42b69911c46471930f86",
+   "videos": 19,
+   "nodes": 70,
+   "edges": 19,
+   "types": {
+    "image": 43,
+    "group": 4,
+    "text": 4,
+    "video": 19
+   },
+   "models": [
+    "mj-v8.2",
+    "kling-video-o3",
+    "aurora-3-prime",
+    "mj-v8.1",
+    "lib-image-2"
+   ],
+   "avg_duration": 5.0,
+   "median_duration": 5.0,
+   "durations": {
+    "5": 19
+   },
+   "ratio": null,
+   "ratios": {},
+   "ref_min": 1,
+   "ref_median": 1,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 4,
+   "edge_top": [
+    [
+     "image->video",
+     19
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 19,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 19,
+    "avg_len": 201.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 89.5,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/50e31a241ba4455ca090e8a09c2781a3/12df0ab366d0c56825cd219909e17eea1c5c3e89.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/50e31a241ba4455ca090e8a09c2781a3/19bd17f781d91678241d66a8f950533ed19fb532.png"
+  },
+  {
+   "name": "知否知否应是绿肥红瘦丨中式美学",
+   "author": "三千问Atelier",
+   "uuid": "e91238cc72834472adab90250cf0ceee",
+   "videos": 16,
+   "nodes": 107,
+   "edges": 122,
+   "types": {
+    "group": 6,
+    "image": 80,
+    "text": 1,
+    "material-style": 3,
+    "video": 17
+   },
+   "models": [
+    "mj-v8.2",
+    "star-video2.5",
+    "lib-image-2",
+    "aurora-3-prime"
+   ],
+   "avg_duration": 12.94,
+   "median_duration": 13.5,
+   "durations": {
+    "12": 2,
+    "13": 4,
+    "14": 3,
+    "15": 5,
+    "6": 1,
+    "8": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 16
+   },
+   "ref_min": 3,
+   "ref_median": 5.5,
+   "ref_max": 7,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 6,
+   "edge_top": [
+    [
+     "image->video",
+     81
+    ],
+    [
+     "video->video",
+     16
+    ],
+    [
+     "image->image",
+     15
+    ],
+    [
+     "material-style->image",
+     10
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 16,
+   "image_to_video": 81,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 16,
+    "avg_len": 2014.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 100.0,
+    "avoid_pct": 100.0,
+    "dialogue_pct": 100.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/4516157ad4cf4175bef2cb448d41b9f3/410269f21fd54dccffb8e3758a3b35dc1623fd9c.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/4516157ad4cf4175bef2cb448d41b9f3/9442f071a1ace2f56af10c756a84ee37e7055445.png"
+  },
+  {
+   "name": "天宫",
+   "author": "云顶力量YDSTUDIO",
+   "uuid": "99b80631605448058f5e00e66f2a6da1",
+   "videos": 15,
+   "nodes": 22,
+   "edges": 16,
+   "types": {
+    "video": 15,
+    "image": 7
+   },
+   "models": [
+    "kling-v3-omni",
+    "mj-v8.2",
+    "MiniMax-Hailuo-H3",
+    "star-video2",
+    "star-video2.5"
+   ],
+   "avg_duration": 4.8,
+   "median_duration": 5.0,
+   "durations": {
+    "4": 3,
+    "5": 12
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 15
+   },
+   "ref_min": 1,
+   "ref_median": 1,
+   "ref_max": 2,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     16
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 16,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 15,
+    "avg_len": 21.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 6.7,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/722504a563fb4d4e925e0543fdfe00fb/060514b2d668257b4d8f9c1d4ebeb1d3cbf3ad8e.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/722504a563fb4d4e925e0543fdfe00fb/ad6f638f258737c54fe90a5b66c48508d2da2e84.jpg"
+  },
+  {
+   "name": "东方美学仙宫",
+   "author": "酱油Allen",
+   "uuid": "b553032c9bf24b27af9a3596d2e235e0",
+   "videos": 12,
+   "nodes": 45,
+   "edges": 32,
+   "types": {
+    "image": 26,
+    "text": 7,
+    "video": 12
+   },
+   "models": [
+    "mj-v8.2",
+    "aurora-3-prime",
+    "volcano-video-upscaler",
+    "kling-v3-omni",
+    "kling-video-o3",
+    "doubao-seedream-5-0-pro"
+   ],
+   "avg_duration": 5.0,
+   "median_duration": 5.0,
+   "durations": {
+    "5": 6
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 4
+   },
+   "ref_min": 0,
+   "ref_median": 0.5,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "text->text",
+     6
+    ],
+    [
+     "text->video",
+     6
+    ],
+    [
+     "video->video",
+     6
+    ],
+    [
+     "image->video",
+     6
+    ],
+    [
+     "image->text",
+     6
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 6,
+   "image_to_video": 6,
+   "draft_nodes": 0,
+   "upscale_nodes": 6,
+   "prompt": {
+    "count": 0,
+    "avg_len": 0.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/12faeb033efc4e978923b2d6583d0777/eec5393d87e467dff1d4e9aaebc3150379ef29be.mov",
+   "coverUrl": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/12faeb033efc4e978923b2d6583d0777/895206956_32abd36a0f2d419aa1669265ea3bad52.png"
+  },
+  {
+   "name": "中式巨构——云顶仙宫",
+   "author": "渡月",
+   "uuid": "218555b2e8ed46ce99b84be72a20479f",
+   "videos": 8,
+   "nodes": 32,
+   "edges": 24,
+   "types": {
+    "image": 24,
+    "video": 8
+   },
+   "models": [
+    "mj-v8.2",
+    "star-video2-mini",
+    "lib-image-2"
+   ],
+   "avg_duration": 4.12,
+   "median_duration": 4.0,
+   "durations": {
+    "4": 7,
+    "5": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 8
+   },
+   "ref_min": 1,
+   "ref_median": 1.0,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->image",
+     16
+    ],
+    [
+     "image->video",
+     8
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 8,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 8,
+    "avg_len": 159.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 0.0,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 0.0
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/ca2aaa1472564eefaba90531d931d944/2f3bd5138d32212f2b0348fb3c95a43f2dade994.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/sd-gen-save-img/genius_playground/image/ca2aaa1472564eefaba90531d931d944/883671103_f96b91b5d9f444df8fddb36e0ffdb04c.png"
+  },
+  {
+   "name": "二郎显圣真君",
+   "author": "昔年",
+   "uuid": "00b4b19dd64b47689046210c6674d638",
+   "videos": 26,
+   "nodes": 60,
+   "edges": 29,
+   "types": {
+    "video": 27,
+    "image": 25,
+    "group": 7,
+    "text": 1
+   },
+   "models": [
+    "kling-v3-omni",
+    "star-video2.5",
+    "MiniMax-Hailuo-H3",
+    "topaz-video-upscaler"
+   ],
+   "avg_duration": 4.68,
+   "median_duration": 5.0,
+   "durations": {
+    "0": 1,
+    "10": 1,
+    "3": 3,
+    "4": 3,
+    "5": 16,
+    "6": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 24,
+    "adaptive": 1
+   },
+   "ref_min": 0,
+   "ref_median": 1.0,
+   "ref_max": 2,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 7,
+   "edge_top": [
+    [
+     "image->video",
+     25
+    ],
+    [
+     "video->video",
+     3
+    ],
+    [
+     "video->image",
+     1
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 3,
+   "image_to_video": 25,
+   "draft_nodes": 0,
+   "upscale_nodes": 1,
+   "prompt": {
+    "count": 24,
+    "avg_len": 670.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 58.3,
+    "avoid_pct": 16.7,
+    "dialogue_pct": 8.3
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/60fadc3572bc4b8284b884533b7b86eb/b89b59784458267eb7c21287e1f7fc2fb4f35b1e.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/60fadc3572bc4b8284b884533b7b86eb/7928ebe3f5b503d58c2290f9fbbda63ee6b95777.png"
+  },
+  {
+   "name": "古风少女田园生活",
+   "author": "Yus",
+   "uuid": "ed9fc88f94df4260894b92857b22ed03",
+   "videos": 11,
+   "nodes": 25,
+   "edges": 11,
+   "types": {
+    "video": 12,
+    "image": 13
+   },
+   "models": [
+    "kling-video-o3",
+    "mj-v8.2",
+    "kling-v3-turbo",
+    "kling-v3-omni"
+   ],
+   "avg_duration": 4.91,
+   "median_duration": 5.0,
+   "durations": {
+    "3": 2,
+    "5": 7,
+    "6": 1,
+    "7": 1
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 1
+   },
+   "ref_min": 1,
+   "ref_median": 1,
+   "ref_max": 1,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 0,
+   "edge_top": [
+    [
+     "image->video",
+     11
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 11,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 11,
+    "avg_len": 1123.0,
+    "timecode_pct": 0.0,
+    "refs_pct": 9.1,
+    "avoid_pct": 0.0,
+    "dialogue_pct": 90.9
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/ce100970e5ba46c2a531d6f866f5fdd0/bb409c087a94540744763311723ae06a5fb49336.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/ce100970e5ba46c2a531d6f866f5fdd0/666162efc052965315ce0dfe96444aad090c4f36.png"
+  },
+  {
+   "name": "大闹天宫",
+   "author": "玄机动画",
+   "uuid": "695b45969e1d4383b4e541a07d705d65",
+   "videos": 63,
+   "nodes": 148,
+   "edges": 353,
+   "types": {
+    "group": 10,
+    "image": 73,
+    "text": 1,
+    "video": 64
+   },
+   "models": [
+    "star-video2.5",
+    "lib-image-2",
+    "star-video2",
+    "nebula-ultra"
+   ],
+   "avg_duration": 16.98,
+   "median_duration": 15.0,
+   "durations": {
+    "10": 6,
+    "11": 1,
+    "13": 3,
+    "15": 19,
+    "17": 1,
+    "20": 6,
+    "22": 1,
+    "25": 3,
+    "28": 1,
+    "30": 12,
+    "4": 4,
+    "5": 3,
+    "6": 1,
+    "8": 2
+   },
+   "ratio": "16:9",
+   "ratios": {
+    "16:9": 63
+   },
+   "ref_min": 2,
+   "ref_median": 5,
+   "ref_max": 11,
+   "script_rows": 0,
+   "script_seconds": 0,
+   "script_columns": 0,
+   "grid_nodes": 0,
+   "groups": 10,
+   "edge_top": [
+    [
+     "image->video",
+     351
+    ],
+    [
+     "image->image",
+     2
+    ]
+   ],
+   "audio_nodes": 0,
+   "video_chain": 0,
+   "image_to_video": 351,
+   "draft_nodes": 0,
+   "upscale_nodes": 0,
+   "prompt": {
+    "count": 63,
+    "avg_len": 4273.0,
+    "timecode_pct": 12.7,
+    "refs_pct": 100.0,
+    "avoid_pct": 1.6,
+    "dialogue_pct": 41.3
+   },
+   "finalOutput": "https://libtv-res.liblib.art/upload-images/ca1da6d0966e497b9c599d6c8d175ba2/a48d9372728e2f6454d80bf8fadb553f79848670.mp4",
+   "coverUrl": "https://libtv-res.liblib.art/upload-images/ca1da6d0966e497b9c599d6c8d175ba2/2ffd5728111714eadc7ed5e75c76b91392c4d497.jpg"
+  }
+ ]
+}

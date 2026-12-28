@@ -1,0 +1,222 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "验收不通过时的诊断→定向修复映射表。与项目无关，与生图平台有关。",
+    "updated": "2026-06-21"
+  },
+  "diagnoses": [
+    {
+      "id": "D01",
+      "name": "色温偏高",
+      "signal": "color_temp_ratio 超出SS标准上限",
+      "category": "参数偏差",
+      "severity": "medium",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "冷灰色调，偏蓝冷调",
+        "prompt_remove": "暖黄色调/暖光/金色光线 等暖色描述",
+        "note": "检查提示词中是否有暖色词汇残留"
+      }
+    },
+    {
+      "id": "D02",
+      "name": "色温偏低",
+      "signal": "color_temp_ratio 低于SS标准下限",
+      "category": "参数偏差",
+      "severity": "medium",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "暖灰色调，柔和暖光",
+        "prompt_remove": "冷灰色调/偏蓝冷调 等冷色描述",
+        "note": "检查是否误加了冷色描述或阴天场景误用暖色"
+      }
+    },
+    {
+      "id": "D03",
+      "name": "饱和度偏高",
+      "signal": "avg_saturation 超出SS标准上限",
+      "category": "参数偏差",
+      "severity": "medium",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "低饱和，去饱和处理，灰淡色彩",
+        "prompt_remove": "鲜艳/明快/浓烈 等高饱和描述",
+        "note": "即梦默认偏饱和，需主动写低饱和"
+      }
+    },
+    {
+      "id": "D04",
+      "name": "饱和度偏低",
+      "signal": "avg_saturation 低于SS标准下限",
+      "category": "参数偏差",
+      "severity": "medium",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "鲜艳色彩，自然饱和",
+        "prompt_remove": "低饱和/去饱和/灰淡 等描述",
+        "note": "罕见，通常即梦默认偏高"
+      }
+    },
+    {
+      "id": "D05",
+      "name": "亮度过高",
+      "signal": "avg_brightness 超出SS标准上限",
+      "category": "参数偏差",
+      "severity": "low",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "阴影较多，暗调画面",
+        "prompt_remove": "明亮/充足光线/高调 等描述",
+        "note": "检查是否有过度明亮描述"
+      }
+    },
+    {
+      "id": "D06",
+      "name": "亮度过低",
+      "signal": "avg_brightness 低于SS标准下限",
+      "category": "参数偏差",
+      "severity": "low",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "光线充足，明亮自然光",
+        "prompt_remove": "暗调/阴影/低照度 等描述",
+        "note": "检查是否误加了暗调描述"
+      }
+    },
+    {
+      "id": "D07",
+      "name": "景别偏大（应远景成近景）",
+      "signal": "sky_ratio 低于SS标准下限 + 角色占比过大",
+      "category": "构图偏差",
+      "severity": "high",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "远景构图，角色占画面垂直高度四分之一，开阔视野",
+        "prompt_remove": "特写/近景/角色居中 等近景描述",
+        "note": "远景最难控制，需强调角色比例+天空可见"
+      }
+    },
+    {
+      "id": "D08",
+      "name": "景别偏小（应近景成远景）",
+      "signal": "sky_ratio 高于SS标准上限 + 角色占比过小",
+      "category": "构图偏差",
+      "severity": "medium",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add": "近景构图，角色占画面主要位置",
+        "prompt_remove": "远景/开阔/广阔 等远景描述",
+        "note": "相对容易修正"
+      }
+    },
+    {
+      "id": "D09",
+      "name": "景深不够",
+      "signal": "前景清晰后景模糊（需人工判断或区域锐度对比）",
+      "category": "景深问题",
+      "severity": "high",
+      "fix_strategy": "多轮编辑修复",
+      "fix_step": "⑥",
+      "action": {
+        "method": "4.1多轮编辑",
+        "edit_prompt": "调整为深景深，((背景居民楼清晰))，(绿植行道树清晰锐利)，小光圈f/16效果，前后景均清晰",
+        "note": "景深只能在4.1多轮编辑中调，首次生成加景深=语义冲突=无效",
+        "warning": "禁止在首次生成提示词中加景深描述"
+      }
+    },
+    {
+      "id": "D10",
+      "name": "场景元素缺失",
+      "signal": "必现元素未出现在画面中（scene_elements.json检测）",
+      "category": "场景一致性",
+      "severity": "high",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "method": "()权重强化缺失元素",
+        "example": "((居民楼))，(路灯)清晰可见",
+        "note": "逐个强化，不要一次加太多()权重",
+        "warning": "禁用[]方括号标注必现元素（[]是降权符号）"
+      }
+    },
+    {
+      "id": "D11",
+      "name": "场景元素新增（排除元素出现）",
+      "signal": "排除元素出现在画面中（scene_elements.json检测或人工判断）",
+      "category": "场景一致性",
+      "severity": "high",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "method": "[]方括号强化排除",
+        "example": "[烧烤架, BBQ grill, 烟雾, smoke, 炭火, charcoal]",
+        "note": "中英双语覆盖，排除词要具体不抽象",
+        "warning": "[]方括号仅用于排除，绝不用于标注必现元素"
+      }
+    },
+    {
+      "id": "D12",
+      "name": "元素位移（位置偏离基准）",
+      "signal": "元素位置偏离基准>15%（scene_elements.json检测）",
+      "category": "场景一致性",
+      "severity": "medium",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "method": "位置描述精确化",
+        "example": "画面右侧木质长椅，背景6层居民楼",
+        "note": "在提示词中明确位置关系",
+        "warning": "即梦无像素级位置控制，只能通过文字引导大致位置"
+      }
+    },
+    {
+      "id": "D13",
+      "name": "角色不一致",
+      "signal": "Identity Lock配饰缺失/变形/变色（人工判断）",
+      "category": "角色一致性",
+      "severity": "critical",
+      "fix_strategy": "参考图修复",
+      "fix_step": "⑤",
+      "action": {
+        "method": "检查参考图质量+参考强度",
+        "checks": [
+          "参考图是否为已验证的最佳锚点图",
+          "智能参考强度是否在已验证范围（如55%）",
+          "提示词中Identity Lock是否完整列出",
+          "提示词中是否误写了角色外观描述（有参考图时外观零描述）"
+        ],
+        "note": "角色不一致不是提示词问题，是参考图/模型问题",
+        "fallback": "2轮修复无效→接受不完美+远景规避策略"
+      }
+    },
+    {
+      "id": "D14",
+      "name": "对比度异常",
+      "signal": "contrast 超出SS标准范围",
+      "category": "参数偏差",
+      "severity": "low",
+      "fix_strategy": "提示词修复",
+      "fix_step": "⑤",
+      "action": {
+        "prompt_add_high": "强明暗对比，硬光效果",
+        "prompt_add_low": "柔和对比，雾气朦胧感",
+        "note": "对比度偏差通常由光线描述间接控制"
+      }
+    }
+  ],
+  "escalation_rules": {
+    "same_prompt_max_rounds": 2,
+    "same_issue_max_rounds": 2,
+    "escalation_after": "换模型/换参考图/换方法",
+    "accept_imperfect_after": 3,
+    "accept_note": "接受不完美+规避策略（如远景规避角色细节问题），记录原因"
+  }
+}
